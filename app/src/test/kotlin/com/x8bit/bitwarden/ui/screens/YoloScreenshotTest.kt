@@ -1,14 +1,15 @@
-package com.x8bit.bitwarden.ui.platform
+package com.x8bit.bitwarden.ui.screens
 
 import android.graphics.Bitmap
+import android.graphics.Canvas
 import android.os.Build
 import androidx.compose.material3.TopAppBarDefaults
 import androidx.compose.material3.rememberTopAppBarState
 import androidx.compose.runtime.Composable
-import androidx.compose.ui.graphics.asAndroidBitmap
+import androidx.compose.ui.platform.ViewRootForTest
 import androidx.compose.ui.res.stringResource
-import androidx.compose.ui.test.captureToImage
 import androidx.compose.ui.test.onRoot
+import androidx.core.graphics.createBitmap
 import androidx.test.core.app.ApplicationProvider
 import com.bitwarden.ui.platform.components.appbar.BitwardenMediumTopAppBar
 import com.bitwarden.ui.platform.components.fab.BitwardenFloatingActionButton
@@ -159,7 +160,12 @@ class YoloScreenshotTest : BitwardenComposeTest() {
         setContent(theme = theme, test = content)
         composeTestRule.waitForIdle()
         val file = File("build/screens/$name.png").apply { parentFile?.mkdirs() }
-        val bitmap = composeTestRule.onRoot().captureToImage().asAndroidBitmap()
+        // captureToImage waits for a frame that never comes here, so the view draws itself.
+        val view = (composeTestRule.onRoot().fetchSemanticsNode().root as ViewRootForTest).view
+        val bitmap = composeTestRule.runOnIdle {
+            createBitmap(width = view.width, height = view.height)
+                .also { view.draw(Canvas(it)) }
+        }
         file.outputStream().use { bitmap.compress(Bitmap.CompressFormat.PNG, 100, it) }
     }
 

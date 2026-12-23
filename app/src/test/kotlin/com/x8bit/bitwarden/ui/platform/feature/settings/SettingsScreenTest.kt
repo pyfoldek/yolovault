@@ -5,6 +5,7 @@ import androidx.compose.ui.test.onAllNodesWithText
 import androidx.compose.ui.test.onNodeWithContentDescription
 import androidx.compose.ui.test.onNodeWithText
 import androidx.compose.ui.test.performClick
+import androidx.compose.ui.test.performScrollTo
 import com.bitwarden.core.data.repository.util.bufferedMutableSharedFlow
 import com.x8bit.bitwarden.ui.platform.base.BitwardenComposeTest
 import io.mockk.every
@@ -72,7 +73,7 @@ class SettingsScreenTest : BitwardenComposeTest() {
     @Test
     fun `on about row click should emit SettingsClick`() {
         every { viewModel.trySendAction(SettingsAction.SettingsClick(Settings.ABOUT)) } just runs
-        composeTestRule.onNodeWithText("About").performClick()
+        composeTestRule.onNodeWithText("About").performScrollTo().performClick()
         verify { viewModel.trySendAction(SettingsAction.SettingsClick(Settings.ABOUT)) }
     }
 
@@ -106,7 +107,7 @@ class SettingsScreenTest : BitwardenComposeTest() {
     @Test
     fun `on other row click should emit SettingsClick`() {
         every { viewModel.trySendAction(SettingsAction.SettingsClick(Settings.OTHER)) } just runs
-        composeTestRule.onNodeWithText("Other").performClick()
+        composeTestRule.onNodeWithText("Other").performScrollTo().performClick()
         verify { viewModel.trySendAction(SettingsAction.SettingsClick(Settings.OTHER)) }
     }
 

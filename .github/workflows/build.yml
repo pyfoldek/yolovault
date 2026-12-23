@@ -29,10 +29,20 @@ jobs:
           distribution: temurin
           java-version: "21"
       - uses: gradle/actions/setup-gradle@v5
+      - name: Add swap
+        run: |
+          sudo fallocate -l 8G /mnt/yolo.swap && sudo chmod 600 /mnt/yolo.swap
+          sudo mkswap /mnt/yolo.swap && sudo swapon /mnt/yolo.swap && free -h
+      # Lint and R8 together do not fit in the memory of the runner, so they go one after another.
+      - name: Lint
+        if: matrix.variant == 'Release'
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: ./scripts/gradle-ci.sh :app:lintVitalFdroidRelease && ./gradlew --stop
       - name: Assemble
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-        run: ./gradlew :app:assembleFdroid${{ matrix.variant }} --console=plain
+        run: ./scripts/gradle-ci.sh :app:assembleFdroid${{ matrix.variant }}
       - uses: actions/upload-artifact@v5
         with:
           name: yolovault-${{ matrix.variant }}
@@ -49,6 +59,8 @@ jobs:
         include:
           - name: libraries
             tasks: ":ui:testDebugUnitTest :data:testDebugUnitTest :core:testDebugUnitTest :network:testDebugUnitTest"
+          - name: screens
+            tasks: ":app:testFdroidDebugUnitTest --tests com.x8bit.bitwarden.ui.screens.*"
           - name: app data
             tasks: ":app:testFdroidDebugUnitTest --tests com.x8bit.bitwarden.data.*"
           - name: app platform
@@ -64,12 +76,16 @@ jobs:
           distribution: temurin
           java-version: "21"
       - uses: gradle/actions/setup-gradle@v5
+      - name: Add swap
+        run: |
+          sudo fallocate -l 8G /mnt/yolo.swap && sudo chmod 600 /mnt/yolo.swap
+          sudo mkswap /mnt/yolo.swap && sudo swapon /mnt/yolo.swap && free -h
       - name: Test
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-        run: ./gradlew ${{ matrix.tasks }} --continue --console=plain
+        run: ./scripts/gradle-ci.sh ${{ matrix.tasks }} --continue
       - uses: actions/upload-artifact@v5
-        if: always() && matrix.name == 'app platform'
+        if: always() && matrix.name == 'screens'
         with:
           name: screens
           path: app/build/screens/*.png
