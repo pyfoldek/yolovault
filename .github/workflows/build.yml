@@ -64,7 +64,7 @@ jobs:
           - name: app data
             tasks: ":app:testFdroidDebugUnitTest --tests com.x8bit.bitwarden.data.*"
           - name: app platform
-            tasks: ":app:testFdroidDebugUnitTest --tests com.x8bit.bitwarden.ui.platform.* --tests com.x8bit.bitwarden.MainViewModelTest"
+            tasks: ":app:testFdroidDebugUnitTest --tests com.x8bit.bitwarden.ui.platform.* --tests com.x8bit.bitwarden.MainViewModelTest --tests com.x8bit.bitwarden.AuthCallbackViewModelTest --tests com.x8bit.bitwarden.AutofillCallbackViewModelTest --tests com.x8bit.bitwarden.CredentialProviderViewModelTest"
           - name: app vault
             tasks: ":app:testFdroidDebugUnitTest --tests com.x8bit.bitwarden.ui.vault.*"
           - name: app auth and tools
