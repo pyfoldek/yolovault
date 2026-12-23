@@ -75,7 +75,7 @@
     <string name="yes">Kyllä</string>
     <string name="account">Käyttäjätili</string>
     <string name="account_created_success">Uusi tilisi on luotu!</string>
-    <string name="set_bitwarden_as_passkey_manager_description">Aseta Bitwarden laitteesi asetuksista sen oletusarvoiseksi pääsyavainratkaisuksi.</string>
+    <string name="set_bitwarden_as_passkey_manager_description">Aseta YoloVault laitteesi asetuksista sen oletusarvoiseksi pääsyavainratkaisuksi.</string>
     <string name="avoid_ambiguous_characters">Vältä epäselviä merkkejä</string>
     <string name="bitwarden_autofill_service">Bitwardenin automaattitäytön palvelu</string>
     <string name="change_master_password">Vaihda pääsalasana</string>
@@ -386,7 +386,7 @@ Koodi skannataan automaattisesti.</string>
     <string name="clear_clipboard">Tyhjennä leikepöytä</string>
     <string name="clear_clipboard_description">Poista kopioidut arvot leikepöydältä automaattisesti.</string>
     <string name="default_uri_match_detection">URI:n oletuarvoinen tunnistustapa</string>
-    <string name="default_uri_match_detection_description">URI-osoitteen vastaavuuden tunnistus ohjaa, miten Bitwarden tunnistaa automaattisen täytön ehdotukset.</string>
+    <string name="default_uri_match_detection_description">URI-osoitteen vastaavuuden tunnistus ohjaa, miten YoloVault tunnistaa automaattisen täytön ehdotukset.</string>
     <string name="theme">Teema</string>
     <string name="theme_description">Muuta sovelluksen väriteemaa</string>
     <string name="copy_notes">Kopioi merkinnät</string>
@@ -635,9 +635,9 @@ turvallisesti valitsemalla \"Lisää TOTP\"</string>
     <string name="catch_all_email_description">Käytä verkkotunnuksesi määritettyä catch-all -postilaatikkoa.</string>
     <string name="forwarded_email_description">Luo sähköpostialias ulkoisella ohjauspalvelulla.</string>
     <string name="accessibility_service_disclosure">Esteettömyyspalvelun kuvaus</string>
-    <string name="accessibility_disclosure_text">Bitwarden käyttää esteettömyyspalvelua kirjautumiskenttien etsintään sovelluksista ja verkkosivustoilta. Löydetyille kentille luodaan asianmukaiset tunnisteet tunnusten ja salasanojen syöttöön sopivan sovelluksen tai sivuston löytyessä. Mitään palvelun paljastamia tietoja ei tallenneta, eikä mitään näytöllä esitettäviä kohteita pyritä hallitsemaan kirjautumistietojen tekstinsyöttöä lukuun ottamatta.</string>
-    <string name="accessibility_disclosure_start_up_text_1">Tämä ilmoitus vaaditaan, ennen kuin Bitwarden voi tarjota helppokäyttöön perustuvaa automaattista täyttöä.</string>
-    <string name="accessibility_disclosure_start_up_text_2">Bitwarden tarjoaa valinnaisen automaattisen täytön menetelmän, joka käyttää Androidin helppokäyttöpalvelua kirjautumiskenttien tunnistamiseen. Jos otat sen käyttöön, Bitwarden tunnistaa sopivat kentät ja täyttää tunnistetietosi, kun vastaavuus löytyy.</string>
+    <string name="accessibility_disclosure_text">YoloVault käyttää esteettömyyspalvelua kirjautumiskenttien etsintään sovelluksista ja verkkosivustoilta. Löydetyille kentille luodaan asianmukaiset tunnisteet tunnusten ja salasanojen syöttöön sopivan sovelluksen tai sivuston löytyessä. Mitään palvelun paljastamia tietoja ei tallenneta, eikä mitään näytöllä esitettäviä kohteita pyritä hallitsemaan kirjautumistietojen tekstinsyöttöä lukuun ottamatta.</string>
+    <string name="accessibility_disclosure_start_up_text_1">Tämä ilmoitus vaaditaan, ennen kuin YoloVault voi tarjota helppokäyttöön perustuvaa automaattista täyttöä.</string>
+    <string name="accessibility_disclosure_start_up_text_2">YoloVault tarjoaa valinnaisen automaattisen täytön menetelmän, joka käyttää Androidin helppokäyttöpalvelua kirjautumiskenttien tunnistamiseen. Jos otat sen käyttöön, YoloVault tunnistaa sopivat kentät ja täyttää tunnistetietosi, kun vastaavuus löytyy.</string>
     <string name="accessibility_disclosure_start_up_text_3">Emme tallenna mitään tietoa siitä, mitä näytöllä on, kun käytät helppokäyttöpalvelua, emmekä ohjaa muita näytön elementtejä kuin tunnistetietojen syöttöä.</string>
     <string name="i_understand">Ymmärrän</string>
     <string name="accept">Hyväksy</string>
@@ -646,7 +646,7 @@ turvallisesti valitsemalla \"Lisää TOTP\"</string>
     <string name="access_attempt_from_x_do_you_want_to_switch_to_this_account">Access attempt from:
 %1$s
 Do you want to switch to this account?</string>
-    <string name="new_to_bitwarden">Oletko uusi Bitwarden-käyttäjä?</string>
+    <string name="new_to_bitwarden">Oletko uusi YoloVault-käyttäjä?</string>
     <string name="get_master_passwordword_hint">Pyydä pääsalasanan vihjettä</string>
     <string name="logging_in_as_x_on_y">Kirjaudutaan palvelimelle %2$s tunnuksella %1$s</string>
     <string name="not_you">Etkö se ollut sinä?</string>
@@ -730,7 +730,7 @@ Do you want to switch to this account?</string>
     <string name="learn_more_about_how_to_use_bitwarden_on_the_help_center">Tutustu Bitwardeniin ja opettele käyttämään sitä Tukikeskuksessa.</string>
     <string name="privacy_policy_description_long">Tutustu tietosuojakäytäntöömme osoitteessa bitwarden.com.</string>
     <string name="explore_more_features_of_your_bitwarden_account_on_the_web_app">Tutustu Bitwarden-tilisi muihin omimaisuuksiin verkkosovelluksessa.</string>
-    <string name="learn_about_organizations_description_long">Bitwarden mahdollistaa holvisi sisällön jakamisen organisaation avulla. Lue lisää osoitteesta bitwarden.com.</string>
+    <string name="learn_about_organizations_description_long">YoloVault mahdollistaa holvisi sisällön jakamisen organisaation avulla. Lue lisää osoitteesta bitwarden.com.</string>
     <string name="created_x">Luotu %1$s</string>
     <string name="your_organization_requires_you_to_set_a_master_password">Organisaatiosi edellyttää, että asetat pääsalasanan.</string>
     <string name="set_up_an_unlock_option_to_change_your_vault_timeout_action">Muuta holvisi aikakatkaisutoimintoa määrittämällä lukituksen avaustapa.</string>
@@ -740,8 +740,8 @@ Do you want to switch to this account?</string>
     <string name="duo_two_step_login_is_required_for_your_account">Tilillesi kirjautuminen vaatii Duo-vahvistuksen.</string>
     <string name="follow_the_steps_from_duo_to_finish_logging_in">Viimeistele kirjautuminen seuraamalla Duon ohjeita.</string>
     <string name="launch_duo">Avaa Duo</string>
-    <string name="your_passkey_will_be_saved_to_your_bitwarden_vault_for_x">Pääsyavaimesi tallennetaan Bitwarden-holvisi kohteeseen %1$s</string>
-    <string name="your_password_will_be_saved_to_your_bitwarden_vault_for_x">Salasanasi tallennetaan Bitwarden-holviisi kohteelle %1$s</string>
+    <string name="your_passkey_will_be_saved_to_your_bitwarden_vault_for_x">Pääsyavaimesi tallennetaan YoloVault-holvisi kohteeseen %1$s</string>
+    <string name="your_password_will_be_saved_to_your_bitwarden_vault_for_x">Salasanasi tallennetaan YoloVault-holviisi kohteelle %1$s</string>
     <string name="passkeys_not_supported_for_this_app">Pääsyavaimia ei tueta tässä sovelluksessa</string>
     <string name="passkey_operation_failed_because_browser_is_not_privileged">Pääsyavaintoiminto epäonnistui, koska selaimella ei ole korotettuja oikeuksia</string>
     <string name="passkey_operation_failed_because_browser_signature_does_not_match">Pääsyavaintoiminto epäonnistui, koska selaimen allekirjoitus ei täsmää</string>
@@ -769,7 +769,7 @@ Do you want to switch to this account?</string>
     <string name="email_verified">Sähköpostiosoite on vahvistettu</string>
     <string name="get_emails_from_bitwarden_for_announcements_advices_and_research_opportunities_unsubscribe_any_time">Vastaanota Bitwardenilta uutiskirjeitä julkaisuista, tukiresursseista ja tutkimusmahdollisuuksista. Lopeta tilaus milloin tahansa.</string>
     <string name="security_prioritized">Tietoturva etusijalla</string>
-    <string name="welcome_message_1">Tallenna kirjautumistiedot, kortit and henkilöllisyydet suojattuun holviisi. Bitwarden suojaa tärkeät tietosi nollatietoisella päästä pähän -salauksella.</string>
+    <string name="welcome_message_1">Tallenna kirjautumistiedot, kortit and henkilöllisyydet suojattuun holviisi. YoloVault suojaa tärkeät tietosi nollatietoisella päästä pähän -salauksella.</string>
     <string name="welcome_message_2">Määritä biometrinen avaus ja automaattitäyttö kirjautuaksesi tileillesi kirjoittamatta yhtään kirjainta.</string>
     <string name="quick_and_easy_login">Nopea ja helppo kirjautuminen</string>
     <string name="level_up_your_logins">Nosta kirjautumisesi uudelle tasolle</string>
@@ -806,8 +806,8 @@ Do you want to switch to this account?</string>
     <string name="select_the_link_in_the_email_to_verify_your_email_address_and_continue_creating_your_account">Vahvista sähköpostiosoitteesi ja jatka tilisi luontia avaamalla viestissä oleva linkki.</string>
     <string name="change_email_address">Vaihda sähköpostiosoite</string>
     <string name="next">Seuraava</string>
-    <string name="bitwarden_cannot_recover_a_lost_or_forgotten_master_password">Bitwarden ei voi palauttaa kadonnutta tai unohtunutta pääsalasanaa.</string>
-    <string name="bitwarden_cannot_reset_a_lost_or_forgotten_master_password">Bitwarden ei voi nollata kadonnutta tai unohtunutta pääsalasanaa.</string>
+    <string name="bitwarden_cannot_recover_a_lost_or_forgotten_master_password">YoloVault ei voi palauttaa kadonnutta tai unohtunutta pääsalasanaa.</string>
+    <string name="bitwarden_cannot_reset_a_lost_or_forgotten_master_password">YoloVault ei voi nollata kadonnutta tai unohtunutta pääsalasanaa.</string>
     <string name="choose_your_master_password">Valitse pääsalasanasi</string>
     <string name="choose_a_unique_and_strong_password_to_keep_your_information_safe">Suojaa tietosi valitsemalla ainutlaatuinen ja vahva salasana.</string>
     <plurals name="minimum_characters">
@@ -825,10 +825,10 @@ Do you want to switch to this account?</string>
     <string name="choose_autofill_using_another_service_in_your_browser">Choose ‘Autofill using another service’ in your browser</string>
     <string name="choose_autofill_using_another_service_in_your_browsers">Choose ‘Autofill using another service’ in your browsers</string>
     <string name="turn_on_browser_autofill_integration">Ota selaimen automaattisen täytön integraatio käyttöön</string>
-    <string name="browser_requires_special_permissions_for_bitwarden_singular">Käytät selainta, joka vaatii erityislupia, jotta Bitwarden voi täyttää salasanasi automaattisesti.</string>
-    <string name="browser_requires_special_permissions_for_bitwarden_plural">Käytät selaimia, jotka vaativat erityislupia, jotta Bitwarden voi täyttää salasanasi automaattisesti.</string>
-    <string name="youre_using_a_browser_that_requires_special_permissions_singular">Käytät selainta, joka vaatii erityislupia, jotta Bitwarden voi täyttää salasanasi automaattisesti. Ota haluamasi automaattisen täytön integraatio käyttöön alla.</string>
-    <string name="youre_using_browsers_that_require_special_permissions_plural">You’re using browsers that require special permissions for Bitwarden to autofill your passwords. Enable your preferred autofill integration below.</string>
+    <string name="browser_requires_special_permissions_for_bitwarden_singular">Käytät selainta, joka vaatii erityislupia, jotta YoloVault voi täyttää salasanasi automaattisesti.</string>
+    <string name="browser_requires_special_permissions_for_bitwarden_plural">Käytät selaimia, jotka vaativat erityislupia, jotta YoloVault voi täyttää salasanasi automaattisesti.</string>
+    <string name="youre_using_a_browser_that_requires_special_permissions_singular">Käytät selainta, joka vaatii erityislupia, jotta YoloVault voi täyttää salasanasi automaattisesti. Ota haluamasi automaattisen täytön integraatio käyttöön alla.</string>
+    <string name="youre_using_browsers_that_require_special_permissions_plural">You’re using browsers that require special permissions for YoloVault to autofill your passwords. Enable your preferred autofill integration below.</string>
     <string name="use_autofill_to_log_into_your_accounts">Automaattitäytön avulla kirjaudut tileillesi yhdellä napautuksella.</string>
     <string name="turn_on_later">Ota käyttöön myöhemmin</string>
     <string name="turn_on_autofill_later">Otetaanko automaattitäyttö käyttöön myöhemmin?</string>
@@ -903,7 +903,7 @@ Do you want to switch to this account?</string>
         <item quantity="other">%d ilmoitusta</item>
     </plurals>
     <string name="log_in_quickly_and_easily_across_devices">Kirjaudu nopeasti ja helposti eri laitteilla</string>
-    <string name="bitwarden_can_notify_you_each_time_you_receive_a_new_login_request_from_another_device">Bitwarden voi ilmoittaa sinulle aina, kun saat uuden kirjautumispyynnön toisesta laitteesta.</string>
+    <string name="bitwarden_can_notify_you_each_time_you_receive_a_new_login_request_from_another_device">YoloVault voi ilmoittaa sinulle aina, kun saat uuden kirjautumispyynnön toisesta laitteesta.</string>
     <string name="skip_for_now">Ohita tällä kertaa</string>
     <string name="done_text">Valmis</string>
     <string name="page_number_x_of_y">%1$s / %2$s</string>
@@ -1003,7 +1003,7 @@ Do you want to switch to this account?</string>
     <string name="experiencing_an_issue">Oletko kohdannut ongelmia?</string>
     <string name="enable_temporary_logging_to_collect_and_inspect_logs_locally">Aktivoi tilapäinen lokikirjaus paikallista tallennusta ja tarkastelua varten. Kun käytössä, sovelluksen tilat ja verkkopyynnöt saatetaan kirjata – ei koskaan arkaluonteisia holvin tietoja.</string>
     <string name="to_get_started_set_a_logging_duration">Aloita asettamalla lokituksen kesto. Lokitustiedot sammuvat automaattisesti tämän ajan jälkeen, jolloin sinulla on aikaa tallentaa toimintaa ongelmien toistamisen aikana.</string>
-    <string name="logs_will_be_automatically_deleted_after_30_days">Lokitiedot poistetaan automaattisesti 30 päivän kuluttua. Bitwarden voi tarkastella lokitietojasi vain, jos jaat ne.</string>
+    <string name="logs_will_be_automatically_deleted_after_30_days">Lokitiedot poistetaan automaattisesti 30 päivän kuluttua. YoloVault voi tarkastella lokitietojasi vain, jos jaat ne.</string>
     <string name="for_details_on_what_is_and_isnt_logged">Lisätietoja siitä, mitä lokitetaan ja mitä ei, on\n<annotation link="helpCenter">Bitwardenin ohjekeskuksessa.</annotation></string>
     <string name="logging_duration">Lokikirjauksen kesto</string>
     <string name="flight_recorder_one_hour">1 tunti</string>
@@ -1046,13 +1046,13 @@ Do you want to switch to this account?</string>
     <string name="passkey_operation_failed_because_browser_x_is_not_trusted">Pääsyavaimen toiminto epäonnistui, koska selainta (%1$s) ei tunnisteta. Valitse “Luota” lisätäksesi %1$s paikallisesti luotettujen sovellusten luetteloon.</string>
     <string name="passkey_operation_failed_because_the_browser_is_not_trusted">Pääsyavaimen toiminto epäonnistui, koska selain ei ole luotettu.</string>
     <string name="trust">Luota</string>
-    <string name="trusted_by_you_learn_more">Nämä ovat sovelluksia tai selaimia, joihin Bitwarden ei luota oletuksena, mutta joihin sinä luotat pääsyavainten toimintojen suorittamisessa.</string>
-    <string name="trusted_by_community_learn_more">Nämä ovat sovelluksia, jotka eivät sisälly Google Play -kauppaan, mutta Bitwarden luottaa niihin pääsyavainten toimintojen suorittamisessa, kun yhteisön jäsenet ovat käyttäneet ja raportoineet ne turvallisiksi.</string>
+    <string name="trusted_by_you_learn_more">Nämä ovat sovelluksia tai selaimia, joihin YoloVault ei luota oletuksena, mutta joihin sinä luotat pääsyavainten toimintojen suorittamisessa.</string>
+    <string name="trusted_by_community_learn_more">Nämä ovat sovelluksia, jotka eivät sisälly Google Play -kauppaan, mutta YoloVault luottaa niihin pääsyavainten toimintojen suorittamisessa, kun yhteisön jäsenet ovat käyttäneet ja raportoineet ne turvallisiksi.</string>
     <string name="trusted_by_google_learn_more">Nämä ovat sovelluksia, joita Google pitää turvallisina ja jotka ovat saatavilla Googlen Play Kaupassa.</string>
     <string name="trusted_by_you">Sinun luottamat</string>
     <string name="trusted_by_the_community">Yhteisön luottamat</string>
     <string name="trusted_by_google">Googlen luottamat</string>
-    <string name="privileged_apps_description">Suojatakseen käyttäjiä tietojenkalasteluyrityksiltä Bitwarden suorittaa oletuksena pääsyavainten toimintoja vain Googlen tai Bitwarden-yhteisön luottamien sovellusten tai verkkoselainten kautta.</string>
+    <string name="privileged_apps_description">Suojatakseen käyttäjiä tietojenkalasteluyrityksiltä YoloVault suorittaa oletuksena pääsyavainten toimintoja vain Googlen tai YoloVault-yhteisön luottamien sovellusten tai verkkoselainten kautta.</string>
     <string name="about_privileged_applications">Tietoa etuoikeutetuista sovelluksista</string>
     <string name="learn_more_about_privileged_apps">Lue lisää etuoikeutetuista sovelluksista</string>
     <string name="privileged_apps">Etuoikeutetut sovellukset</string>
@@ -1147,10 +1147,10 @@ Do you want to switch to this account?</string>
     <string name="get_help">Hanki ohjeita</string>
     <string name="error_cannot_decrypt">[virhe: salausta ei voi purkaa]</string>
     <string name="copy_error_report">Kopioi virheilmoitus</string>
-    <string name="bitwarden_could_not_decrypt_this_vault_item_description_long">Bitwarden ei pystynyt purkamaan tämän holvin kohteen salausta. Kopioi ja jaa tämä virheilmoitus asiakastuelle välttääksesi lisätietojen menetyksen.</string>
+    <string name="bitwarden_could_not_decrypt_this_vault_item_description_long">YoloVault ei pystynyt purkamaan tämän holvin kohteen salausta. Kopioi ja jaa tämä virheilmoitus asiakastuelle välttääksesi lisätietojen menetyksen.</string>
     <plurals name="bitwarden_could_not_decrypt_x_vault_item_copy_and_share_description_long">
-        <item quantity="one">Bitwarden ei pystynyt purkamaan %1$d holvin kohteen salausta. Kopioi ja jaa tämä virheilmoitus asiakastuelle välttääksesi lisätietojen menetyksen.</item>
-        <item quantity="other">Bitwarden ei pystynyt purkamaan %1$d holvin kohteen salausta. Kopioi ja jaa tämä virheilmoitus asiakastuelle välttääksesi lisätietojen menetyksen.</item>
+        <item quantity="one">YoloVault ei pystynyt purkamaan %1$d holvin kohteen salausta. Kopioi ja jaa tämä virheilmoitus asiakastuelle välttääksesi lisätietojen menetyksen.</item>
+        <item quantity="other">YoloVault ei pystynyt purkamaan %1$d holvin kohteen salausta. Kopioi ja jaa tämä virheilmoitus asiakastuelle välttääksesi lisätietojen menetyksen.</item>
     </plurals>
     <string name="select_a_card_for_x">Valitse kortti kohteelle %s</string>
     <string name="choose_an_identity">Choose an identity</string>
@@ -1158,8 +1158,8 @@ Do you want to switch to this account?</string>
     <string name="keep_your_credential_secure">Pidä tunnistetietosi turvassa</string>
     <string name="learn_more_about_how_to_keep_credentirals_secure">Lue lisää siitä, miten tunnistetiedot pidetään turvassa käytettäessä “%1$s”.</string>
     <string name="are_you_sure_you_want_to_use">Oletko varma, että haluat käyttää “%1$s”?</string>
-    <string name="default_uri_match_detection_description_advanced_options_incorrectly">URI-osoitteen vastaavuuden tunnistus ohjaa, miten Bitwarden tunnistaa automaattisen täytön ehdotukset.\n<annotation emphasis="bold">Varoitus:</annotation> “Säännöllinen lauseke” on edistynyt vaihtoehto, joka lisää tunnistetietojen paljastumisen riskiä, jos sitä käytetään väärin.</string>
-    <string name="default_uri_match_detection_description_advanced_options">URI-osoitteen vastaavuuden tunnistus ohjaa, miten Bitwarden tunnistaa automaattisen täytön ehdotukset.\n<annotation emphasis="bold">Varoitus:</annotation> “Alkaa” on edistynyt vaihtoehto, joka lisää tunnistetietojen paljastumisen riskiä.</string>
+    <string name="default_uri_match_detection_description_advanced_options_incorrectly">URI-osoitteen vastaavuuden tunnistus ohjaa, miten YoloVault tunnistaa automaattisen täytön ehdotukset.\n<annotation emphasis="bold">Varoitus:</annotation> “Säännöllinen lauseke” on edistynyt vaihtoehto, joka lisää tunnistetietojen paljastumisen riskiä, jos sitä käytetään väärin.</string>
+    <string name="default_uri_match_detection_description_advanced_options">URI-osoitteen vastaavuuden tunnistus ohjaa, miten YoloVault tunnistaa automaattisen täytön ehdotukset.\n<annotation emphasis="bold">Varoitus:</annotation> “Alkaa” on edistynyt vaihtoehto, joka lisää tunnistetietojen paljastumisen riskiä.</string>
     <string name="advanced_option_with_increased_risk_of_exposing_credentials">“Alkaa” on edistynyt vaihtoehto, joka lisää tunnistetietojen paljastumisen riskiä.</string>
     <string name="advanced_option_increased_risk_exposing_credentials_used_incorrectly">“Säännöllinen lauseke” on edistynyt vaihtoehto, joka lisää tunnistetietojen paljastumisen riskiä, jos sitä käytetään väärin.</string>
     <string name="later">Myöhemmin</string>
@@ -1194,7 +1194,7 @@ Do you want to switch to this account?</string>
     <string name="verify_your_master_password">Vahvista pääsalasanasi</string>
     <string name="having_trouble_with_autofill">Onko sinulla ongelmia automaattisen täytön kanssa?</string>
     <string name="access_help_and_troubleshooting_documentation_here">Käytä ohje- ja vianmääritysdokumentaatiota täällä</string>
-    <string name="import_passwords_passkeys_and_other_item_types_from_your_vault">Tuo salasanoja, pääsyavaimia ja muita kohdetyyppejä Bitwarden-holvistasi.</string>
+    <string name="import_passwords_passkeys_and_other_item_types_from_your_vault">Tuo salasanoja, pääsyavaimia ja muita kohdetyyppejä YoloVault-holvistasi.</string>
     <string name="items_to_import">Tuotavat kohteet</string>
     <string name="exporting_items">Viedään kohteita…</string>
     <string name="passwords">Salasanat</string>
@@ -1283,7 +1283,7 @@ Do you want to switch to this account?</string>
     <string name="trusted">Luotettu</string>
     <string name="preview_not_available_for_files">Esikatselu ei ole käytettävissä %1$s-tiedostoille. Voit silti ladata sen katsoaksesi sitä laitteellasi.</string>
     <string name="this_file_is_too_large_to_preview">Tämä tiedosto on liian suuri esikatseltavaksi. Voit silti ladata sen katsoaksesi sitä laitteellasi.</string>
-    <string name="bitwarden_could_not_decrypt_this_file_so_the_preview_cannot_be_displayed">Bitwarden ei pystynyt purkamaan tämän tiedoston salausta, joten esikatselua ei voida näyttää.</string>
+    <string name="bitwarden_could_not_decrypt_this_file_so_the_preview_cannot_be_displayed">YoloVault ei pystynyt purkamaan tämän tiedoston salausta, joten esikatselua ei voida näyttää.</string>
     <string name="preview_unavailable_for_this_file">Esikatselu ei ole käytettävissä tälle tiedostolle. Voit silti ladata sen katsoaksesi sitä laitteellasi.</string>
     <string name="preview_unavailable">Esikatselu ei käytettävissä</string>
     <string name="download_attachment">Lataa liite</string>
@@ -1436,15 +1436,15 @@ Do you want to switch to this account?</string>
     <string name="use_this_username">Use this username</string>
     <string name="create_login">Create login</string>
     <string name="keep_unlocking_with_biometrics">Keep unlocking with biometrics</string>
-    <string name="confirm_your_biometrics_again_to_keep_using_them">Confirm your biometrics again to keep using them to unlock Bitwarden.</string>
+    <string name="confirm_your_biometrics_again_to_keep_using_them">Confirm your biometrics again to keep using them to unlock YoloVault.</string>
     <string name="turn_off">Turn off</string>
     <string name="turn_off_biometric_question">Turn off biometrics?</string>
     <string name="unlocking_will_require_your_master_password">Unlocking will require your master password. You can turn biometrics back on in Settings.</string>
     <string name="set_up_autofill">Määritä automaattitäyttö</string>
-    <string name="bitwarden_can_suggest_your_passwords_and_other_credentials">Bitwarden voi ehdottaa salasanojasi ja muita tunnistetietojasi, kun kirjaudut sovelluksiin ja verkkosivustoille.</string>
+    <string name="bitwarden_can_suggest_your_passwords_and_other_credentials">YoloVault voi ehdottaa salasanojasi ja muita tunnistetietojasi, kun kirjaudut sovelluksiin ja verkkosivustoille.</string>
     <string name="dont_remind_me_again">Don’t remind me again</string>
     <string name="turn_on_autofill_in_x">Turn on autofill in %1$s</string>
-    <string name="x_needs_one_more_setting_before_bitwarden_can_fill_your_passwords">%1$s needs one more setting before Bitwarden can fill your passwords.</string>
+    <string name="x_needs_one_more_setting_before_bitwarden_can_fill_your_passwords">%1$s needs one more setting before YoloVault can fill your passwords.</string>
     <string name="turn_on_in_x">Turn on in %1$s</string>
     <string name="having_trouble_get_help">Having trouble? Get help</string>
     <string name="text_to_share_required">Text to share (required)</string>

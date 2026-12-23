@@ -75,9 +75,9 @@
     <string name="yes">Ναι</string>
     <string name="account">Λογαριασμός</string>
     <string name="account_created_success">Ο νέος σας λογαριασμός έχει δημιουργηθεί!</string>
-    <string name="set_bitwarden_as_passkey_manager_description">Ορίστε το Bitwarden ως πάροχο κλειδιού πρόσβασης στις ρυθμίσεις της συσκευής.</string>
+    <string name="set_bitwarden_as_passkey_manager_description">Ορίστε το YoloVault ως πάροχο κλειδιού πρόσβασης στις ρυθμίσεις της συσκευής.</string>
     <string name="avoid_ambiguous_characters">Αποφυγή αμφιλεγόμενων χαρακτήρων</string>
-    <string name="bitwarden_autofill_service">Υπηρεσία Αυτόματης Συμπλήρωσης Bitwarden</string>
+    <string name="bitwarden_autofill_service">Υπηρεσία Αυτόματης Συμπλήρωσης YoloVault</string>
     <string name="change_master_password">Αλλαγή κύριου κωδικού</string>
     <string name="close">Κλείσιμο</string>
     <string name="close_app">Κλείσιμο εφαρμογής</string>
@@ -108,7 +108,7 @@
     <string name="vault_timeout_log_out_confirmation_title">Να οριστεί η λήξη συνεδρίας σε «Αποσύνδεση»;</string>
     <string name="vault_timeout_log_out_confirmation_message">Μετά τη λήξη του χρόνου, θα αποσυνδεθείτε. Θα χρειαστεί να είστε συνδεδεμένοι στο διαδίκτυο για να συνδεθείτε και να αποκτήσετε ξανά πρόσβαση στο θησαυροφυλάκιό σας. Οι ρυθμίσεις σας και το PIN που είναι αποθηκευμένο σε αυτήν τη συσκευή δεν θα αλλάξουν.</string>
     <string name="logging_in">Σύνδεση…</string>
-    <string name="login_to_bitwarden">Σύνδεση στο Bitwarden</string>
+    <string name="login_to_bitwarden">Σύνδεση στο YoloVault</string>
     <string name="master_password_confirmation_val_message">Η επιβεβαίωση του κύριου κωδικού δεν είναι σωστή.</string>
     <string name="master_password_description">Ο κύριος κωδικός χρησιμοποιείται για πρόσβαση στη κρύπτη σας. Είναι πολύ σημαντικό να μην τον ξεχάσετε. Δεν υπάρχει τρόπος να τον ανακτήσετε σε αυτή την περίπτωση.</string>
     <string name="master_password_hint">Υπόδειξη κύριου κωδικού (προαιρετικό)</string>
@@ -176,7 +176,7 @@
     <string name="no_items_for_vault">Δεν υπάρχουν αντικείμενα στη κρύπτη σας που ταιριάζουν με \"%1$s\"</string>
     <string name="search_for_a_login_or_add_a_new_login">Αναζητήστε μια σύνδεση ή προσθέστε μια νέα σύνδεση</string>
     <string name="disabled">Απενεργοποιημένο</string>
-    <string name="bitwarden_autofill_service_alert2">Ο ευκολότερος τρόπος για να προσθέσετε νέες συνδέσεις στο vault σας, είναι με την υπηρεσία αυτόματης συμπλήρωσης του Bitwarden. Μάθετε περισσότερα σχετικά με τη χρήση της, μεταβαίνοντας στις \"Ρυθμίσεις\".</string>
+    <string name="bitwarden_autofill_service_alert2">Ο ευκολότερος τρόπος για να προσθέσετε νέες συνδέσεις στο vault σας, είναι με την υπηρεσία αυτόματης συμπλήρωσης του YoloVault. Μάθετε περισσότερα σχετικά με τη χρήση της, μεταβαίνοντας στις \"Ρυθμίσεις\".</string>
     <string name="autofill_noun">Αυτόματη συμπλήρωση</string>
     <string name="autofill_verb">Αυτόματη συμπλήρωση</string>
     <string name="autofill_or_view">Θέλετε αυτόματη συμπλήρωση ή να δείτε αυτό το στοιχείο;</string>
@@ -297,7 +297,7 @@
     <string name="no_items_folder">Δεν υπάρχουν στοιχεία σε αυτόν τον φάκελο.</string>
     <string name="no_items_trash">Δεν υπάρχουν αντικείμενα στον κάδο απορριμμάτων.</string>
     <string name="autofill_accessibility_summary">Βοήθεια με τη συμπλήρωση των πεδίων ονόματος χρήστη και κωδικού πρόσβασης σε άλλες εφαρμογές και στο διαδίκτυο.</string>
-    <string name="autofill_service_description">Η υπηρεσία αυτόματης συμπλήρωσης Bitwarden, χρησιμοποιεί το Android Autofill Framework για να σας βοηθήσει να συμπληρώσετε στοιχεία σύνδεσης, τις πιστωτικές κάρτες και τις πληροφορίες ταυτότητας σε άλλες εφαρμογές της συσκευής σας.</string>
+    <string name="autofill_service_description">Η υπηρεσία αυτόματης συμπλήρωσης YoloVault, χρησιμοποιεί το Android Autofill Framework για να σας βοηθήσει να συμπληρώσετε στοιχεία σύνδεσης, τις πιστωτικές κάρτες και τις πληροφορίες ταυτότητας σε άλλες εφαρμογές της συσκευής σας.</string>
     <string name="we_were_unable_to_automatically_open_the_autofill_settings">We were unable to automatically open the Android autofill settings menu for you. You can navigate to the autofill settings menu manually from Android Settings.</string>
     <string name="custom_field_name">Όνομα προσαρμοσμένου πεδίου</string>
     <string name="field_type_boolean">Δυαδικό</string>
@@ -372,7 +372,7 @@
     <string name="pin">PIN</string>
     <string name="unlock">Ξεκλείδωμα</string>
     <string name="thirty_minutes">30 λεπτά</string>
-    <string name="set_pin_description">Ορίστε τον κωδικό PIN για να ξεκλειδώσετε το Bitwarden. Οι ρυθμίσεις PIN θα επαναρυθμιστούν αν αποσυνδεθείτε πλήρως από την εφαρμογή.</string>
+    <string name="set_pin_description">Ορίστε τον κωδικό PIN για να ξεκλειδώσετε το YoloVault. Οι ρυθμίσεις PIN θα επαναρυθμιστούν αν αποσυνδεθείτε πλήρως από την εφαρμογή.</string>
     <string name="logged_in_as_on">Συνδεθήκατε ως %1$s στις %2$s.</string>
     <string name="vault_locked_master_password">Το θυσαυ/κιό σας είναι κλειδωμένο. Επαληθεύστε τον κύριο κωδικό για να συνεχίσετε.</string>
     <string name="vault_locked_pin">Το θυσαυ/κιό σας είναι κλειδωμένο. Επαληθεύστε τον κωδικό PIN για να συνεχίσετε.</string>
@@ -386,7 +386,7 @@
     <string name="clear_clipboard">Εκκαθάριση πρόχειρου</string>
     <string name="clear_clipboard_description">Αυτόματη εκκαθάριση αντιγραμμένων τιμών προχείρου.</string>
     <string name="default_uri_match_detection">Προεπιλεγμένη Ανίχνευση Αντιστοιχίας URI</string>
-    <string name="default_uri_match_detection_description">Ο έλεγχος αντιστοίχισης URI καθορίζει τον τρόπο με τον οποίο το Bitwarden αναγνωρίζει προτάσεις αυτόματης συμπλήρωσης.</string>
+    <string name="default_uri_match_detection_description">Ο έλεγχος αντιστοίχισης URI καθορίζει τον τρόπο με τον οποίο το YoloVault αναγνωρίζει προτάσεις αυτόματης συμπλήρωσης.</string>
     <string name="theme">Θέμα</string>
     <string name="theme_description">Αλλάξτε το χρωματικό θέμα της εφαρμογής</string>
     <string name="copy_notes">Αντιγραφή σημείωσης</string>
@@ -422,7 +422,7 @@
     <string name="password_generator_policy_in_effect">Μία ή περισσότερες πολιτικές του οργανισμού επηρεάζουν τις ρυθμίσεις γεννήτριας.</string>
     <string name="unable_to_save_attachment">Παρουσιάστηκε πρόβλημα κατά την αποθήκευση αυτού του συνημμένου. Εάν το πρόβλημα επιμένει, μπορείτε να το αποθηκεύσετε μέσω web vault.</string>
     <string name="save_attachment_success">Το συνημμένο αποθηκεύτηκε με επιτυχία</string>
-    <string name="autofill_tile_accessibility_required">Παρακαλώ ενεργοποιήστε την «Υπηρεσία προσβασιμότητας αυτόματης συμπλήρωσης» από τις Ρυθμίσεις του Bitwarden για να χρησιμοποιήσετε το πλακίδιο αυτόματης συμπλήρωσης.</string>
+    <string name="autofill_tile_accessibility_required">Παρακαλώ ενεργοποιήστε την «Υπηρεσία προσβασιμότητας αυτόματης συμπλήρωσης» από τις Ρυθμίσεις του YoloVault για να χρησιμοποιήσετε το πλακίδιο αυτόματης συμπλήρωσης.</string>
     <string name="autofill_tile_uri_not_found">Δεν εντοπίστηκαν πεδία κωδικού πρόσβασης</string>
     <string name="soft_deleting">Αποστολή στα απορρίμματα…</string>
     <string name="item_soft_deleted">Το στοιχείο έχει σταλεί στον κάδο απορριμμάτων.</string>
@@ -635,9 +635,9 @@
     <string name="catch_all_email_description">Χρησιμοποιήστε το ρυθμισμένο catch-all inbox του τομέα σας.</string>
     <string name="forwarded_email_description">Δημιουργήστε ένα ψευδώνυμο διεύθυνσης ηλ. ταχυδρομείου με μια εξωτερική υπηρεσία προώθησης.</string>
     <string name="accessibility_service_disclosure">Γνωστοποίηση Υπηρεσίας Προσβασιμότητας</string>
-    <string name="accessibility_disclosure_text">Το Bitwarden χρησιμοποιεί την Υπηρεσία Προσβασιμότητας για να αναζητήσει πεδία σύνδεσης σε εφαρμογές και ιστότοπους και στη συνέχεια να δημιουργήσει τα κατάλληλα αναγνωριστικά πεδίου για την εισαγωγή ονόματος χρήστη και κωδικού πρόσβασης όταν βρεθεί αντιστοιχία για την εφαρμογή ή τον ιστότοπο. Δεν αποθηκεύουμε καμία από τις πληροφορίες που μας παρέχονται από την υπηρεσία, ούτε κάνουμε καμία προσπάθεια ελέγχου οποιωνδήποτε στοιχείων στην οθόνη πέραν της εισαγωγής του κειμένου των διαπιστευτηρίων.</string>
-    <string name="accessibility_disclosure_start_up_text_1">Αυτή η ειδοποίηση απαιτείται προτού το Bitwarden μπορέσει να προσφέρει αυτόματη συμπλήρωση βάσει προσβασιμότητας.</string>
-    <string name="accessibility_disclosure_start_up_text_2">Το Bitwarden προσφέρει μια προαιρετική μέθοδο αυτόματης συμπλήρωσης που χρησιμοποιεί την Υπηρεσία Προσβασιμότητας του Android για την ανίχνευση πεδίων σύνδεσης. Αν την ενεργοποιήσετε, το Bitwarden θα αναγνωρίζει τα κατάλληλα πεδία και θα συμπληρώνει τα διαπιστευτήριά σας όταν βρεθεί αντιστοιχία.</string>
+    <string name="accessibility_disclosure_text">Το YoloVault χρησιμοποιεί την Υπηρεσία Προσβασιμότητας για να αναζητήσει πεδία σύνδεσης σε εφαρμογές και ιστότοπους και στη συνέχεια να δημιουργήσει τα κατάλληλα αναγνωριστικά πεδίου για την εισαγωγή ονόματος χρήστη και κωδικού πρόσβασης όταν βρεθεί αντιστοιχία για την εφαρμογή ή τον ιστότοπο. Δεν αποθηκεύουμε καμία από τις πληροφορίες που μας παρέχονται από την υπηρεσία, ούτε κάνουμε καμία προσπάθεια ελέγχου οποιωνδήποτε στοιχείων στην οθόνη πέραν της εισαγωγής του κειμένου των διαπιστευτηρίων.</string>
+    <string name="accessibility_disclosure_start_up_text_1">Αυτή η ειδοποίηση απαιτείται προτού το YoloVault μπορέσει να προσφέρει αυτόματη συμπλήρωση βάσει προσβασιμότητας.</string>
+    <string name="accessibility_disclosure_start_up_text_2">Το YoloVault προσφέρει μια προαιρετική μέθοδο αυτόματης συμπλήρωσης που χρησιμοποιεί την Υπηρεσία Προσβασιμότητας του Android για την ανίχνευση πεδίων σύνδεσης. Αν την ενεργοποιήσετε, το YoloVault θα αναγνωρίζει τα κατάλληλα πεδία και θα συμπληρώνει τα διαπιστευτήριά σας όταν βρεθεί αντιστοιχία.</string>
     <string name="accessibility_disclosure_start_up_text_3">Δεν αποθηκεύουμε καμία πληροφορία σχετικά με το τι εμφανίζεται στην οθόνη κατά τη χρήση της Υπηρεσίας Προσβασιμότητας και δεν ελέγχουμε κανένα στοιχείο οθόνης πέρα από την εισαγωγή διαπιστευτηρίων.</string>
     <string name="i_understand">Κατανοώ</string>
     <string name="accept">Αποδοχή</string>
@@ -646,7 +646,7 @@
     <string name="access_attempt_from_x_do_you_want_to_switch_to_this_account">Access attempt from:
 %1$s
 Do you want to switch to this account?</string>
-    <string name="new_to_bitwarden">Νέος χρήστης του Bitwarden;</string>
+    <string name="new_to_bitwarden">Νέος χρήστης του YoloVault;</string>
     <string name="get_master_passwordword_hint">Λάβετε υπόδειξη κύριου κωδικού</string>
     <string name="logging_in_as_x_on_y">Σύνδεση ως %1$s στις %2$s</string>
     <string name="not_you">Δεν είστε εσείς;</string>
@@ -716,7 +716,7 @@ Do you want to switch to this account?</string>
     <string name="session_timeout">Χρονικό όριο συνεδρίας</string>
     <string name="session_timeout_action">Ενέργεια στη λήξη χρόνου συνεδρίας</string>
     <string name="account_fingerprint_phrase">\"Φράση αποτυπώματος\" λογαριασμού</string>
-    <string name="passkey_management_explanation_long">Χρησιμοποιήστε το Bitwarden για να αποθηκεύσετε τα νέα κλειδιά πρόσβασης και συνδεθείτε με τα κλειδιά πρόσβασης που είναι αποθηκευμένα στη κρύπτη σας.</string>
+    <string name="passkey_management_explanation_long">Χρησιμοποιήστε το YoloVault για να αποθηκεύσετε τα νέα κλειδιά πρόσβασης και συνδεθείτε με τα κλειδιά πρόσβασης που είναι αποθηκευμένα στη κρύπτη σας.</string>
     <string name="autofill_services_explanation_long">Το Android Autofill Framework χρησιμοποιείται για να προσφέρει αυτόματη συμπλήρωση στοιχείων σύνδεσης σε άλλες εφαρμογές στη συσκευή σας.</string>
     <string name="use_inline_autofill_explanation_long">Χρησιμοποιήστε την ενσωματωμένη αυτόματη συμπλήρωση αν το πληκτρολόγιο σας την υποστηρίζει. Διαφορετικά, χρησιμοποιήστε την προεπιλεγμένη επικάλυψη.</string>
     <string name="additional_options">Πρόσθετες επιλογές</string>
@@ -725,12 +725,12 @@ Do you want to switch to this account?</string>
     <string name="continue_to_help_center">Συνέχεια στο κέντρο βοήθειας;</string>
     <string name="continue_to_privacy_policy">Συνέχεια στην πολιτική απορρήτου;</string>
     <string name="continue_to_device_settings">Συνέχεια στις Ρυθμίσεις της συσκευής;</string>
-    <string name="two_step_login_description_long">Κάντε τον λογαριασμό σας πιο ασφαλή με τη ρύθμιση δύο βημάτων σύνδεσης στην εφαρμογή διαδικτύου Bitwarden.</string>
-    <string name="change_master_password_description_long">Μπορείτε να αλλάξετε τον κύριο κωδικό πρόσβασης στην εφαρμογή διαδικτύου Bitwarden.</string>
+    <string name="two_step_login_description_long">Κάντε τον λογαριασμό σας πιο ασφαλή με τη ρύθμιση δύο βημάτων σύνδεσης στην εφαρμογή διαδικτύου YoloVault.</string>
+    <string name="change_master_password_description_long">Μπορείτε να αλλάξετε τον κύριο κωδικό πρόσβασης στην εφαρμογή διαδικτύου YoloVault.</string>
     <string name="learn_more_about_how_to_use_bitwarden_on_the_help_center">Μάθετε περισσότερα για το πώς να χρησιμοποιήσετε το Bitwarden στο κέντρο βοήθειας.</string>
     <string name="privacy_policy_description_long">Δείτε την πολιτική απορρήτου μας στο bitwarden.com.</string>
     <string name="explore_more_features_of_your_bitwarden_account_on_the_web_app">Εξερευνήστε περισσότερες δυνατότητες του Bitwarden λογαριασμού σας, στην εφαρμογή διαδικτύου.</string>
-    <string name="learn_about_organizations_description_long">Το Bitwarden σας επιτρέπει να μοιράζεστε τα στοιχεία του vault σας με άλλους, χρησιμοποιώντας έναν λογαριασμό οργανισμού. Μάθετε περισσότερα στην ιστοσελίδα bitwarden.com.</string>
+    <string name="learn_about_organizations_description_long">Το YoloVault σας επιτρέπει να μοιράζεστε τα στοιχεία του vault σας με άλλους, χρησιμοποιώντας έναν λογαριασμό οργανισμού. Μάθετε περισσότερα στην ιστοσελίδα bitwarden.com.</string>
     <string name="created_x">Δημιουργήθηκε %1$s</string>
     <string name="your_organization_requires_you_to_set_a_master_password">Ο οργανισμός σας απαιτεί να ορίσετε έναν κύριο κωδικό πρόσβασης.</string>
     <string name="set_up_an_unlock_option_to_change_your_vault_timeout_action">Ρυθμίστε μια επιλογή κλειδώματος για να αλλάξετε την ενέργεια στη λήξη χρόνου του vault σας.</string>
@@ -740,8 +740,8 @@ Do you want to switch to this account?</string>
     <string name="duo_two_step_login_is_required_for_your_account">Duo σύνδεση δύο βημάτων απαιτείται για το λογαριασμό σας.</string>
     <string name="follow_the_steps_from_duo_to_finish_logging_in">Ακολουθήστε τα βήματα από το Duo για να ολοκληρώσετε τη σύνδεση.</string>
     <string name="launch_duo">Εκκίνηση Duo</string>
-    <string name="your_passkey_will_be_saved_to_your_bitwarden_vault_for_x">Το κλειδί πρόσβασής σας θα αποθηκευτεί στο Bitwarden θησαυ/κιό σας για το %1$s</string>
-    <string name="your_password_will_be_saved_to_your_bitwarden_vault_for_x">Ο κωδικός πρόσβασής σας θα αποθηκευτεί στο θησαυροφυλάκιο Bitwarden για %1$s</string>
+    <string name="your_passkey_will_be_saved_to_your_bitwarden_vault_for_x">Το κλειδί πρόσβασής σας θα αποθηκευτεί στο YoloVault θησαυ/κιό σας για το %1$s</string>
+    <string name="your_password_will_be_saved_to_your_bitwarden_vault_for_x">Ο κωδικός πρόσβασής σας θα αποθηκευτεί στο θησαυροφυλάκιο YoloVault για %1$s</string>
     <string name="passkeys_not_supported_for_this_app">Δεν υποστηρίζονται κλειδιά πρόσβασης για αυτήν την εφαρμογή</string>
     <string name="passkey_operation_failed_because_browser_is_not_privileged">Αποτυχία λειτουργίας κλειδιού πρόσβασης επειδή ο περιηγητής δεν είχει προνόμια</string>
     <string name="passkey_operation_failed_because_browser_signature_does_not_match">Η λειτουργία κλειδιού πρόσβασης απέτυχε επειδή η υπογραφή του περιηγητή δεν ταιριάζει</string>
@@ -769,13 +769,13 @@ Do you want to switch to this account?</string>
     <string name="email_verified">Η διεύθυνση ηλ. ταχυδρομείου επιβεβαιώθηκε</string>
     <string name="get_emails_from_bitwarden_for_announcements_advices_and_research_opportunities_unsubscribe_any_time">Λάβετε μηνύματα ηλ. ταχυδρομείου από το Bitwarden για ανακοινώσεις, συμβουλές και ερευνητικές ευκαιρίες. Ακυρώστε τη συνδρομή σας ανα πάσα στιγμή.</string>
     <string name="security_prioritized">Ασφάλεια, σε προτεραιότητα</string>
-    <string name="welcome_message_1">Αποθηκεύστε συνδέσεις, κάρτες και ταυτότητες στο ασφαλές θησαυ/κιό σας. Το Bitwarden χρησιμοποιεί κρυπτογράφηση από άκρο σε άκρο και μηδενικής γνώσης για να προστατεύσει ό,τι είναι σημαντικό για εσάς.</string>
+    <string name="welcome_message_1">Αποθηκεύστε συνδέσεις, κάρτες και ταυτότητες στο ασφαλές θησαυ/κιό σας. Το YoloVault χρησιμοποιεί κρυπτογράφηση από άκρο σε άκρο και μηδενικής γνώσης για να προστατεύσει ό,τι είναι σημαντικό για εσάς.</string>
     <string name="welcome_message_2">Ρυθμίστε το βιομετρικό ξεκλείδωμα και την αυτόματη συμπλήρωση για σύνδεση στους λογαριασμούς σας χωρίς να πληκτρολογήσετε ούτε ένα γράμμα.</string>
     <string name="quick_and_easy_login">Γρήγορη και εύκολη σύνδεση</string>
     <string name="level_up_your_logins">Αναβαθμίστε τις συνδέσεις σας</string>
     <string name="welcome_message_3">Χρησιμοποιήστε τη γεννήτρια για να δημιουργήσετε και να αποθηκεύσετε ισχυρούς, μοναδικούς κωδικούς πρόσβασης για όλους τους λογαριασμούς σας.</string>
     <string name="your_data_when_and_where_you_need_it">Τα δεδομένα σας, όποτε και όπου τα χρειάζεστε</string>
-    <string name="welcome_message_4">Αποθηκεύστε απεριόριστους κωδικούς πρόσβασης σε απεριόριστες συσκευές με τις εφαρμογές Bitwarden για κινητά, περιηγητές και υπολογιστές.</string>
+    <string name="welcome_message_4">Αποθηκεύστε απεριόριστους κωδικούς πρόσβασης σε απεριόριστες συσκευές με τις εφαρμογές YoloVault για κινητά, περιηγητές και υπολογιστές.</string>
     <string name="remove_passkey">Αφαίρεση κλειδιού πρόσβασης</string>
     <string name="passkey_removed">Το κλειδί πρόσβασης αφαιρέθηκε</string>
     <string name="what_makes_a_password_strong">Τι κάνει έναν κωδικό πρόσβασης ισχυρό;</string>
@@ -806,8 +806,8 @@ Do you want to switch to this account?</string>
     <string name="select_the_link_in_the_email_to_verify_your_email_address_and_continue_creating_your_account">Επιλέξτε τον σύνδεσμο στο email για να επαληθεύσετε τη διεύθυνση email σας και να συνεχίσετε τη δημιουργία του λογαριασμού σας.</string>
     <string name="change_email_address">Αλλαγή διεύθυνσης ηλ. ταχυδρομείου</string>
     <string name="next">Επόμενο</string>
-    <string name="bitwarden_cannot_recover_a_lost_or_forgotten_master_password">Το Bitwarden δεν μπορεί να ανακτήσει έναν χαμένο ή ξεχασμένο κύριο κωδικό πρόσβασης.</string>
-    <string name="bitwarden_cannot_reset_a_lost_or_forgotten_master_password">Το Bitwarden δεν μπορεί να ανακτήσει έναν χαμένο ή ξεχασμένο κύριο κωδικό πρόσβασης.</string>
+    <string name="bitwarden_cannot_recover_a_lost_or_forgotten_master_password">Το YoloVault δεν μπορεί να ανακτήσει έναν χαμένο ή ξεχασμένο κύριο κωδικό πρόσβασης.</string>
+    <string name="bitwarden_cannot_reset_a_lost_or_forgotten_master_password">Το YoloVault δεν μπορεί να ανακτήσει έναν χαμένο ή ξεχασμένο κύριο κωδικό πρόσβασης.</string>
     <string name="choose_your_master_password">Επιλέξτε τον κύριο κωδικό πρόσβασης σας</string>
     <string name="choose_a_unique_and_strong_password_to_keep_your_information_safe">Επιλέξτε έναν μοναδικό και ισχυρό κωδικό πρόσβασης για να διατηρήσετε τις πληροφορίες σας ασφαλείς.</string>
     <plurals name="minimum_characters">
@@ -825,10 +825,10 @@ Do you want to switch to this account?</string>
     <string name="choose_autofill_using_another_service_in_your_browser">Choose ‘Autofill using another service’ in your browser</string>
     <string name="choose_autofill_using_another_service_in_your_browsers">Choose ‘Autofill using another service’ in your browsers</string>
     <string name="turn_on_browser_autofill_integration">Ενεργοποίηση ενσωμάτωσης αυτόματης συμπλήρωσης προγράμματος περιήγησης</string>
-    <string name="browser_requires_special_permissions_for_bitwarden_singular">Χρησιμοποιείτε ένα πρόγραμμα περιήγησης που απαιτεί ειδικές άδειες για να συμπληρώσει αυτόματα το Bitwarden τους κωδικούς πρόσβασής σας.</string>
-    <string name="browser_requires_special_permissions_for_bitwarden_plural">Χρησιμοποιείτε προγράμματα περιήγησης που απαιτούν ειδικές άδειες για να συμπληρώσει αυτόματα το Bitwarden τους κωδικούς πρόσβασής σας.</string>
-    <string name="youre_using_a_browser_that_requires_special_permissions_singular">Χρησιμοποιείτε ένα πρόγραμμα περιήγησης που απαιτεί ειδικές άδειες για να συμπληρώσει αυτόματα το Bitwarden τους κωδικούς πρόσβασής σας. Ενεργοποιήστε την προτιμώμενη ενσωμάτωση αυτόματης συμπλήρωσης παρακάτω.</string>
-    <string name="youre_using_browsers_that_require_special_permissions_plural">You’re using browsers that require special permissions for Bitwarden to autofill your passwords. Enable your preferred autofill integration below.</string>
+    <string name="browser_requires_special_permissions_for_bitwarden_singular">Χρησιμοποιείτε ένα πρόγραμμα περιήγησης που απαιτεί ειδικές άδειες για να συμπληρώσει αυτόματα το YoloVault τους κωδικούς πρόσβασής σας.</string>
+    <string name="browser_requires_special_permissions_for_bitwarden_plural">Χρησιμοποιείτε προγράμματα περιήγησης που απαιτούν ειδικές άδειες για να συμπληρώσει αυτόματα το YoloVault τους κωδικούς πρόσβασής σας.</string>
+    <string name="youre_using_a_browser_that_requires_special_permissions_singular">Χρησιμοποιείτε ένα πρόγραμμα περιήγησης που απαιτεί ειδικές άδειες για να συμπληρώσει αυτόματα το YoloVault τους κωδικούς πρόσβασής σας. Ενεργοποιήστε την προτιμώμενη ενσωμάτωση αυτόματης συμπλήρωσης παρακάτω.</string>
+    <string name="youre_using_browsers_that_require_special_permissions_plural">You’re using browsers that require special permissions for YoloVault to autofill your passwords. Enable your preferred autofill integration below.</string>
     <string name="use_autofill_to_log_into_your_accounts">Χρήση της αυτόματης συμπλήρωσης για τη σύνδεση σε λογαριασμούς με ένα μόνο πάτημα.</string>
     <string name="turn_on_later">Ενεργοποίηση αργότερα</string>
     <string name="turn_on_autofill_later">Ενεργοποίηση αυτόματης συμπλήρωσης αργότερα;</string>
@@ -853,7 +853,7 @@ Do you want to switch to this account?</string>
     <string name="do_you_have_a_computer_available">Έχετε κάποιον υπολογιστή διαθέσιμο;</string>
     <string name="the_following_instructions_will_guide_you_through_importing_logins">Οι ακόλουθες οδηγίες θα σας καθοδηγήσουν κατά την εισαγωγή συνδέσεων από τον σταθερό υπολογιστή ή laptop σας</string>
     <string name="import_logins">Εισαγωγή Συνδέσεων</string>
-    <string name="from_your_computer_follow_these_instructions_to_export_saved_passwords">Από τον υπολογιστή σας, ακολουθήστε αυτές τις οδηγίες για να εξαγάγετε αποθηκευμένους κωδικούς πρόσβασης από το πρόγραμμα περιήγησης ή άλλο διαχειριστή κωδικών πρόσβασης. Στη συνέχεια, εισαγάγετε τους με ασφάλεια στο Bitwarden.</string>
+    <string name="from_your_computer_follow_these_instructions_to_export_saved_passwords">Από τον υπολογιστή σας, ακολουθήστε αυτές τις οδηγίες για να εξαγάγετε αποθηκευμένους κωδικούς πρόσβασης από το πρόγραμμα περιήγησης ή άλλο διαχειριστή κωδικών πρόσβασης. Στη συνέχεια, εισαγάγετε τους με ασφάλεια στο YoloVault.</string>
     <string name="give_your_vault_a_head_start">Δώστε στη κρύπτη σας ένα πλεονέκτημα</string>
     <string name="class_3_biometrics_description">Το ξεκλείδωμα με βιομετρικά στοιχεία απαιτεί ισχυρή βιομετρική πιστοποίηση και μπορεί να μην είναι συμβατό με όλες τις βιομετρικές επιλογές σε αυτή τη συσκευή.</string>
     <string name="class_2_biometrics_description">Το ξεκλείδωμα με βιομετρικά στοιχεία απαιτεί ισχυρή βιομετρική πιστοποίηση και δεν είναι συμβατό με τις επιλογές βιομετρικών στοιχείων που είναι διαθέσιμες σε αυτήν τη συσκευή.</string>
@@ -866,9 +866,9 @@ Do you want to switch to this account?</string>
     <string name="on_your_computer_open_a_new_browser_tab_and_go_to_vault_bitwarden_com">Στον υπολογιστή σας, ανοίξτε μια νέα καρτέλα του προγράμματος περιήγησης και <annotation emphasis="bold">πηγαίνετε στο <annotation arg="0">%1$s</annotation></annotation></string>
     <string name="log_in_to_the_bitwarden_web_app">Συνδεθείτε στην εφαρμογή ιστού Bitwarden.</string>
     <string name="step_2_of_3">Βήμα 2 από 3</string>
-    <string name="log_in_to_bitwarden">Σύνδεση στο Bitwarden</string>
+    <string name="log_in_to_bitwarden">Σύνδεση στο YoloVault</string>
     <string name="step_3_of_3">Βήμα 3 από 3</string>
-    <string name="import_logins_to_bitwarden">Εισαγωγή συνδέσεων στο Bitwarden</string>
+    <string name="import_logins_to_bitwarden">Εισαγωγή συνδέσεων στο YoloVault</string>
     <string name="in_the_bitwarden_navigation_find_the_tools_option_and_select_import_data">Στην πλοήγηση Bitwarden, <annotation emphasis="bold">βρείτε την επιλογή Εργαλεία</annotation> και <annotation emphasis="bold">επιλέξτε Εισαγωγή δεδομένων.</annotation></string>
     <string name="fill_out_the_form_and_import_your_saved_password_file">Συμπληρώστε τη φόρμα και <annotation emphasis="bold">εισάγετε το αποθηκευμένο αρχείο κωδικού πρόσβασης.</annotation></string>
     <string name="for_your_security_be_sure_to_delete_your_saved_password_file">Για την ασφάλειά σας, βεβαιωθείτε ότι <annotation emphasis="bold">διαγράψατε το αποθηκευμένο αρχείο κωδικού πρόσβασης.</annotation></string>
@@ -903,7 +903,7 @@ Do you want to switch to this account?</string>
         <item quantity="other">%d ειδοποιήσεις</item>
     </plurals>
     <string name="log_in_quickly_and_easily_across_devices">Συνδεθείτε γρήγορα και εύκολα σε όλες τις συσκευές</string>
-    <string name="bitwarden_can_notify_you_each_time_you_receive_a_new_login_request_from_another_device">Το Bitwarden μπορεί να σας ειδοποιεί κάθε φορά που λαμβάνετε ένα νέο αίτημα σύνδεσης από μια άλλη συσκευή.</string>
+    <string name="bitwarden_can_notify_you_each_time_you_receive_a_new_login_request_from_another_device">Το YoloVault μπορεί να σας ειδοποιεί κάθε φορά που λαμβάνετε ένα νέο αίτημα σύνδεσης από μια άλλη συσκευή.</string>
     <string name="skip_for_now">Παράλειψη για τώρα</string>
     <string name="done_text">Τέλος</string>
     <string name="page_number_x_of_y">%1$s από %2$s</string>
@@ -955,7 +955,7 @@ Do you want to switch to this account?</string>
     <string name="coachmark_5_of_6">5 ΑΠΟ 6</string>
     <string name="coachmark_6_of_6">6 ΑΠΟ 6</string>
     <string name="use_these_options_to_adjust_your_password_to_your_account_requirements">Χρησιμοποιήστε αυτές τις επιλογές για να προσαρμόσετε τον κωδικό πρόσβασής σας ώστε να πληροί τις απαιτήσεις της ιστοσελίδας του λογαριασμού σας.</string>
-    <string name="after_you_save_your_new_password_to_bitwarden_don_t_forget_to_update_it_on_your_account_website">Αφού αποθηκεύσετε τον νέο κωδικό πρόσβασής σας στο Bitwarden, μην ξεχάσετε να τον ενημερώσετε στην ιστοσελίδα του λογαριασμού σας.</string>
+    <string name="after_you_save_your_new_password_to_bitwarden_don_t_forget_to_update_it_on_your_account_website">Αφού αποθηκεύσετε τον νέο κωδικό πρόσβασής σας στο YoloVault, μην ξεχάσετε να τον ενημερώσετε στην ιστοσελίδα του λογαριασμού σας.</string>
     <string name="verify_your_identity">Επαλήθευση ταυτότητας</string>
     <string name="error_loading_certificate">Σφάλμα φόρτωσης πιστοποιητικού</string>
     <string name="certificate_alias">Ψευδώνυμο πιστοποιητικού</string>
@@ -966,7 +966,7 @@ Do you want to switch to this account?</string>
     <string name="unsupported_certificate_type">Μη υποστηριζόμενος τύπος πιστοποιητικού</string>
     <string name="certificate_password_incorrect">Εσφαλμένος κωδικός πρόσβασης πιστοποιητικού</string>
     <string name="invalid_certificate_chain">Μη έγκυρη αλυσίδα πιστοποιητικών</string>
-    <string name="system_certificates_are_not_as_secure_as_importing_certificates_to_bitwarden">Η χρήση πιστοποιητικού συστήματος είναι λιγότερο ασφαλής από την αποθήκευση του πιστοποιητικού με το Bitwarden. Η συνέχιση θα εμφανίσει μια λίστα διαθέσιμων πιστοποιητικών συστήματος αν υπάρχει ήδη εγκατεστημένο.</string>
+    <string name="system_certificates_are_not_as_secure_as_importing_certificates_to_bitwarden">Η χρήση πιστοποιητικού συστήματος είναι λιγότερο ασφαλής από την αποθήκευση του πιστοποιητικού με το YoloVault. Η συνέχιση θα εμφανίσει μια λίστα διαθέσιμων πιστοποιητικών συστήματος αν υπάρχει ήδη εγκατεστημένο.</string>
     <string name="link">Σύνδεσμος</string>
     <string name="passkey_operation_failed_because_host_url_is_not_present_in_request">Η λειτουργία κλειδιού πρόσβασης απέτυχε επειδή η διεύθυνση URL του διακομιστή δεν υπάρχει στο αίτημα.</string>
     <string name="passkey_operation_failed_because_app_signature_is_invalid">Η λειτουργία κλειδιού πρόσβασης απέτυχε επειδή η υπογραφή εφαρμογής είναι άκυρη.</string>
@@ -1003,7 +1003,7 @@ Do you want to switch to this account?</string>
     <string name="experiencing_an_issue">Αντιμετωπίζετε πρόβλημα;</string>
     <string name="enable_temporary_logging_to_collect_and_inspect_logs_locally">Ενεργοποιήστε την προσωρινή καταγραφή για να συλλέξετε και να επιθεωρήσετε αρχεία καταγραφής τοπικά. Όταν είναι ενεργοποιημένη, μπορεί να καταγράφονται καταστάσεις εφαρμογής και κλήσεις δικτύου — ποτέ ευαίσθητες πληροφορίες θησαυροφυλακίου.</string>
     <string name="to_get_started_set_a_logging_duration">Για να ξεκινήσετε, ορίστε μια διάρκεια καταγραφής. Η καταγραφή θα απενεργοποιηθεί αυτόματα μετά από αυτό το διάστημα, δίνοντάς σας χρόνο να καταγράψετε δραστηριότητα κατά την αναπαραγωγή τυχόν προβλημάτων.</string>
-    <string name="logs_will_be_automatically_deleted_after_30_days">Τα αρχεία καταγραφής θα διαγράφονται αυτόματα μετά από 30 ημέρες. Το Bitwarden μπορεί να έχει πρόσβαση στα δεδομένα καταγραφής σας μόνο όταν τα μοιράζεστε.</string>
+    <string name="logs_will_be_automatically_deleted_after_30_days">Τα αρχεία καταγραφής θα διαγράφονται αυτόματα μετά από 30 ημέρες. Το YoloVault μπορεί να έχει πρόσβαση στα δεδομένα καταγραφής σας μόνο όταν τα μοιράζεστε.</string>
     <string name="for_details_on_what_is_and_isnt_logged">Για λεπτομέρειες σχετικά με το τι καταγράφεται και τι όχι, επισκεφτείτε το\n<annotation link="helpCenter">Κέντρο βοήθειας Bitwarden.</annotation></string>
     <string name="logging_duration">Διάρκεια καταγραφής</string>
     <string name="flight_recorder_one_hour">1 ώρα</string>
@@ -1035,24 +1035,24 @@ Do you want to switch to this account?</string>
     <string name="unable_to_read_certificate">Δεν είναι δυνατή η ανάγνωση του πιστοποιητικού.</string>
     <string name="cannot_delete_your_account">Δεν είναι δυνατή η διαγραφή του λογαριασμού σας</string>
     <string name="cannot_delete_your_account_explanation">Αυτή η ενέργεια δεν μπορεί να ολοκληρωθεί επειδή ο λογαριασμός σας ανήκει σε έναν οργανισμό. Επικοινωνήστε με το διαχειριστή του οργανισμού σας για πρόσθετες λεπτομέρειες.</string>
-    <string name="this_account_will_soon_be_deleted_log_in_at_x_to_continue_using_bitwarden">Αυτός ο λογαριασμός θα διαγραφεί σύντομα. Συνδεθείτε στο %1$s για να συνεχίσετε να χρησιμοποιείτε το Bitwarden.</string>
+    <string name="this_account_will_soon_be_deleted_log_in_at_x_to_continue_using_bitwarden">Αυτός ο λογαριασμός θα διαγραφεί σύντομα. Συνδεθείτε στο %1$s για να συνεχίσετε να χρησιμοποιείτε το YoloVault.</string>
     <string name="view_file_send">Προβολή Send αρχείου</string>
     <string name="view_text_send">Προβολή Send κειμένου</string>
     <string name="delete_send">Διαγραφή Send</string>
     <string name="missing_send_resync_your_vault">Λείπει το Send, επανασυγχρονίστε το θησαυροφυλάκιό σας</string>
     <string name="use_dynamic_colors">Χρήση δυναμικών χρωμάτων</string>
     <string name="use_dynamic_colors_question">Χρήση δυναμικών χρωμάτων;</string>
-    <string name="dynamic_colors_may_not_adhere_to_accessibility_guidelines">Αυτό το χρωματικό σχήμα εφαρμόζει αυτόματα χρώματα συστήματος στο Bitwarden με βάση την τρέχουσα ταπετσαρία σας. Αυτά τα χρώματα μπορεί να μην πληρούν όλες τις οδηγίες προσβασιμότητας.</string>
+    <string name="dynamic_colors_may_not_adhere_to_accessibility_guidelines">Αυτό το χρωματικό σχήμα εφαρμόζει αυτόματα χρώματα συστήματος στο YoloVault με βάση την τρέχουσα ταπετσαρία σας. Αυτά τα χρώματα μπορεί να μην πληρούν όλες τις οδηγίες προσβασιμότητας.</string>
     <string name="passkey_operation_failed_because_browser_x_is_not_trusted">Η λειτουργία κλειδιού πρόσβασης απέτυχε επειδή το πρόγραμμα περιήγησης (%1$s) δεν αναγνωρίζεται. Επιλέξτε «Εμπιστοσύνη» για να προσθέσετε το %1$s στη λίστα τοπικά αξιόπιστων εφαρμογών.</string>
     <string name="passkey_operation_failed_because_the_browser_is_not_trusted">Η λειτουργία κλειδιού πρόσβασης απέτυχε επειδή το πρόγραμμα περιήγησης δεν είναι αξιόπιστο.</string>
     <string name="trust">Εμπιστοσύνη</string>
-    <string name="trusted_by_you_learn_more">Αυτές είναι εφαρμογές ή προγράμματα περιήγησης που το Bitwarden δεν εμπιστεύεται από προεπιλογή, αλλά εσείς τα εμπιστεύεστε για την εκτέλεση λειτουργιών κλειδιού πρόσβασης.</string>
-    <string name="trusted_by_community_learn_more">Αυτές είναι εφαρμογές που δεν περιλαμβάνονται στο Google Play Store, αλλά το Bitwarden τις εμπιστεύεται για την εκτέλεση λειτουργιών κλειδιού πρόσβασης αφού μέλη της κοινότητας τις χρησιμοποιήσουν και τις αναφέρουν ως ασφαλείς.</string>
+    <string name="trusted_by_you_learn_more">Αυτές είναι εφαρμογές ή προγράμματα περιήγησης που το YoloVault δεν εμπιστεύεται από προεπιλογή, αλλά εσείς τα εμπιστεύεστε για την εκτέλεση λειτουργιών κλειδιού πρόσβασης.</string>
+    <string name="trusted_by_community_learn_more">Αυτές είναι εφαρμογές που δεν περιλαμβάνονται στο Google Play Store, αλλά το YoloVault τις εμπιστεύεται για την εκτέλεση λειτουργιών κλειδιού πρόσβασης αφού μέλη της κοινότητας τις χρησιμοποιήσουν και τις αναφέρουν ως ασφαλείς.</string>
     <string name="trusted_by_google_learn_more">Αυτές είναι εφαρμογές που η Google θεωρεί ασφαλείς και είναι διαθέσιμες στο Play Store της Google.</string>
     <string name="trusted_by_you">Αξιόπιστες από εσάς</string>
     <string name="trusted_by_the_community">Αξιόπιστες από την Κοινότητα</string>
     <string name="trusted_by_google">Αξιόπιστες από την Google</string>
-    <string name="privileged_apps_description">Για την προστασία των χρηστών από απόπειρες phishing, από προεπιλογή, το Bitwarden ολοκληρώνει λειτουργίες κλειδιού πρόσβασης μόνο μέσω εφαρμογών ή προγραμμάτων περιήγησης που εμπιστεύονται η Google ή η κοινότητα του Bitwarden.</string>
+    <string name="privileged_apps_description">Για την προστασία των χρηστών από απόπειρες phishing, από προεπιλογή, το YoloVault ολοκληρώνει λειτουργίες κλειδιού πρόσβασης μόνο μέσω εφαρμογών ή προγραμμάτων περιήγησης που εμπιστεύονται η Google ή η κοινότητα του YoloVault.</string>
     <string name="about_privileged_applications">Σχετικά με τις προνομιούχες εφαρμογές</string>
     <string name="learn_more_about_privileged_apps">Μάθετε περισσότερα για τις προνομιούχες εφαρμογές</string>
     <string name="privileged_apps">Προνομιούχες εφαρμογές</string>
@@ -1116,7 +1116,7 @@ Do you want to switch to this account?</string>
     <string name="data_backup_title">Αντίγραφο δεδομένων</string>
     <string name="data_backup_message">Τα δεδομένα του Bitwarden Authenticator αποθηκεύονται σε ένα αντίγραφο ασφαλείας και μπορούν να ανακτηθούν με την προγραμματισμένη δημιουργία εφεδρικών αντιγράφων της συσκευής σας.</string>
     <string name="import_2fas_password_protected_not_supported">Η εισαγωγή από αρχεία του 2FAS με κωδικό πρόσβασης δεν υποστηρίζεται. Δοκιμάστε ξανά με ένα αρχείο που δεν προστατεύεται με κωδικό πρόσβασης.</string>
-    <string name="import_bitwarden_unsupported_format">Η εισαγωγή αρχείων CSV του Bitwarden δεν υποστηρίζεται. Δοκιμάστε ξανά με ένα εξαχθέν αρχείο JSON.</string>
+    <string name="import_bitwarden_unsupported_format">Η εισαγωγή αρχείων CSV του YoloVault δεν υποστηρίζεται. Δοκιμάστε ξανά με ένα εξαχθέν αρχείο JSON.</string>
     <string name="download_bitwarden_card_title">Λήψη της εφαρμογής Bitwarden</string>
     <string name="download_bitwarden_card_message">Αποθηκεύστε όλες τις συνδέσεις σας και συγχρονίστε απευθείας τους κωδικούς επαλήθευσης με το Authenticator.</string>
     <string name="download_now">Λήψη τώρα</string>
@@ -1147,10 +1147,10 @@ Do you want to switch to this account?</string>
     <string name="get_help">Λήψη βοήθειας</string>
     <string name="error_cannot_decrypt">[σφάλμα: δεν είναι δυνατή η αποκρυπτογράφηση]</string>
     <string name="copy_error_report">Αντιγραφή αναφοράς σφάλματος</string>
-    <string name="bitwarden_could_not_decrypt_this_vault_item_description_long">Το Bitwarden δεν μπόρεσε να αποκρυπτογραφήσει αυτό το αντικείμενο θησαυροφυλακίου. Αντιγράψτε και μοιραστείτε αυτήν την αναφορά σφάλματος με την ομάδα υποστήριξης για να αποφύγετε περαιτέρω απώλεια δεδομένων.</string>
+    <string name="bitwarden_could_not_decrypt_this_vault_item_description_long">Το YoloVault δεν μπόρεσε να αποκρυπτογραφήσει αυτό το αντικείμενο θησαυροφυλακίου. Αντιγράψτε και μοιραστείτε αυτήν την αναφορά σφάλματος με την ομάδα υποστήριξης για να αποφύγετε περαιτέρω απώλεια δεδομένων.</string>
     <plurals name="bitwarden_could_not_decrypt_x_vault_item_copy_and_share_description_long">
-        <item quantity="one">Το Bitwarden δεν μπόρεσε να αποκρυπτογραφήσει %1$d αντικείμενο θησαυροφυλακίου. Αντιγράψτε και μοιραστείτε αυτήν την αναφορά σφάλματος με την ομάδα υποστήριξης για να αποφύγετε περαιτέρω απώλεια δεδομένων.</item>
-        <item quantity="other">Το Bitwarden δεν μπόρεσε να αποκρυπτογραφήσει %1$d αντικείμενα θησαυροφυλακίου. Αντιγράψτε και μοιραστείτε αυτήν την αναφορά σφάλματος με την ομάδα υποστήριξης για να αποφύγετε περαιτέρω απώλεια δεδομένων.</item>
+        <item quantity="one">Το YoloVault δεν μπόρεσε να αποκρυπτογραφήσει %1$d αντικείμενο θησαυροφυλακίου. Αντιγράψτε και μοιραστείτε αυτήν την αναφορά σφάλματος με την ομάδα υποστήριξης για να αποφύγετε περαιτέρω απώλεια δεδομένων.</item>
+        <item quantity="other">Το YoloVault δεν μπόρεσε να αποκρυπτογραφήσει %1$d αντικείμενα θησαυροφυλακίου. Αντιγράψτε και μοιραστείτε αυτήν την αναφορά σφάλματος με την ομάδα υποστήριξης για να αποφύγετε περαιτέρω απώλεια δεδομένων.</item>
     </plurals>
     <string name="select_a_card_for_x">Επιλέξτε μια κάρτα για %s</string>
     <string name="choose_an_identity">Choose an identity</string>
@@ -1158,8 +1158,8 @@ Do you want to switch to this account?</string>
     <string name="keep_your_credential_secure">Διατηρήστε τα διαπιστευτήριά σας ασφαλή</string>
     <string name="learn_more_about_how_to_keep_credentirals_secure">Μάθετε περισσότερα σχετικά με το πώς να διατηρείτε τα διαπιστευτήρια ασφαλή όταν χρησιμοποιείτε το «%1$s».</string>
     <string name="are_you_sure_you_want_to_use">Είστε βέβαιοι ότι θέλετε να χρησιμοποιήσετε το «%1$s»;</string>
-    <string name="default_uri_match_detection_description_advanced_options_incorrectly">Ο έλεγχος αντιστοίχισης URI καθορίζει τον τρόπο με τον οποίο το Bitwarden αναγνωρίζει προτάσεις αυτόματης συμπλήρωσης.\n<annotation emphasis="bold">Προειδοποίηση:</annotation> Η «Κανονική έκφραση» είναι μια επιλογή για προχωρημένους με αυξημένο κίνδυνο έκθεσης διαπιστευτηρίων αν χρησιμοποιηθεί λανθασμένα.</string>
-    <string name="default_uri_match_detection_description_advanced_options">Ο έλεγχος αντιστοίχισης URI καθορίζει τον τρόπο με τον οποίο το Bitwarden αναγνωρίζει προτάσεις αυτόματης συμπλήρωσης.\n<annotation emphasis="bold">Προειδοποίηση:</annotation> Το «Ξεκινά με» είναι μια επιλογή για προχωρημένους με αυξημένο κίνδυνο έκθεσης διαπιστευτηρίων.</string>
+    <string name="default_uri_match_detection_description_advanced_options_incorrectly">Ο έλεγχος αντιστοίχισης URI καθορίζει τον τρόπο με τον οποίο το YoloVault αναγνωρίζει προτάσεις αυτόματης συμπλήρωσης.\n<annotation emphasis="bold">Προειδοποίηση:</annotation> Η «Κανονική έκφραση» είναι μια επιλογή για προχωρημένους με αυξημένο κίνδυνο έκθεσης διαπιστευτηρίων αν χρησιμοποιηθεί λανθασμένα.</string>
+    <string name="default_uri_match_detection_description_advanced_options">Ο έλεγχος αντιστοίχισης URI καθορίζει τον τρόπο με τον οποίο το YoloVault αναγνωρίζει προτάσεις αυτόματης συμπλήρωσης.\n<annotation emphasis="bold">Προειδοποίηση:</annotation> Το «Ξεκινά με» είναι μια επιλογή για προχωρημένους με αυξημένο κίνδυνο έκθεσης διαπιστευτηρίων.</string>
     <string name="advanced_option_with_increased_risk_of_exposing_credentials">Το «Ξεκινά με» είναι μια επιλογή για προχωρημένους με αυξημένο κίνδυνο έκθεσης διαπιστευτηρίων.</string>
     <string name="advanced_option_increased_risk_exposing_credentials_used_incorrectly">Η «Κανονική έκφραση» είναι μια επιλογή για προχωρημένους με αυξημένο κίνδυνο έκθεσης διαπιστευτηρίων αν χρησιμοποιηθεί λανθασμένα.</string>
     <string name="later">Αργότερα</string>
@@ -1184,17 +1184,17 @@ Do you want to switch to this account?</string>
         <item quantity="other">%1$d αντικείμενα εισήχθησαν στο θησαυροφυλάκιό σας.</item>
     </plurals>
     <string name="enable_browser_autofill_to_keep_filling_passwords">Ενεργοποιήστε την αυτόματη συμπλήρωση προγράμματος περιήγησης για να συνεχίσετε τη συμπλήρωση κωδικών πρόσβασης</string>
-    <string name="your_browser_recently_updated_how_autofill_works_singular">Το πρόγραμμα περιήγησής σας ενημερώθηκε πρόσφατα, γεγονός που απενεργοποίησε την αυτόματη συμπλήρωση του Bitwarden. Για να συνεχίσετε να συμπληρώνετε τους κωδικούς πρόσβασής σας με το Bitwarden, ενεργοποιήστε την αυτόματη συμπλήρωση προγράμματος περιήγησης στις ρυθμίσεις αυτόματης συμπλήρωσης.</string>
+    <string name="your_browser_recently_updated_how_autofill_works_singular">Το πρόγραμμα περιήγησής σας ενημερώθηκε πρόσφατα, γεγονός που απενεργοποίησε την αυτόματη συμπλήρωση του YoloVault. Για να συνεχίσετε να συμπληρώνετε τους κωδικούς πρόσβασής σας με το YoloVault, ενεργοποιήστε την αυτόματη συμπλήρωση προγράμματος περιήγησης στις ρυθμίσεις αυτόματης συμπλήρωσης.</string>
     <string name="not_now">Όχι τώρα</string>
     <string name="import_from_bitwarden">Εισαγωγή από το Bitwarden</string>
     <string name="select_account">Επιλογή λογαριασμού</string>
     <string name="no_accounts_available">Δεν υπάρχουν διαθέσιμοι λογαριασμοί</string>
-    <string name="you_dont_have_any_accounts_you_can_import_from">Δεν έχετε κανέναν λογαριασμό από τον οποίο μπορείτε να εισάγετε. Η πολιτική ασφαλείας του οργανισμού σας μπορεί να περιορίζει την εισαγωγή αντικειμένων από το Bitwarden σε άλλη εφαρμογή.</string>
+    <string name="you_dont_have_any_accounts_you_can_import_from">Δεν έχετε κανέναν λογαριασμό από τον οποίο μπορείτε να εισάγετε. Η πολιτική ασφαλείας του οργανισμού σας μπορεί να περιορίζει την εισαγωγή αντικειμένων από το YoloVault σε άλλη εφαρμογή.</string>
     <string name="import_restricted_unable_to_import_credit_cards">Η εισαγωγή περιορίζεται, δεν είναι δυνατή η εισαγωγή καρτών από αυτόν τον λογαριασμό.</string>
     <string name="verify_your_master_password">Επαληθεύστε τον κύριο κωδικό πρόσβασής σας</string>
     <string name="having_trouble_with_autofill">Αντιμετωπίζετε πρόβλημα με την αυτόματη συμπλήρωση;</string>
     <string name="access_help_and_troubleshooting_documentation_here">Πρόσβαση σε βοήθεια και τεκμηρίωση αντιμετώπισης προβλημάτων εδώ</string>
-    <string name="import_passwords_passkeys_and_other_item_types_from_your_vault">Εισαγωγή κωδικών πρόσβασης, κλειδιών πρόσβασης και άλλων τύπων αντικειμένων από το θησαυροφυλάκιο Bitwarden.</string>
+    <string name="import_passwords_passkeys_and_other_item_types_from_your_vault">Εισαγωγή κωδικών πρόσβασης, κλειδιών πρόσβασης και άλλων τύπων αντικειμένων από το θησαυροφυλάκιο YoloVault.</string>
     <string name="items_to_import">Στοιχεία προς εισαγωγή</string>
     <string name="exporting_items">Εξαγωγή στοιχείων…</string>
     <string name="passwords">Κωδικοί</string>
@@ -1283,7 +1283,7 @@ Do you want to switch to this account?</string>
     <string name="trusted">Αξιόπιστο</string>
     <string name="preview_not_available_for_files">Η προεπισκόπηση δεν είναι διαθέσιμη για αρχεία %1$s. Μπορείτε ακόμα να το κατεβάσετε για προβολή στη συσκευή σας.</string>
     <string name="this_file_is_too_large_to_preview">Αυτό το αρχείο είναι πολύ μεγάλο για προεπισκόπηση. Μπορείτε ακόμα να το κατεβάσετε για προβολή στη συσκευή σας.</string>
-    <string name="bitwarden_could_not_decrypt_this_file_so_the_preview_cannot_be_displayed">Το Bitwarden δεν μπόρεσε να αποκρυπτογραφήσει αυτό το αρχείο, επομένως η προεπισκόπηση δεν μπορεί να εμφανιστεί.</string>
+    <string name="bitwarden_could_not_decrypt_this_file_so_the_preview_cannot_be_displayed">Το YoloVault δεν μπόρεσε να αποκρυπτογραφήσει αυτό το αρχείο, επομένως η προεπισκόπηση δεν μπορεί να εμφανιστεί.</string>
     <string name="preview_unavailable_for_this_file">Η προεπισκόπηση δεν είναι διαθέσιμη για αυτό το αρχείο. Μπορείτε ακόμα να το κατεβάσετε για προβολή στη συσκευή σας.</string>
     <string name="preview_unavailable">Η προεπισκόπηση δεν είναι διαθέσιμη</string>
     <string name="download_attachment">Λήψη συνημμένου</string>
@@ -1436,15 +1436,15 @@ Do you want to switch to this account?</string>
     <string name="use_this_username">Use this username</string>
     <string name="create_login">Create login</string>
     <string name="keep_unlocking_with_biometrics">Keep unlocking with biometrics</string>
-    <string name="confirm_your_biometrics_again_to_keep_using_them">Confirm your biometrics again to keep using them to unlock Bitwarden.</string>
+    <string name="confirm_your_biometrics_again_to_keep_using_them">Confirm your biometrics again to keep using them to unlock YoloVault.</string>
     <string name="turn_off">Turn off</string>
     <string name="turn_off_biometric_question">Turn off biometrics?</string>
     <string name="unlocking_will_require_your_master_password">Unlocking will require your master password. You can turn biometrics back on in Settings.</string>
     <string name="set_up_autofill">Ρύθμιση αυτόματης συμπλήρωσης</string>
-    <string name="bitwarden_can_suggest_your_passwords_and_other_credentials">Το Bitwarden μπορεί να προτείνει τους κωδικούς πρόσβασής σας και άλλα διαπιστευτήρια όταν συνδέεστε σε εφαρμογές και ιστοσελίδες.</string>
+    <string name="bitwarden_can_suggest_your_passwords_and_other_credentials">Το YoloVault μπορεί να προτείνει τους κωδικούς πρόσβασής σας και άλλα διαπιστευτήρια όταν συνδέεστε σε εφαρμογές και ιστοσελίδες.</string>
     <string name="dont_remind_me_again">Don’t remind me again</string>
     <string name="turn_on_autofill_in_x">Turn on autofill in %1$s</string>
-    <string name="x_needs_one_more_setting_before_bitwarden_can_fill_your_passwords">%1$s needs one more setting before Bitwarden can fill your passwords.</string>
+    <string name="x_needs_one_more_setting_before_bitwarden_can_fill_your_passwords">%1$s needs one more setting before YoloVault can fill your passwords.</string>
     <string name="turn_on_in_x">Turn on in %1$s</string>
     <string name="having_trouble_get_help">Having trouble? Get help</string>
     <string name="text_to_share_required">Text to share (required)</string>

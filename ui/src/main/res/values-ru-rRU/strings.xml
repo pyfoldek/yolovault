@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="about">О Bitwarden</string>
+    <string name="about">О YoloVault</string>
     <string name="add_folder">Добавить папку</string>
     <string name="add_item">Добавить элемент</string>
     <string name="an_error_has_occurred">Произошла ошибка</string>
@@ -75,9 +75,9 @@
     <string name="yes">Да</string>
     <string name="account">Аккаунт</string>
     <string name="account_created_success">Ваш новый аккаунт создан!</string>
-    <string name="set_bitwarden_as_passkey_manager_description">Установите Bitwarden в качестве провайдера passkey в настройках устройства.</string>
+    <string name="set_bitwarden_as_passkey_manager_description">Установите YoloVault в качестве провайдера passkey в настройках устройства.</string>
     <string name="avoid_ambiguous_characters">Избегать неоднозначных символов</string>
-    <string name="bitwarden_autofill_service">Служба автозаполнения Bitwarden</string>
+    <string name="bitwarden_autofill_service">Служба автозаполнения YoloVault</string>
     <string name="change_master_password">Изменить мастер-пароль</string>
     <string name="close">Закрыть</string>
     <string name="close_app">Закрыть приложение</string>
@@ -108,7 +108,7 @@
     <string name="vault_timeout_log_out_confirmation_title">Установить тайм-аут сессии для “Выход”?</string>
     <string name="vault_timeout_log_out_confirmation_message">По истечении тайм-аута ваша сессия будет завершена. Для повторной авторизации и получения доступа к хранилищу, вам потребуется подключение к интернету. Ваши настройки и PIN-код, сохраненные на этом устройстве, не изменятся.</string>
     <string name="logging_in">Вход…</string>
-    <string name="login_to_bitwarden">Войти в Bitwarden</string>
+    <string name="login_to_bitwarden">Войти в YoloVault</string>
     <string name="master_password_confirmation_val_message">Неверное подтверждение пароля.</string>
     <string name="master_password_description">Мастер-пароль – это ключ к вашему защищенному хранилищу. Он очень важен, поэтому не забывайте его. Восстановить мастер-пароль невозможно.</string>
     <string name="master_password_hint">Подсказка к мастер-паролю (необяз.)</string>
@@ -178,7 +178,7 @@
     <string name="no_items_for_vault">В вашем хранилище нет элементов, совпадающих с \"%1$s\"</string>
     <string name="search_for_a_login_or_add_a_new_login">Поиск или добавление нового логина</string>
     <string name="disabled">Отключено</string>
-    <string name="bitwarden_autofill_service_alert2">Самый простой способ добавить новые логины в ваше хранилище – это служба автозаполнения Bitwarden. Дополнительные сведения об использовании службы автозаполнения Bitwarden в разделе “Настройки”.</string>
+    <string name="bitwarden_autofill_service_alert2">Самый простой способ добавить новые логины в ваше хранилище – это служба автозаполнения YoloVault. Дополнительные сведения об использовании службы автозаполнения YoloVault в разделе “Настройки”.</string>
     <string name="autofill_noun">Автозаполнение</string>
     <string name="autofill_verb">Автозаполнение</string>
     <string name="autofill_or_view">Выполнить автозаполнение или просмотреть этот элемент?</string>
@@ -299,7 +299,7 @@
     <string name="no_items_folder">В этой папке нет элементов.</string>
     <string name="no_items_trash">В корзине нет элементов.</string>
     <string name="autofill_accessibility_summary">Помощь в заполнении имени пользователя и пароля в других приложениях и в интернете.</string>
-    <string name="autofill_service_description">Служба автозаполнения Bitwarden использует фреймворк автозаполнения Android для заполнения логинов, номеров карт и личной информации в других приложениях на устройстве.</string>
+    <string name="autofill_service_description">Служба автозаполнения YoloVault использует фреймворк автозаполнения Android для заполнения логинов, номеров карт и личной информации в других приложениях на устройстве.</string>
     <string name="we_were_unable_to_automatically_open_the_autofill_settings">Не удалось автоматически открыть меню настроек автозаполнения Android. Вы можете перейти в меню настроек автозаполнения вручную из настроек Android.</string>
     <string name="custom_field_name">Название пользовательского поля</string>
     <string name="field_type_boolean">Логическое</string>
@@ -376,7 +376,7 @@
     <string name="pin">PIN-код</string>
     <string name="unlock">Разблокировать</string>
     <string name="thirty_minutes">30 минут</string>
-    <string name="set_pin_description">Ваш PIN-код должен состоять как минимум из 4 символов. Настройки PIN-кода будут сброшены, если вы выполните выход из приложения Bitwarden.</string>
+    <string name="set_pin_description">Ваш PIN-код должен состоять как минимум из 4 символов. Настройки PIN-кода будут сброшены, если вы выполните выход из приложения YoloVault.</string>
     <string name="logged_in_as_on">На %2$s авторизован %1$s.</string>
     <string name="vault_locked_master_password">Ваше хранилище заблокировано. Для продолжения введите мастер-пароль.</string>
     <string name="vault_locked_pin">Ваше хранилище заблокировано. Для продолжения введите PIN-код.</string>
@@ -390,7 +390,7 @@
     <string name="clear_clipboard">Очистить буфер обмена</string>
     <string name="clear_clipboard_description">Автоматически удалять скопированные значения из буфера обмена.</string>
     <string name="default_uri_match_detection">Обнаружение совпадения URI по умолчанию</string>
-    <string name="default_uri_match_detection_description">Обнаружение соответствия URI определяет, как Bitwarden идентифицирует предложения по автозаполнению.</string>
+    <string name="default_uri_match_detection_description">Обнаружение соответствия URI определяет, как YoloVault идентифицирует предложения по автозаполнению.</string>
     <string name="theme">Тема</string>
     <string name="theme_description">Изменение цветовой темы приложения</string>
     <string name="copy_notes">Скопировать заметку</string>
@@ -426,7 +426,7 @@
     <string name="password_generator_policy_in_effect">На настройки генератора влияют одна или несколько политик организации</string>
     <string name="unable_to_save_attachment">Возникла проблема с сохранением этого вложения. Если проблема не исчезнет, вы можете сохранить его из веб-хранилища.</string>
     <string name="save_attachment_success">Вложение успешно сохранено</string>
-    <string name="autofill_tile_accessibility_required">Пожалуйста, включите ”Службу специальных возможностей” автозаполнения в настройках Bitwarden для использования панели автозаполнения.</string>
+    <string name="autofill_tile_accessibility_required">Пожалуйста, включите ”Службу специальных возможностей” автозаполнения в настройках YoloVault для использования панели автозаполнения.</string>
     <string name="autofill_tile_uri_not_found">Полей ввода пароля не обнаружено</string>
     <string name="soft_deleting">Отправка в корзину…</string>
     <string name="item_soft_deleted">Элемент отправлен в корзину.</string>
@@ -643,9 +643,9 @@
     <string name="catch_all_email_description">Использовать общий email домена.</string>
     <string name="forwarded_email_description">Создать псевдоним электронной почты для внешней службы пересылки.</string>
     <string name="accessibility_service_disclosure">Раскрытие информации о службе специальных возможностей</string>
-    <string name="accessibility_disclosure_text">Bitwarden использует службу специальных возможностей для поиска полей авторизации в приложениях и на сайтах, после чего определяет подходящие идентификаторы полей для заполнения логина и пароля если совпадение найдено. Мы не храним никакую информацию, предоставленную нам службой, и не предпринимаем никаких попыток контролировать какие-либо элементы на экране, кроме заполнения учетных данных в текстовом виде.</string>
-    <string name="accessibility_disclosure_start_up_text_1">Это уведомление необходимо для того, чтобы Bitwarden смог предложить автозаполнение на основе специальных возможностей.</string>
-    <string name="accessibility_disclosure_start_up_text_2">Bitwarden предлагает дополнительный метод автозаполнения, который использует службу специальных возможностей Android для определения полей для логина. Если вы включите его, Bitwarden определит соответствующие поля и введет ваши учетные данные, когда будет найдено совпадение.</string>
+    <string name="accessibility_disclosure_text">YoloVault использует службу специальных возможностей для поиска полей авторизации в приложениях и на сайтах, после чего определяет подходящие идентификаторы полей для заполнения логина и пароля если совпадение найдено. Мы не храним никакую информацию, предоставленную нам службой, и не предпринимаем никаких попыток контролировать какие-либо элементы на экране, кроме заполнения учетных данных в текстовом виде.</string>
+    <string name="accessibility_disclosure_start_up_text_1">Это уведомление необходимо для того, чтобы YoloVault смог предложить автозаполнение на основе специальных возможностей.</string>
+    <string name="accessibility_disclosure_start_up_text_2">YoloVault предлагает дополнительный метод автозаполнения, который использует службу специальных возможностей Android для определения полей для логина. Если вы включите его, YoloVault определит соответствующие поля и введет ваши учетные данные, когда будет найдено совпадение.</string>
     <string name="accessibility_disclosure_start_up_text_3">Мы не храним никакой информации о том, что отображается на экране, пока вы пользуетесь службой специальных возможностей, и мы не контролируем никакие элементы на экране, кроме ввода учетных данных.</string>
     <string name="i_understand">Я понимаю</string>
     <string name="accept">Принять</string>
@@ -654,7 +654,7 @@
     <string name="access_attempt_from_x_do_you_want_to_switch_to_this_account">Попытка доступа с:
 %1$s
 Хотите переключиться на этот аккаунт?</string>
-    <string name="new_to_bitwarden">Впервые на Bitwarden?</string>
+    <string name="new_to_bitwarden">Впервые на YoloVault?</string>
     <string name="get_master_passwordword_hint">Получить подсказку к мастер-паролю</string>
     <string name="logging_in_as_x_on_y">Войти как %1$s на %2$s</string>
     <string name="not_you">Не вы?</string>
@@ -724,8 +724,8 @@
     <string name="session_timeout">Тайм-аут сессии</string>
     <string name="session_timeout_action">Действие при тайм-ауте сессии</string>
     <string name="account_fingerprint_phrase">Фраза отпечатка аккаунта</string>
-    <string name="passkey_management_explanation_long">Использовать Bitwarden для сохранения новых passkeys и авторизации при помощи passkeys, хранящимися в вашем хранилище.</string>
-    <string name="autofill_services_explanation_long">Разрешите Bitwarden использовать ваши сохраненные логины для входа в другие приложения на вашем устройстве.</string>
+    <string name="passkey_management_explanation_long">Использовать YoloVault для сохранения новых passkeys и авторизации при помощи passkeys, хранящимися в вашем хранилище.</string>
+    <string name="autofill_services_explanation_long">Разрешите YoloVault использовать ваши сохраненные логины для входа в другие приложения на вашем устройстве.</string>
     <string name="use_inline_autofill_explanation_long">Выберите, как будут отображаться предложения автозаполнения при входе в другие приложения на вашем устройстве.</string>
     <string name="additional_options">Дополнительные настройки</string>
     <string name="continue_to_web_app">Перейти к веб-приложению?</string>
@@ -733,12 +733,12 @@
     <string name="continue_to_help_center">Перейти в справочный центр?</string>
     <string name="continue_to_privacy_policy">Перейти к политике конфиденциальности?</string>
     <string name="continue_to_device_settings">Перейти к настройкам устройства?</string>
-    <string name="two_step_login_description_long">Сделайте ваш аккаунт более защищенным, настроив двухэтапную аутентификацию в веб-приложении Bitwarden.</string>
-    <string name="change_master_password_description_long">Изменить мастер-пароль можно в веб-приложении Bitwarden.</string>
+    <string name="two_step_login_description_long">Сделайте ваш аккаунт более защищенным, настроив двухэтапную аутентификацию в веб-приложении YoloVault.</string>
+    <string name="change_master_password_description_long">Изменить мастер-пароль можно в веб-приложении YoloVault.</string>
     <string name="learn_more_about_how_to_use_bitwarden_on_the_help_center">Подробнее о том, как использовать Bitwarden, можно узнать в справочном центре.</string>
     <string name="privacy_policy_description_long">Ознакомьтесь с нашей политикой конфиденциальности на сайте bitwarden.com.</string>
     <string name="explore_more_features_of_your_bitwarden_account_on_the_web_app">Изучите дополнительные возможности вашего аккаунта Bitwarden в веб-приложении.</string>
-    <string name="learn_about_organizations_description_long">Bitwarden позволяет предоставлять доступ к элементам вашего хранилища другим пользователям с помощью организации. Более подробную информацию можно найти на сайте bitwarden.com.</string>
+    <string name="learn_about_organizations_description_long">YoloVault позволяет предоставлять доступ к элементам вашего хранилища другим пользователям с помощью организации. Более подробную информацию можно найти на сайте bitwarden.com.</string>
     <string name="created_x">Создано %1$s</string>
     <string name="your_organization_requires_you_to_set_a_master_password">Необходимо установить мастер-пароль для организации.</string>
     <string name="set_up_an_unlock_option_to_change_your_vault_timeout_action">Настройте опцию разблокировки для изменения действия по тайм-ауту хранилища.</string>
@@ -748,8 +748,8 @@
     <string name="duo_two_step_login_is_required_for_your_account">Для вашего аккаунта требуется двухэтапная аутентификация Duo.</string>
     <string name="follow_the_steps_from_duo_to_finish_logging_in">Следуйте указаниям Duo, чтобы завершить авторизацию.</string>
     <string name="launch_duo">Запустить Duo</string>
-    <string name="your_passkey_will_be_saved_to_your_bitwarden_vault_for_x">Ваш passkey будет сохранен в вашем хранилище Bitwarden для %1$s</string>
-    <string name="your_password_will_be_saved_to_your_bitwarden_vault_for_x">Ваш пароль будет сохранен в вашем хранилище Bitwarden для %1$s</string>
+    <string name="your_passkey_will_be_saved_to_your_bitwarden_vault_for_x">Ваш passkey будет сохранен в вашем хранилище YoloVault для %1$s</string>
+    <string name="your_password_will_be_saved_to_your_bitwarden_vault_for_x">Ваш пароль будет сохранен в вашем хранилище YoloVault для %1$s</string>
     <string name="passkeys_not_supported_for_this_app">Passkey не поддерживается для этого приложения</string>
     <string name="passkey_operation_failed_because_browser_is_not_privileged">Операция с Passkey не удалась, поскольку браузер не имеет привилегий</string>
     <string name="passkey_operation_failed_because_browser_signature_does_not_match">Операция с Passkey не удалась, поскольку подпись браузера не совпадает</string>
@@ -777,13 +777,13 @@
     <string name="email_verified">Email подтвержден</string>
     <string name="get_emails_from_bitwarden_for_announcements_advices_and_research_opportunities_unsubscribe_any_time">Получайте электронные письма от Bitwarden с анонсами, советами и возможностями для исследований. <annotation link="unsubscribe">Отписаться</annotation> можно в любое время.</string>
     <string name="security_prioritized">Безопасность, приоритет</string>
-    <string name="welcome_message_1">Сохраняйте логины, карты и личную информацию в своем защищенном хранилище. Bitwarden использует сквозное шифрование, чтобы защитить то, что для вас важно.</string>
+    <string name="welcome_message_1">Сохраняйте логины, карты и личную информацию в своем защищенном хранилище. YoloVault использует сквозное шифрование, чтобы защитить то, что для вас важно.</string>
     <string name="welcome_message_2">Настройте биометрическую разблокировку и автозаполнение, чтобы входить в свои аккаунты, не набирая ни одной буквы.</string>
     <string name="quick_and_easy_login">Быстрая и простая авторизация</string>
     <string name="level_up_your_logins">Сделайте авторизацию еще проще</string>
     <string name="welcome_message_3">Используйте генератор для создания и сохранения надежных, уникальных паролей для всех ваших аккаунтов.</string>
     <string name="your_data_when_and_where_you_need_it">Ваши данные, в любое время в любом месте</string>
-    <string name="welcome_message_4">Сохраняйте неограниченное количество паролей на неограниченном количестве устройств с помощью мобильных, браузерных и десктопных приложений Bitwarden.</string>
+    <string name="welcome_message_4">Сохраняйте неограниченное количество паролей на неограниченном количестве устройств с помощью мобильных, браузерных и десктопных приложений YoloVault.</string>
     <string name="remove_passkey">Удалить passkey</string>
     <string name="passkey_removed">Passkey удален</string>
     <string name="what_makes_a_password_strong">Какой пароль считается надежным?</string>
@@ -814,8 +814,8 @@
     <string name="select_the_link_in_the_email_to_verify_your_email_address_and_continue_creating_your_account">Кликните ссылку в письме, чтобы подтвердить свой адрес email и продолжить создание у аккаунта.</string>
     <string name="change_email_address">Изменить адрес email</string>
     <string name="next">Далее</string>
-    <string name="bitwarden_cannot_recover_a_lost_or_forgotten_master_password">Bitwarden не может восстановить утерянный или забытый мастер-пароль.</string>
-    <string name="bitwarden_cannot_reset_a_lost_or_forgotten_master_password">Bitwarden не может сбросить утерянный или забытый мастер-пароль.</string>
+    <string name="bitwarden_cannot_recover_a_lost_or_forgotten_master_password">YoloVault не может восстановить утерянный или забытый мастер-пароль.</string>
+    <string name="bitwarden_cannot_reset_a_lost_or_forgotten_master_password">YoloVault не может сбросить утерянный или забытый мастер-пароль.</string>
     <string name="choose_your_master_password">Задайте мастер-пароль</string>
     <string name="choose_a_unique_and_strong_password_to_keep_your_information_safe">Задайте уникальный и надежный пароль, чтобы хранить информацию в безопасности.</string>
     <plurals name="minimum_characters">
@@ -835,10 +835,10 @@
     <string name="choose_autofill_using_another_service_in_your_browser">Выберите в браузере \'Автозаполнение с помощью другого сервиса\'</string>
     <string name="choose_autofill_using_another_service_in_your_browsers">Выберите в браузерах \'Автозаполнение с помощью другого сервиса\'</string>
     <string name="turn_on_browser_autofill_integration">Включить интеграцию с автозаполнением браузера</string>
-    <string name="browser_requires_special_permissions_for_bitwarden_singular">Вы используете браузер, который требует специальных разрешений для Bitwarden для автоматического заполнения ваших паролей.</string>
-    <string name="browser_requires_special_permissions_for_bitwarden_plural">Вы используете браузеры, которые требуют специальных разрешений для Bitwarden для автоматического заполнения ваших паролей.</string>
-    <string name="youre_using_a_browser_that_requires_special_permissions_singular">Для автоматического заполнения паролей вы используете браузер, для которого Bitwarden необходимы специальные разрешения. Включите интеграцию с автозаполнением ниже.</string>
-    <string name="youre_using_browsers_that_require_special_permissions_plural">Для автоматического заполнения паролей вы используете браузеры, для которых Bitwarden необходимы специальные разрешения. Включите интеграцию с автозаполнением ниже.</string>
+    <string name="browser_requires_special_permissions_for_bitwarden_singular">Вы используете браузер, который требует специальных разрешений для YoloVault для автоматического заполнения ваших паролей.</string>
+    <string name="browser_requires_special_permissions_for_bitwarden_plural">Вы используете браузеры, которые требуют специальных разрешений для YoloVault для автоматического заполнения ваших паролей.</string>
+    <string name="youre_using_a_browser_that_requires_special_permissions_singular">Для автоматического заполнения паролей вы используете браузер, для которого YoloVault необходимы специальные разрешения. Включите интеграцию с автозаполнением ниже.</string>
+    <string name="youre_using_browsers_that_require_special_permissions_plural">Для автоматического заполнения паролей вы используете браузеры, для которых YoloVault необходимы специальные разрешения. Включите интеграцию с автозаполнением ниже.</string>
     <string name="use_autofill_to_log_into_your_accounts">Используйте автозаполнение для авторизации в ваших аккаунтах одним нажатием.</string>
     <string name="turn_on_later">Включить позже</string>
     <string name="turn_on_autofill_later">Включить автозаполнение позже?</string>
@@ -863,7 +863,7 @@
     <string name="do_you_have_a_computer_available">У вас есть компьютер?</string>
     <string name="the_following_instructions_will_guide_you_through_importing_logins">Следующие инструкции помогут вам импортировать логины с компьютера</string>
     <string name="import_logins">Импорт логинов</string>
-    <string name="from_your_computer_follow_these_instructions_to_export_saved_passwords">Следуйте этим инструкциям, чтобы экспортировать сохраненные пароли из браузера или другого менеджера паролей на вашем компьютере. Затем безопасно импортируйте их в Bitwarden.</string>
+    <string name="from_your_computer_follow_these_instructions_to_export_saved_passwords">Следуйте этим инструкциям, чтобы экспортировать сохраненные пароли из браузера или другого менеджера паролей на вашем компьютере. Затем безопасно импортируйте их в YoloVault.</string>
     <string name="give_your_vault_a_head_start">Дайте старт своему хранилищу</string>
     <string name="class_3_biometrics_description">Разблокировка с помощью биометрии требует надежной аутентификации и может быть совместима не со всеми биометрическими возможностями данного устройства.</string>
     <string name="class_2_biometrics_description">Разблокировка с помощью биометрии требует надежной аутентификации и не совместима с биометрическими возможностями, доступными на данном устройстве.</string>
@@ -876,9 +876,9 @@
     <string name="on_your_computer_open_a_new_browser_tab_and_go_to_vault_bitwarden_com">На вашем компьютере откройте новую вкладку браузера и <annotation emphasis="bold">перейдите на <annotation arg="0">%1$s</annotation></annotation></string>
     <string name="log_in_to_the_bitwarden_web_app">Войдите в веб-приложение Bitwarden.</string>
     <string name="step_2_of_3">Шаг 2 из 3</string>
-    <string name="log_in_to_bitwarden">Войдите на Bitwarden</string>
+    <string name="log_in_to_bitwarden">Войдите на YoloVault</string>
     <string name="step_3_of_3">Шаг 3 из 3</string>
-    <string name="import_logins_to_bitwarden">Импортируйте логины в Bitwarden</string>
+    <string name="import_logins_to_bitwarden">Импортируйте логины в YoloVault</string>
     <string name="in_the_bitwarden_navigation_find_the_tools_option_and_select_import_data">В меню Bitwarden <annotation emphasis="bold">найдите Настройки</annotation> и <annotation emphasis="bold">выберите Импорт данных.</annotation></string>
     <string name="fill_out_the_form_and_import_your_saved_password_file">Заполните форму и <annotation emphasis="bold">импортируйте сохраненный файл с паролями.</annotation></string>
     <string name="for_your_security_be_sure_to_delete_your_saved_password_file">В целях безопасности не забудьте <annotation emphasis="bold">удалить сохраненный файл с паролями.</annotation></string>
@@ -915,7 +915,7 @@
         <item quantity="other">%d уведомления</item>
     </plurals>
     <string name="log_in_quickly_and_easily_across_devices">Быстро и легко авторизуйтесь на разных устройствах</string>
-    <string name="bitwarden_can_notify_you_each_time_you_receive_a_new_login_request_from_another_device">Bitwarden может уведомлять вас каждый раз, когда вы получаете новый запрос на вход с другого устройства.</string>
+    <string name="bitwarden_can_notify_you_each_time_you_receive_a_new_login_request_from_another_device">YoloVault может уведомлять вас каждый раз, когда вы получаете новый запрос на вход с другого устройства.</string>
     <string name="skip_for_now">Пока пропустить</string>
     <string name="done_text">Готово</string>
     <string name="page_number_x_of_y">%1$s из %2$s</string>
@@ -967,7 +967,7 @@
     <string name="coachmark_5_of_6">5 ИЗ 6</string>
     <string name="coachmark_6_of_6">6 ИЗ 6</string>
     <string name="use_these_options_to_adjust_your_password_to_your_account_requirements">Используйте эти параметры, чтобы настроить пароль в соответствии с требованиями сайтов для вашего аккаунта.</string>
-    <string name="after_you_save_your_new_password_to_bitwarden_don_t_forget_to_update_it_on_your_account_website">После того как вы сохраните новый пароль в Bitwarden, не забудьте обновить его на сайте вашего аккаунта.</string>
+    <string name="after_you_save_your_new_password_to_bitwarden_don_t_forget_to_update_it_on_your_account_website">После того как вы сохраните новый пароль в YoloVault, не забудьте обновить его на сайте вашего аккаунта.</string>
     <string name="verify_your_identity">Подтвердите вашу личность</string>
     <string name="error_loading_certificate">Ошибка загрузки сертификата</string>
     <string name="certificate_alias">Псевдоним сертификата</string>
@@ -978,7 +978,7 @@
     <string name="unsupported_certificate_type">Неподдерживаемый тип сертификата</string>
     <string name="certificate_password_incorrect">Неверный пароль сертификата</string>
     <string name="invalid_certificate_chain">Неверная цепочка сертификатов</string>
-    <string name="system_certificates_are_not_as_secure_as_importing_certificates_to_bitwarden">Использование системного сертификата менее безопасно, чем хранение сертификата в Bitwarden. При продолжении появится список доступных системных сертификатов, если один из них уже установлен.</string>
+    <string name="system_certificates_are_not_as_secure_as_importing_certificates_to_bitwarden">Использование системного сертификата менее безопасно, чем хранение сертификата в YoloVault. При продолжении появится список доступных системных сертификатов, если один из них уже установлен.</string>
     <string name="link">Ссылка</string>
     <string name="passkey_operation_failed_because_host_url_is_not_present_in_request">Операция с Passkey не удалась, поскольку URL хоста отсутствует в запросе.</string>
     <string name="passkey_operation_failed_because_app_signature_is_invalid">Операция с Passkey не удалась, поскольку подпись приложения недействительна.</string>
@@ -1015,7 +1015,7 @@
     <string name="experiencing_an_issue">Испытываете проблемы?</string>
     <string name="enable_temporary_logging_to_collect_and_inspect_logs_locally">Включите временное логирование для сбора и изучения логов локально. Если эта опция включена, в журнал могут записываться состояния приложений и сетевые вызовы, но не конфиденциальная информация хранилища.</string>
     <string name="to_get_started_set_a_logging_duration">Чтобы начать работу, задайте продолжительность записи логов. По истечении этого периода запись логов автоматически отключится, что обеспечит вам возможность зафиксировать действия при воспроизведении любых проблем.</string>
-    <string name="logs_will_be_automatically_deleted_after_30_days">Логи автоматически удаляются через 30 дней. Bitwarden может получить доступ к данным журнала только в том случае, если вы их предоставите.</string>
+    <string name="logs_will_be_automatically_deleted_after_30_days">Логи автоматически удаляются через 30 дней. YoloVault может получить доступ к данным журнала только в том случае, если вы их предоставите.</string>
     <string name="for_details_on_what_is_and_isnt_logged">Для получения подробной информации о том, что логируется, а что нет, посетите\n<annotation link="helpCenter">Справочный центр Bitwarden.</annotation></string>
     <string name="logging_duration">Продолжительность записи логов</string>
     <string name="flight_recorder_one_hour">1 час</string>
@@ -1047,24 +1047,24 @@
     <string name="unable_to_read_certificate">Не удается прочитать сертификат.</string>
     <string name="cannot_delete_your_account">Невозможно удалить ваш аккаунт</string>
     <string name="cannot_delete_your_account_explanation">Это действие не может быть выполнено, поскольку ваш аккаунт принадлежит организации. Обратитесь к администратору организации за дополнительными сведениями.</string>
-    <string name="this_account_will_soon_be_deleted_log_in_at_x_to_continue_using_bitwarden">Скоро этот аккаунт будет удален. Войдите в %1$s, чтобы продолжить использование Bitwarden.</string>
+    <string name="this_account_will_soon_be_deleted_log_in_at_x_to_continue_using_bitwarden">Скоро этот аккаунт будет удален. Войдите в %1$s, чтобы продолжить использование YoloVault.</string>
     <string name="view_file_send">Просмотр файловой Send</string>
     <string name="view_text_send">Просмотр тестовой Send</string>
     <string name="delete_send">Удалить Send</string>
     <string name="missing_send_resync_your_vault">Пропущенная Send повторно синхронизирует ваше хранилище</string>
     <string name="use_dynamic_colors">Использовать динамические цвета</string>
     <string name="use_dynamic_colors_question">Использовать динамические цвета?</string>
-    <string name="dynamic_colors_may_not_adhere_to_accessibility_guidelines">Эта цветовая схема автоматически применяет системные цвета к Bitwarden в зависимости от ваших текущих обоев. Эти цвета могут не соответствовать всем рекомендациям по доступности.</string>
+    <string name="dynamic_colors_may_not_adhere_to_accessibility_guidelines">Эта цветовая схема автоматически применяет системные цвета к YoloVault в зависимости от ваших текущих обоев. Эти цвета могут не соответствовать всем рекомендациям по доступности.</string>
     <string name="passkey_operation_failed_because_browser_x_is_not_trusted">Операция с passkey не удалась, поскольку браузер (%1$s) не определен. Выберите “Доверять”, чтобы добавить %1$s в список локально доверенных приложений.</string>
     <string name="passkey_operation_failed_because_the_browser_is_not_trusted">Операция с Passkey не удалась, поскольку браузер недоверенный.</string>
     <string name="trust">Доверять</string>
-    <string name="trusted_by_you_learn_more">Это приложения или браузеры, которым Bitwarden по умолчанию не доверяет, но которым вы доверяете выполнение операций с passkey.</string>
-    <string name="trusted_by_community_learn_more">Эти приложения не включены в Google Play Store, но Bitwarden доверяет выполнять операции с passkey после того, как участники сообщества воспользуются ими и сообщат, что они безопасны.</string>
+    <string name="trusted_by_you_learn_more">Это приложения или браузеры, которым YoloVault по умолчанию не доверяет, но которым вы доверяете выполнение операций с passkey.</string>
+    <string name="trusted_by_community_learn_more">Эти приложения не включены в Google Play Store, но YoloVault доверяет выполнять операции с passkey после того, как участники сообщества воспользуются ими и сообщат, что они безопасны.</string>
     <string name="trusted_by_google_learn_more">Эти приложения Google считает безопасными, и они доступны в Google Play Store.</string>
     <string name="trusted_by_you">Доверяете вы</string>
     <string name="trusted_by_the_community">Доверяет сообщество</string>
     <string name="trusted_by_google">Доверяет Google</string>
-    <string name="privileged_apps_description">Чтобы защитить пользователей от попыток фишинга, по умолчанию Bitwarden выполняет операции с passkey только через приложения или браузеры, которым доверяют Google или сообщество Bitwarden.</string>
+    <string name="privileged_apps_description">Чтобы защитить пользователей от попыток фишинга, по умолчанию YoloVault выполняет операции с passkey только через приложения или браузеры, которым доверяют Google или сообщество YoloVault.</string>
     <string name="about_privileged_applications">О привилегированных приложениях</string>
     <string name="learn_more_about_privileged_apps">Подробнее о привилегированных приложениях</string>
     <string name="privileged_apps">Привилегированные приложения</string>
@@ -1130,7 +1130,7 @@
     <string name="data_backup_title">Резервное копирование данных</string>
     <string name="data_backup_message">Данные Bitwarden Authenticator сохраняются в резервной копии и могут быть восстановлены вместе с регулярными резервными копиями вашего устройства.</string>
     <string name="import_2fas_password_protected_not_supported">Импорт из файлов 2FAS, защищенных паролем, не поддерживается. Попробуйте еще раз с экспортированным файлом, который не защищен паролем.</string>
-    <string name="import_bitwarden_unsupported_format">Импорт файлов Bitwarden CSV не поддерживается. Повторите попытку с экспортированным файлом JSON.</string>
+    <string name="import_bitwarden_unsupported_format">Импорт файлов YoloVault CSV не поддерживается. Повторите попытку с экспортированным файлом JSON.</string>
     <string name="download_bitwarden_card_title">Скачать приложение Bitwarden</string>
     <string name="download_bitwarden_card_message">Храните все свои логины и синхронизируйте коды подтверждения непосредственно с приложением Authenticator.</string>
     <string name="download_now">Скачать сейчас</string>
@@ -1161,12 +1161,12 @@
     <string name="get_help">Получить помощь</string>
     <string name="error_cannot_decrypt">[ошибка: невозможно расшифровать]</string>
     <string name="copy_error_report">Скопировать отчет об ошибке</string>
-    <string name="bitwarden_could_not_decrypt_this_vault_item_description_long">Bitwarden не удалось расшифровать этот элемент хранилища. Скопируйте и передайте этот отчет об ошибке в службу поддержки клиентов, чтобы избежать дополнительной потери данных.</string>
+    <string name="bitwarden_could_not_decrypt_this_vault_item_description_long">YoloVault не удалось расшифровать этот элемент хранилища. Скопируйте и передайте этот отчет об ошибке в службу поддержки клиентов, чтобы избежать дополнительной потери данных.</string>
     <plurals name="bitwarden_could_not_decrypt_x_vault_item_copy_and_share_description_long">
-        <item quantity="one">Bitwarden не смог расшифровать %1$d элемент хранилища. Скопируйте и отправьте этот отчет об ошибке в службу поддержки клиентов, чтобы избежать дополнительной потери данных.</item>
-        <item quantity="few">Bitwarden не смог расшифровать %1$d элемента хранилища. Скопируйте и отправьте этот отчет об ошибке в службу поддержки клиентов, чтобы избежать дополнительной потери данных.</item>
-        <item quantity="many">Bitwarden не смог расшифровать %1$d элементов хранилища. Скопируйте и отправьте этот отчет об ошибке в службу поддержки клиентов, чтобы избежать дополнительной потери данных.</item>
-        <item quantity="other">Bitwarden не смог расшифровать %1$d элемента хранилища. Скопируйте и отправьте этот отчет об ошибке в службу поддержки клиентов, чтобы избежать дополнительной потери данных.</item>
+        <item quantity="one">YoloVault не смог расшифровать %1$d элемент хранилища. Скопируйте и отправьте этот отчет об ошибке в службу поддержки клиентов, чтобы избежать дополнительной потери данных.</item>
+        <item quantity="few">YoloVault не смог расшифровать %1$d элемента хранилища. Скопируйте и отправьте этот отчет об ошибке в службу поддержки клиентов, чтобы избежать дополнительной потери данных.</item>
+        <item quantity="many">YoloVault не смог расшифровать %1$d элементов хранилища. Скопируйте и отправьте этот отчет об ошибке в службу поддержки клиентов, чтобы избежать дополнительной потери данных.</item>
+        <item quantity="other">YoloVault не смог расшифровать %1$d элемента хранилища. Скопируйте и отправьте этот отчет об ошибке в службу поддержки клиентов, чтобы избежать дополнительной потери данных.</item>
     </plurals>
     <string name="select_a_card_for_x">Выберите карту для %s</string>
     <string name="choose_an_identity">Выберите личную информацию</string>
@@ -1174,8 +1174,8 @@
     <string name="keep_your_credential_secure">Храните свои учетные данные в безопасности</string>
     <string name="learn_more_about_how_to_keep_credentirals_secure">Узнайте больше о том, как обеспечить безопасность учетных данных при использовании “%1$s”.</string>
     <string name="are_you_sure_you_want_to_use">Вы уверены, что хотите использовать “%1$s”?</string>
-    <string name="default_uri_match_detection_description_advanced_options_incorrectly">Обнаружение совпадений URI контролирует, как Bitwarden определяет предложения для автозаполнения.\n<annotation emphasis="bold">Предупреждение:</annotation> “Регулярное выражение” — это расширенная опция, которая при неправильном использовании повышает риск компрометации учетных данных.</string>
-    <string name="default_uri_match_detection_description_advanced_options">Обнаружение совпадений URI контролирует, как Bitwarden определяет предложения для автозаполнения.\n<annotation emphasis="bold">Предупреждение:</annotation> “Начинается с” — это расширенная опция, которая повышает риск компрометации учетных данных.</string>
+    <string name="default_uri_match_detection_description_advanced_options_incorrectly">Обнаружение совпадений URI контролирует, как YoloVault определяет предложения для автозаполнения.\n<annotation emphasis="bold">Предупреждение:</annotation> “Регулярное выражение” — это расширенная опция, которая при неправильном использовании повышает риск компрометации учетных данных.</string>
+    <string name="default_uri_match_detection_description_advanced_options">Обнаружение совпадений URI контролирует, как YoloVault определяет предложения для автозаполнения.\n<annotation emphasis="bold">Предупреждение:</annotation> “Начинается с” — это расширенная опция, которая повышает риск компрометации учетных данных.</string>
     <string name="advanced_option_with_increased_risk_of_exposing_credentials">“Начинается с” - это расширенный вариант с повышенным риском раскрытия учетных данных.</string>
     <string name="advanced_option_increased_risk_exposing_credentials_used_incorrectly">“Регулярное выражение” - это расширенный вариант с повышенным риском раскрытия учетных данных при неправильном использовании.</string>
     <string name="later">Позже</string>
@@ -1202,17 +1202,17 @@
         <item quantity="other">%1$d элемента были импортированы в ваше хранилище.</item>
     </plurals>
     <string name="enable_browser_autofill_to_keep_filling_passwords">Включите автозаполнение браузера, чтобы пароли продолжали заполняться</string>
-    <string name="your_browser_recently_updated_how_autofill_works_singular">Недавно ваш браузер получил обновление, в результате которого автозаполнение Bitwarden было отключено. Для продолжения ввода паролей с помощью Bitwarden, включите автозаполнение в настройках браузера.</string>
+    <string name="your_browser_recently_updated_how_autofill_works_singular">Недавно ваш браузер получил обновление, в результате которого автозаполнение YoloVault было отключено. Для продолжения ввода паролей с помощью YoloVault, включите автозаполнение в настройках браузера.</string>
     <string name="not_now">Не сейчас</string>
     <string name="import_from_bitwarden">Импортировать из Bitwarden</string>
     <string name="select_account">Выберите аккаунт</string>
     <string name="no_accounts_available">Нет доступных аккаунтов</string>
-    <string name="you_dont_have_any_accounts_you_can_import_from">У вас нет аккаунтов, из которых вы могли бы осуществлять импорт. Политика безопасности вашей организации может ограничивать импорт элементов из Bitwarden в другое приложение.</string>
+    <string name="you_dont_have_any_accounts_you_can_import_from">У вас нет аккаунтов, из которых вы могли бы осуществлять импорт. Политика безопасности вашей организации может ограничивать импорт элементов из YoloVault в другое приложение.</string>
     <string name="import_restricted_unable_to_import_credit_cards">Импорт ограничен - невозможно импортировать карты из этого аккаунта.</string>
     <string name="verify_your_master_password">Подтвердите ваш мастер-пароль</string>
     <string name="having_trouble_with_autofill">Возникли проблемы с автозаполнением?</string>
     <string name="access_help_and_troubleshooting_documentation_here">Ознакомьтесь со справкой и документацией по устранению неполадок здесь</string>
-    <string name="import_passwords_passkeys_and_other_item_types_from_your_vault">Импортируйте пароли, passkeys и другие типы элементов из вашего хранилища Bitwarden.</string>
+    <string name="import_passwords_passkeys_and_other_item_types_from_your_vault">Импортируйте пароли, passkeys и другие типы элементов из вашего хранилища YoloVault.</string>
     <string name="items_to_import">Элементы для импорта</string>
     <string name="exporting_items">Экспорт элементов…</string>
     <string name="passwords">Пароли</string>
@@ -1301,7 +1301,7 @@
     <string name="trusted">Доверенное</string>
     <string name="preview_not_available_for_files">Предпросмотр недоступен для %1$s файлов. Вы можете скачать его для просмотра на вашем устройстве.</string>
     <string name="this_file_is_too_large_to_preview">Этот файл слишком велик для предварительного просмотра. Вы можете скачать его, чтобы просмотреть на своем устройстве.</string>
-    <string name="bitwarden_could_not_decrypt_this_file_so_the_preview_cannot_be_displayed">Bitwarden не смог расшифровать этот файл, поэтому предпросмотр не может быть отображен.</string>
+    <string name="bitwarden_could_not_decrypt_this_file_so_the_preview_cannot_be_displayed">YoloVault не смог расшифровать этот файл, поэтому предпросмотр не может быть отображен.</string>
     <string name="preview_unavailable_for_this_file">Предпросмотр недоступен для этого файла. Вы можете скачать его для просмотра на вашем устройстве.</string>
     <string name="preview_unavailable">Предпросмотр недоступен</string>
     <string name="download_attachment">Скачать вложение</string>
@@ -1456,15 +1456,15 @@
     <string name="use_this_username">Использовать это имя пользователя</string>
     <string name="create_login">Создать логин</string>
     <string name="keep_unlocking_with_biometrics">Продолжить использование разблокировки с помощью биометрии</string>
-    <string name="confirm_your_biometrics_again_to_keep_using_them">Повторно подтвердите свою биометрию, чтобы и дальше использовать ее для разблокировки Bitwarden.</string>
+    <string name="confirm_your_biometrics_again_to_keep_using_them">Повторно подтвердите свою биометрию, чтобы и дальше использовать ее для разблокировки YoloVault.</string>
     <string name="turn_off">Отключить</string>
     <string name="turn_off_biometric_question">Отключить биометрию?</string>
     <string name="unlocking_will_require_your_master_password">Для разблокировки потребуется ваш мастер-пароль. Вы можете снова включить биометрию в настройках.</string>
     <string name="set_up_autofill">Настроить автозаполнение</string>
-    <string name="bitwarden_can_suggest_your_passwords_and_other_credentials">Bitwarden может предлагать ваши пароли и другие учетные данные при авторизации в приложениях и на сайтах.</string>
+    <string name="bitwarden_can_suggest_your_passwords_and_other_credentials">YoloVault может предлагать ваши пароли и другие учетные данные при авторизации в приложениях и на сайтах.</string>
     <string name="dont_remind_me_again">Больше не напоминать</string>
     <string name="turn_on_autofill_in_x">Включить автозаполнение в %1$s</string>
-    <string name="x_needs_one_more_setting_before_bitwarden_can_fill_your_passwords">%1$s требуется еще одна настройка, прежде чем Bitwarden сможет автоматически заполнять ваши пароли.</string>
+    <string name="x_needs_one_more_setting_before_bitwarden_can_fill_your_passwords">%1$s требуется еще одна настройка, прежде чем YoloVault сможет автоматически заполнять ваши пароли.</string>
     <string name="turn_on_in_x">Включить в %1$s</string>
     <string name="having_trouble_get_help">Проблемы? Получить помощь</string>
     <string name="text_to_share_required">Текст для обмена (обязательно)</string>

@@ -75,9 +75,9 @@
     <string name="yes">Tak</string>
     <string name="account">Konto</string>
     <string name="account_created_success">Nowe konto zostało utworzone!</string>
-    <string name="set_bitwarden_as_passkey_manager_description">Ustaw Bitwarden jako dostawcę kluczy dostępu w ustawieniach urządzenia.</string>
+    <string name="set_bitwarden_as_passkey_manager_description">Ustaw YoloVault jako dostawcę kluczy dostępu w ustawieniach urządzenia.</string>
     <string name="avoid_ambiguous_characters">Unikaj niejednoznacznych znaków</string>
-    <string name="bitwarden_autofill_service">Usługa autouzupełniania Bitwarden</string>
+    <string name="bitwarden_autofill_service">Usługa autouzupełniania YoloVault</string>
     <string name="change_master_password">Zmień hasło główne</string>
     <string name="close">Zamknij</string>
     <string name="close_app">Zamnknij aplikację</string>
@@ -108,7 +108,7 @@
     <string name="vault_timeout_log_out_confirmation_title">Ustawić sposób blokady na „Wyloguj się”?</string>
     <string name="vault_timeout_log_out_confirmation_message">Po upływie limitu czasu zostaniesz wylogowany. Aby zalogować się i uzyskać dostęp do sejfu, konieczne będzie połączenie z Internetem. Ustawienia i kod PIN zapisane na tym urządzeniu nie ulegną zmianie.</string>
     <string name="logging_in">Logowanie…</string>
-    <string name="login_to_bitwarden">Zaloguj się do Bitwarden</string>
+    <string name="login_to_bitwarden">Zaloguj się do YoloVault</string>
     <string name="master_password_confirmation_val_message">Potwierdzenie hasła nie pasuje.</string>
     <string name="master_password_description">Hasło główne zapewnia dostęp do sejfu. To bardzo ważne, aby go nie zapomnieć, ponieważ jego odzyskanie jest niemożliwe.</string>
     <string name="master_password_hint">Podpowiedź do hasła głównego (opcjonalnie)</string>
@@ -178,7 +178,7 @@
     <string name="no_items_for_vault">Brak elementów pasujących do „%1$s”</string>
     <string name="search_for_a_login_or_add_a_new_login">Szukaj danych logowania lub dodaj nowe</string>
     <string name="disabled">Wyłączone</string>
-    <string name="bitwarden_autofill_service_alert2">Najprostszym sposobem dodania nowych danych logowania do sejfu jest usługa autouzupełniania Bitwarden. Więcej informacji o usłudze znajdziesz w ustawieniach.</string>
+    <string name="bitwarden_autofill_service_alert2">Najprostszym sposobem dodania nowych danych logowania do sejfu jest usługa autouzupełniania YoloVault. Więcej informacji o usłudze znajdziesz w ustawieniach.</string>
     <string name="autofill_noun">Autouzupełnianie</string>
     <string name="autofill_verb">Autouzupełnianie</string>
     <string name="autofill_or_view">Co chcesz zrobić z elementem?</string>
@@ -299,7 +299,7 @@ Skanowanie nastąpi automatycznie.</string>
     <string name="no_items_folder">Brak elementów w folderze.</string>
     <string name="no_items_trash">Brak elementów w koszu.</string>
     <string name="autofill_accessibility_summary">Pomoc w uzupełnianiu pól nazwy użytkownika i hasła w innych aplikacjach oraz Internecie.</string>
-    <string name="autofill_service_description">Usługa autouzupełniania Bitwarden wykorzystuje system autouzupełniania Android, aby pomóc uzupełniać dane logowania w innych aplikacjach.</string>
+    <string name="autofill_service_description">Usługa autouzupełniania YoloVault wykorzystuje system autouzupełniania Android, aby pomóc uzupełniać dane logowania w innych aplikacjach.</string>
     <string name="we_were_unable_to_automatically_open_the_autofill_settings">Otwarcie ustawień autouzupełniania w systemie Android nie powiodło się. Otwórz ustawienia ręcznie.</string>
     <string name="custom_field_name">Nazwa pola niestandardowego</string>
     <string name="field_type_boolean">Wartość logiczna</string>
@@ -390,7 +390,7 @@ Skanowanie nastąpi automatycznie.</string>
     <string name="clear_clipboard">Wyczyść schowek</string>
     <string name="clear_clipboard_description">Automatycznie wyczyść skopiowaną wartość ze schowka.</string>
     <string name="default_uri_match_detection">Domyślne wykrywanie dopasowania</string>
-    <string name="default_uri_match_detection_description">Wykrywanie dopasowania to sposób, w jaki Bitwarden identyfikuje sugestie autouzupełniania.</string>
+    <string name="default_uri_match_detection_description">Wykrywanie dopasowania to sposób, w jaki YoloVault identyfikuje sugestie autouzupełniania.</string>
     <string name="theme">Motyw</string>
     <string name="theme_description">Zmień motyw kolorystyczny aplikacji</string>
     <string name="copy_notes">Kopiuj notatkę</string>
@@ -426,7 +426,7 @@ Skanowanie nastąpi automatycznie.</string>
     <string name="password_generator_policy_in_effect">Co najmniej jedna zasada organizacji wpływa na ustawienia generatora</string>
     <string name="unable_to_save_attachment">Wystąpił problem z zapisaniem załącznika. Jeśli problem się powtarza, zapisz plik w sejfie internetowym.</string>
     <string name="save_attachment_success">Załącznik został zapisany</string>
-    <string name="autofill_tile_accessibility_required">Aby korzystać z kafelka autouzupełniania, włącz usługę ułatwienia dostępu w ustawieniach Bitwarden.</string>
+    <string name="autofill_tile_accessibility_required">Aby korzystać z kafelka autouzupełniania, włącz usługę ułatwienia dostępu w ustawieniach YoloVault.</string>
     <string name="autofill_tile_uri_not_found">Nie znaleziono pól hasła</string>
     <string name="soft_deleting">Przenoszenie do kosza…</string>
     <string name="item_soft_deleted">Element został przeniesiony do kosza.</string>
@@ -642,9 +642,9 @@ Skanowanie nastąpi automatycznie.</string>
     <string name="catch_all_email_description">Użyj skonfigurowanej skrzynki catch-all w swojej domenie.</string>
     <string name="forwarded_email_description">Wygeneruj alias za pomocą zewnętrznej usługi.</string>
     <string name="accessibility_service_disclosure">Omówienie usługi ułatwienia dostępu</string>
-    <string name="accessibility_disclosure_text">Bitwarden używa usługi ułatwienia dostępu do wyszukiwania pól logowania w aplikacjach i stronach internetowych, a następnie ustanawia odpowiednie identyfikatory pól do nazwy użytkownika i hasła. Nie przechowujemy żadnych informacji przedstawionych nam przez usługę, ani nie podejmujemy żadnych prób kontrolowania jakichkolwiek innych elementów na ekranie.</string>
+    <string name="accessibility_disclosure_text">YoloVault używa usługi ułatwienia dostępu do wyszukiwania pól logowania w aplikacjach i stronach internetowych, a następnie ustanawia odpowiednie identyfikatory pól do nazwy użytkownika i hasła. Nie przechowujemy żadnych informacji przedstawionych nam przez usługę, ani nie podejmujemy żadnych prób kontrolowania jakichkolwiek innych elementów na ekranie.</string>
     <string name="accessibility_disclosure_start_up_text_1">Przed uruchomieniem autouzupełniania konieczne jest wyświetlenie tego powiadomienia.</string>
-    <string name="accessibility_disclosure_start_up_text_2">Bitwarden oferuje opcjonalną metodę autouzupełniania, która wykorzystuje usługę ułatwienia dostępu. Jeśli ją włączysz, Bitwarden zidentyfikuje odpowiednie pola i uzupełni dane logowania.</string>
+    <string name="accessibility_disclosure_start_up_text_2">YoloVault oferuje opcjonalną metodę autouzupełniania, która wykorzystuje usługę ułatwienia dostępu. Jeśli ją włączysz, YoloVault zidentyfikuje odpowiednie pola i uzupełni dane logowania.</string>
     <string name="accessibility_disclosure_start_up_text_3">Nie przechowujemy żadnych informacji dotyczących zawartości ekranu podczas korzystania z usługi ułatwienia dostępu. Nie kontrolujemy żadnych elementów wyświetlanych na ekranie poza polem logowania.</string>
     <string name="i_understand">Rozumiem</string>
     <string name="accept">Akceptuj</string>
@@ -653,7 +653,7 @@ Skanowanie nastąpi automatycznie.</string>
     <string name="access_attempt_from_x_do_you_want_to_switch_to_this_account">Próba logowania z:
 %1$s
 Czy chcesz przełączyć się na to konto?</string>
-    <string name="new_to_bitwarden">Nowy w Bitwarden?</string>
+    <string name="new_to_bitwarden">Nowy w YoloVault?</string>
     <string name="get_master_passwordword_hint">Uzyskaj podpowiedź do hasła głównego</string>
     <string name="logging_in_as_x_on_y">Logowanie jako %1$s do %2$s</string>
     <string name="not_you">To nie Ty?</string>
@@ -723,8 +723,8 @@ Czy chcesz przełączyć się na to konto?</string>
     <string name="session_timeout">Blokada aplikacji</string>
     <string name="session_timeout_action">Sposób blokady</string>
     <string name="account_fingerprint_phrase">Unikalny identyfikator konta</string>
-    <string name="passkey_management_explanation_long">Użyj aplikacji Bitwarden do zapisywania nowych kluczy dostępu i logowania się za pomocą nich.</string>
-    <string name="autofill_services_explanation_long">Zezwala aplikacji Bitwarden na używanie zapisanych danych logowania do logowania się w innych aplikacjach.</string>
+    <string name="passkey_management_explanation_long">Użyj aplikacji YoloVault do zapisywania nowych kluczy dostępu i logowania się za pomocą nich.</string>
+    <string name="autofill_services_explanation_long">Zezwala aplikacji YoloVault na używanie zapisanych danych logowania do logowania się w innych aplikacjach.</string>
     <string name="use_inline_autofill_explanation_long">Zintegruj autouzupełnianie z klawiaturą podczas logowania się w innych aplikacjach.</string>
     <string name="additional_options">Dodatkowe opcje</string>
     <string name="continue_to_web_app">Kontynuować przejście do aplikacji internetowej?</string>
@@ -732,12 +732,12 @@ Czy chcesz przełączyć się na to konto?</string>
     <string name="continue_to_help_center">Kontynuować przejście do centrum pomocy?</string>
     <string name="continue_to_privacy_policy">Kontynuować przejście do polityki prywatności?</string>
     <string name="continue_to_device_settings">Kontynuować przejście do ustawień urządzenia?</string>
-    <string name="two_step_login_description_long">Zwiększ bezpieczeństwo konta, konfigurując logowanie dwustopniowe w aplikacji internetowej Bitwarden.</string>
-    <string name="change_master_password_description_long">Możesz zmienić hasło główne w aplikacji internetowej Bitwarden.</string>
+    <string name="two_step_login_description_long">Zwiększ bezpieczeństwo konta, konfigurując logowanie dwustopniowe w aplikacji internetowej YoloVault.</string>
+    <string name="change_master_password_description_long">Możesz zmienić hasło główne w aplikacji internetowej YoloVault.</string>
     <string name="learn_more_about_how_to_use_bitwarden_on_the_help_center">Dowiedz się więcej o tym, jak korzystać z centrum pomocy Bitwarden.</string>
     <string name="privacy_policy_description_long">Sprawdź naszą politykę prywatności na bitwarden.com.</string>
     <string name="explore_more_features_of_your_bitwarden_account_on_the_web_app">Odkryj więcej funkcji konta Bitwarden w aplikacji internetowej.</string>
-    <string name="learn_about_organizations_description_long">Bitwarden pozwala na udostępnianie zawartości sejfu innym użytkownikom za pośrednictwem organizacji. Dowiedz się więcej na stronie bitwarden.com.</string>
+    <string name="learn_about_organizations_description_long">YoloVault pozwala na udostępnianie zawartości sejfu innym użytkownikom za pośrednictwem organizacji. Dowiedz się więcej na stronie bitwarden.com.</string>
     <string name="created_x">Utworzono %1$s</string>
     <string name="your_organization_requires_you_to_set_a_master_password">Twoja organizacja wymaga ustawienia hasła głównego.</string>
     <string name="set_up_an_unlock_option_to_change_your_vault_timeout_action">Ustaw opcje odblokowania, aby zmienić czas blokowania sejfu.</string>
@@ -747,8 +747,8 @@ Czy chcesz przełączyć się na to konto?</string>
     <string name="duo_two_step_login_is_required_for_your_account">Konto wymaga logowania dwustopniowego Duo.</string>
     <string name="follow_the_steps_from_duo_to_finish_logging_in">Wykonaj kroki od Duo, aby zakończyć logowanie.</string>
     <string name="launch_duo">Uruchom Duo</string>
-    <string name="your_passkey_will_be_saved_to_your_bitwarden_vault_for_x">Klucz dostępu zostanie zapisany w sejfie Bitwarden w danych logowania %1$s</string>
-    <string name="your_password_will_be_saved_to_your_bitwarden_vault_for_x">Hasło zostanie zapisane w sejfie Bitwarden w danych logowania %1$s</string>
+    <string name="your_passkey_will_be_saved_to_your_bitwarden_vault_for_x">Klucz dostępu zostanie zapisany w sejfie YoloVault w danych logowania %1$s</string>
+    <string name="your_password_will_be_saved_to_your_bitwarden_vault_for_x">Hasło zostanie zapisane w sejfie YoloVault w danych logowania %1$s</string>
     <string name="passkeys_not_supported_for_this_app">Klucze dostępu nie są obsługiwane dla tej aplikacji</string>
     <string name="passkey_operation_failed_because_browser_is_not_privileged">Operacja klucza dostępu nie powiodła się, ponieważ przeglądarka nie jest dozwolona</string>
     <string name="passkey_operation_failed_because_browser_signature_does_not_match">Operacja klucza dostępu nie powiodła się, ponieważ podpis przeglądarki się nie zgadza</string>
@@ -776,13 +776,13 @@ Czy chcesz przełączyć się na to konto?</string>
     <string name="email_verified">Adres e-mail został zweryfikowany</string>
     <string name="get_emails_from_bitwarden_for_announcements_advices_and_research_opportunities_unsubscribe_any_time">Otrzymuj wiadomości e-mail od Bitwarden z ogłoszeniami, poradami i możliwościami badawczymi. <annotation link="unsubscribe">Możesz anulować subskrypcję</annotation> w dowolnym momencie.</string>
     <string name="security_prioritized">Priorytetowe bezpieczeństwo</string>
-    <string name="welcome_message_1">Zapisz dane logowania, karty i tożsamości w bezpiecznym sejfie. Bitwarden używa szyfrowania end-to-end w celu ochrony tego, co jest dla Ciebie ważne.</string>
+    <string name="welcome_message_1">Zapisz dane logowania, karty i tożsamości w bezpiecznym sejfie. YoloVault używa szyfrowania end-to-end w celu ochrony tego, co jest dla Ciebie ważne.</string>
     <string name="welcome_message_2">Skonfiguruj odblokowywanie biometryczne i autouzupełnianie, aby logować się do swoich kont bez wpisywania nawet jednej litery.</string>
     <string name="quick_and_easy_login">Szybkie i łatwe logowanie</string>
     <string name="level_up_your_logins">Ulepsz swoje dane logowania</string>
     <string name="welcome_message_3">Użyj generatora, aby utworzyć i zapisać silne, unikalne hasła do wszystkich swoich kont.</string>
     <string name="your_data_when_and_where_you_need_it">Twoje dane, kiedy i gdzie ich potrzebujesz</string>
-    <string name="welcome_message_4">Zapisuj nieograniczoną liczbę haseł dzięki aplikacjom Bitwarden, które są dostępne na urządzeniach mobilnych, w przeglądarkach i na komputerach.</string>
+    <string name="welcome_message_4">Zapisuj nieograniczoną liczbę haseł dzięki aplikacjom YoloVault, które są dostępne na urządzeniach mobilnych, w przeglądarkach i na komputerach.</string>
     <string name="remove_passkey">Usuń klucz dostępu</string>
     <string name="passkey_removed">Klucz dostępu został usunięty</string>
     <string name="what_makes_a_password_strong">Co czyni hasło silnym?</string>
@@ -813,8 +813,8 @@ Czy chcesz przełączyć się na to konto?</string>
     <string name="select_the_link_in_the_email_to_verify_your_email_address_and_continue_creating_your_account">Kliknij link w wiadomości, aby zweryfikować adres e-mail i utworzyć konto.</string>
     <string name="change_email_address">Zmień adres e-mail</string>
     <string name="next">Dalej</string>
-    <string name="bitwarden_cannot_recover_a_lost_or_forgotten_master_password">Bitwarden nie może odzyskać utraconego hasła głównego.</string>
-    <string name="bitwarden_cannot_reset_a_lost_or_forgotten_master_password">Bitwarden nie może zresetować utraconego hasła głównego.</string>
+    <string name="bitwarden_cannot_recover_a_lost_or_forgotten_master_password">YoloVault nie może odzyskać utraconego hasła głównego.</string>
+    <string name="bitwarden_cannot_reset_a_lost_or_forgotten_master_password">YoloVault nie może zresetować utraconego hasła głównego.</string>
     <string name="choose_your_master_password">Wybierz hasło główne</string>
     <string name="choose_a_unique_and_strong_password_to_keep_your_information_safe">Wybierz unikalne i mocne hasło, aby Twoje dane były bezpieczne.</string>
     <plurals name="minimum_characters">
@@ -834,10 +834,10 @@ Czy chcesz przełączyć się na to konto?</string>
     <string name="choose_autofill_using_another_service_in_your_browser">Wybierz w przeglądarce „Autouzupełnianie przy użyciu innej usługi”</string>
     <string name="choose_autofill_using_another_service_in_your_browsers">Wybierz w przeglądarkach „Autouzupełnianie przy użyciu innej usługi”</string>
     <string name="turn_on_browser_autofill_integration">Włącz autouzupełnianie przeglądarki</string>
-    <string name="browser_requires_special_permissions_for_bitwarden_singular">Używasz przeglądarki, która wymaga specjalnych uprawnień, aby Bitwarden mógł uzupełniać hasła.</string>
-    <string name="browser_requires_special_permissions_for_bitwarden_plural">Używasz przeglądarek, które wymagają specjalnych uprawnień, aby Bitwarden mógł uzupełniać hasła.</string>
-    <string name="youre_using_a_browser_that_requires_special_permissions_singular">Używasz przeglądarki, która wymaga specjalnych uprawnień, aby Bitwarden mógł uzupełniać hasła. Włącz autouzupełnianie poniżej.</string>
-    <string name="youre_using_browsers_that_require_special_permissions_plural">Twoja przeglądarka wymaga dodatkowej konfiguracji, zanim Bitwarden będzie mógł uzupełniać Twoje hasła. Włącz autouzupełnianie poniżej.</string>
+    <string name="browser_requires_special_permissions_for_bitwarden_singular">Używasz przeglądarki, która wymaga specjalnych uprawnień, aby YoloVault mógł uzupełniać hasła.</string>
+    <string name="browser_requires_special_permissions_for_bitwarden_plural">Używasz przeglądarek, które wymagają specjalnych uprawnień, aby YoloVault mógł uzupełniać hasła.</string>
+    <string name="youre_using_a_browser_that_requires_special_permissions_singular">Używasz przeglądarki, która wymaga specjalnych uprawnień, aby YoloVault mógł uzupełniać hasła. Włącz autouzupełnianie poniżej.</string>
+    <string name="youre_using_browsers_that_require_special_permissions_plural">Twoja przeglądarka wymaga dodatkowej konfiguracji, zanim YoloVault będzie mógł uzupełniać Twoje hasła. Włącz autouzupełnianie poniżej.</string>
     <string name="use_autofill_to_log_into_your_accounts">Użyj autouzupełniania, aby zalogować się na swoje konta jednym dotknięciem.</string>
     <string name="turn_on_later">Włącz później</string>
     <string name="turn_on_autofill_later">Włączyć autouzupełnianie później?</string>
@@ -862,7 +862,7 @@ Czy chcesz przełączyć się na to konto?</string>
     <string name="do_you_have_a_computer_available">Czy masz dostęp do komputera?</string>
     <string name="the_following_instructions_will_guide_you_through_importing_logins">Instrukcje poprowadzą Cię przez proces importowania danych logowania z komputera lub laptopa</string>
     <string name="import_logins">Importuj dane logowania</string>
-    <string name="from_your_computer_follow_these_instructions_to_export_saved_passwords">Postępuj zgodnie z instrukcjami, aby wyeksportować zapisane hasła z przeglądarki lub z innego menedżera haseł. Następnie zaimportuj je do Bitwarden.</string>
+    <string name="from_your_computer_follow_these_instructions_to_export_saved_passwords">Postępuj zgodnie z instrukcjami, aby wyeksportować zapisane hasła z przeglądarki lub z innego menedżera haseł. Następnie zaimportuj je do YoloVault.</string>
     <string name="give_your_vault_a_head_start">Zapisz w sejfie swoje dane</string>
     <string name="class_3_biometrics_description">Odblokowywanie biometrią wymaga silnego uwierzytelniania i może nie być kompatybilne ze wszystkimi opcjami biometrycznymi na tym urządzeniu.</string>
     <string name="class_2_biometrics_description">Odblokowywanie biometrią wymaga silnego uwierzytelniania i nie jest kompatybilne z opcjami biometrycznymi na tym urządzeniu.</string>
@@ -875,9 +875,9 @@ Czy chcesz przełączyć się na to konto?</string>
     <string name="on_your_computer_open_a_new_browser_tab_and_go_to_vault_bitwarden_com">Na komputerze otwórz nową kartę w przeglądarce i <annotation emphasis="bold">przejdź do <annotation arg="0">%1$s</annotation></annotation></string>
     <string name="log_in_to_the_bitwarden_web_app">Zaloguj się do aplikacji internetowej Bitwarden.</string>
     <string name="step_2_of_3">Krok 2 z 3</string>
-    <string name="log_in_to_bitwarden">Zaloguj się do Bitwarden</string>
+    <string name="log_in_to_bitwarden">Zaloguj się do YoloVault</string>
     <string name="step_3_of_3">Krok 3 z 3</string>
-    <string name="import_logins_to_bitwarden">Importuj dane logowania do Bitwarden</string>
+    <string name="import_logins_to_bitwarden">Importuj dane logowania do YoloVault</string>
     <string name="in_the_bitwarden_navigation_find_the_tools_option_and_select_import_data">W nawigacji Bitwarden <annotation emphasis="bold">znajdź opcję Narzędzia</annotation> i <annotation emphasis="bold">wybierz Importuj dane.</annotation></string>
     <string name="fill_out_the_form_and_import_your_saved_password_file">Wypełnij formularz i <annotation emphasis="bold">zaimportuj plik z hasłami.</annotation></string>
     <string name="for_your_security_be_sure_to_delete_your_saved_password_file">Upewnij się, że <annotation emphasis="bold">usunąłeś zapisany plik.</annotation></string>
@@ -914,7 +914,7 @@ Czy chcesz przełączyć się na to konto?</string>
         <item quantity="other">%d powiadomień</item>
     </plurals>
     <string name="log_in_quickly_and_easily_across_devices">Zaloguj się szybko i łatwo na urządzeniach</string>
-    <string name="bitwarden_can_notify_you_each_time_you_receive_a_new_login_request_from_another_device">Bitwarden może powiadamiać Cię za każdym razem, gdy otrzymasz nowe prośby logowania z innego urządzenia.</string>
+    <string name="bitwarden_can_notify_you_each_time_you_receive_a_new_login_request_from_another_device">YoloVault może powiadamiać Cię za każdym razem, gdy otrzymasz nowe prośby logowania z innego urządzenia.</string>
     <string name="skip_for_now">Pomiń na razie</string>
     <string name="done_text">Gotowe</string>
     <string name="page_number_x_of_y">%1$s z %2$s</string>
@@ -966,7 +966,7 @@ Czy chcesz przełączyć się na to konto?</string>
     <string name="coachmark_5_of_6">5 z 6</string>
     <string name="coachmark_6_of_6">6 z 6</string>
     <string name="use_these_options_to_adjust_your_password_to_your_account_requirements">Użyj tych opcji, aby dostosować hasło do wymagań strony.</string>
-    <string name="after_you_save_your_new_password_to_bitwarden_don_t_forget_to_update_it_on_your_account_website">Po zapisaniu nowego hasła w Bitwarden nie zapomnij zaktualizować go na stronie konta.</string>
+    <string name="after_you_save_your_new_password_to_bitwarden_don_t_forget_to_update_it_on_your_account_website">Po zapisaniu nowego hasła w YoloVault nie zapomnij zaktualizować go na stronie konta.</string>
     <string name="verify_your_identity">Zweryfikuj tożsamość</string>
     <string name="error_loading_certificate">Wystąpił błąd podczas ładowania certyfikatu</string>
     <string name="certificate_alias">Alias certyfikatu</string>
@@ -977,7 +977,7 @@ Czy chcesz przełączyć się na to konto?</string>
     <string name="unsupported_certificate_type">Rodzaj certyfikatu jest nieobsługiwany</string>
     <string name="certificate_password_incorrect">Hasło certyfikatu jest nieprawidłowe</string>
     <string name="invalid_certificate_chain">Łańcuch certyfikatów jest nieprawidłowy</string>
-    <string name="system_certificates_are_not_as_secure_as_importing_certificates_to_bitwarden">Używanie certyfikatu systemowego jest mniej bezpieczne niż przechowywanie certyfikatu w Bitwarden. Kontynuowanie wyświetli listę dostępnych certyfikatów systemowych, jeśli któryś jest już zainstalowany.</string>
+    <string name="system_certificates_are_not_as_secure_as_importing_certificates_to_bitwarden">Używanie certyfikatu systemowego jest mniej bezpieczne niż przechowywanie certyfikatu w YoloVault. Kontynuowanie wyświetli listę dostępnych certyfikatów systemowych, jeśli któryś jest już zainstalowany.</string>
     <string name="link">Powiąż</string>
     <string name="passkey_operation_failed_because_host_url_is_not_present_in_request">Operacja klucza dostępu nie powiodła się, ponieważ adres URL hosta nie jest obecny w żądaniu.</string>
     <string name="passkey_operation_failed_because_app_signature_is_invalid">Operacja klucza dostępu nie powiodła się, ponieważ podpis aplikacji jest nieprawidłowy.</string>
@@ -1014,7 +1014,7 @@ Czy chcesz przełączyć się na to konto?</string>
     <string name="experiencing_an_issue">Doświadczasz problemów?</string>
     <string name="enable_temporary_logging_to_collect_and_inspect_logs_locally">Włącz tymczasowy rejestrowanie, aby zbierać i sprawdzać logi lokalnie. Po włączeniu tej opcji możliwe jest rejestrowanie stanów aplikacji i żądań sieciowych — żadnych poufnych informacji z sejfu.</string>
     <string name="to_get_started_set_a_logging_duration">Aby rozpocząć, ustaw czas rejestrowania logów. Rejestrowanie zostanie automatycznie wyłączone po tym okresie, dając czas na zapisanie aktywności podczas odtwarzania wszelkich problemów.</string>
-    <string name="logs_will_be_automatically_deleted_after_30_days">Logi zostaną automatycznie usunięte po 30 dniach. Bitwarden może uzyskać dostęp do logów tylko wtedy, gdy je udostępnisz.</string>
+    <string name="logs_will_be_automatically_deleted_after_30_days">Logi zostaną automatycznie usunięte po 30 dniach. YoloVault może uzyskać dostęp do logów tylko wtedy, gdy je udostępnisz.</string>
     <string name="for_details_on_what_is_and_isnt_logged">Szczegółowe informacje na temat tego, co jest, a co nie jest rejestrowane, możesz znaleźć w <annotation link="helpCenter">centrum pomocy Bitwarden.</annotation></string>
     <string name="logging_duration">Czas rejestrowania logów</string>
     <string name="flight_recorder_one_hour">1 godzina</string>
@@ -1046,7 +1046,7 @@ Czy chcesz przełączyć się na to konto?</string>
     <string name="unable_to_read_certificate">Nie można odczytać certyfikatu.</string>
     <string name="cannot_delete_your_account">Nie można usunąć konta</string>
     <string name="cannot_delete_your_account_explanation">Nie możesz usunąć konta, ponieważ jest ono własnością organizacji. Skontaktuj się z administratorem organizacji, aby uzyskać dodatkowe informacje.</string>
-    <string name="this_account_will_soon_be_deleted_log_in_at_x_to_continue_using_bitwarden">Konto zostanie wkrótce usunięte. Zaloguj się na %1$s, aby kontynuować korzystanie z Bitwarden.</string>
+    <string name="this_account_will_soon_be_deleted_log_in_at_x_to_continue_using_bitwarden">Konto zostanie wkrótce usunięte. Zaloguj się na %1$s, aby kontynuować korzystanie z YoloVault.</string>
     <string name="view_file_send">Pokaż plik wysyłki</string>
     <string name="view_text_send">Pokaż tekst wysyłki</string>
     <string name="delete_send">Usuń wysyłkę</string>
@@ -1057,13 +1057,13 @@ Czy chcesz przełączyć się na to konto?</string>
     <string name="passkey_operation_failed_because_browser_x_is_not_trusted">Operacja klucza dostępu nie powiodła się, ponieważ przeglądarka %1$s nie jest zaufana. Kliknij „Zaufaj”, aby dodać %1$s do listy zaufanych aplikacji.</string>
     <string name="passkey_operation_failed_because_the_browser_is_not_trusted">Operacja klucza dostępu nie powiodła się, ponieważ przeglądarka nie jest zaufana.</string>
     <string name="trust">Zaufaj</string>
-    <string name="trusted_by_you_learn_more">Aplikacje lub przeglądarki, którym Bitwarden domyślnie nie ufa, ale Ty ufasz, aby wykonać operacje z kluczami dostępu.</string>
-    <string name="trusted_by_community_learn_more">Aplikacje, których nie ma w sklepie Google Play, ale Bitwarden im ufa, aby wykonać operacje z kluczami dostępu po tym, jak członkowie społeczności użyją ich i zgłoszą jako bezpieczne.</string>
+    <string name="trusted_by_you_learn_more">Aplikacje lub przeglądarki, którym YoloVault domyślnie nie ufa, ale Ty ufasz, aby wykonać operacje z kluczami dostępu.</string>
+    <string name="trusted_by_community_learn_more">Aplikacje, których nie ma w sklepie Google Play, ale YoloVault im ufa, aby wykonać operacje z kluczami dostępu po tym, jak członkowie społeczności użyją ich i zgłoszą jako bezpieczne.</string>
     <string name="trusted_by_google_learn_more">Aplikacje, które Google uważa za bezpieczne i są dostępne w sklepie Google Play.</string>
     <string name="trusted_by_you">Zaufane przez Ciebie</string>
     <string name="trusted_by_the_community">Zaufane przez społeczność</string>
     <string name="trusted_by_google">Zaufane przez Google</string>
-    <string name="privileged_apps_description">Aby chronić użytkowników przed próbami phishingu, Bitwarden domyślnie wykonuje operacje klucza dostępu tylko za pośrednictwem aplikacji lub przeglądarek internetowych zaufanych przez Google lub społeczność Bitwarden.</string>
+    <string name="privileged_apps_description">Aby chronić użytkowników przed próbami phishingu, YoloVault domyślnie wykonuje operacje klucza dostępu tylko za pośrednictwem aplikacji lub przeglądarek internetowych zaufanych przez Google lub społeczność YoloVault.</string>
     <string name="about_privileged_applications">O dozwolonych aplikacjach</string>
     <string name="learn_more_about_privileged_apps">Dowiedz się więcej o dozwolonych aplikacjach</string>
     <string name="privileged_apps">Dozwolone aplikacje</string>
@@ -1129,7 +1129,7 @@ Czy chcesz przełączyć się na to konto?</string>
     <string name="data_backup_title">Kopia zapasowa danych</string>
     <string name="data_backup_message">Kopia zapasowa danych Bitwarden Authenticator jest wykonywana i może być przywrócona z regularnymi kopiami zapasowymi urządzenia.</string>
     <string name="import_2fas_password_protected_not_supported">Importowanie plików 2FAS chronionych hasłem nie jest obsługiwane. Wyeksportuj plik, który nie jest chroniony hasłem.</string>
-    <string name="import_bitwarden_unsupported_format">Importowanie plików Bitwarden CSV nie jest obsługiwane. Wyeksportuj plik JSON.</string>
+    <string name="import_bitwarden_unsupported_format">Importowanie plików YoloVault CSV nie jest obsługiwane. Wyeksportuj plik JSON.</string>
     <string name="download_bitwarden_card_title">Pobierz aplikację Bitwarden</string>
     <string name="download_bitwarden_card_message">Przechowuj wszystkie dane logowania i synchronizuj kody weryfikacyjne z aplikacją Bitwarden Authenticator.</string>
     <string name="download_now">Pobierz teraz</string>
@@ -1160,12 +1160,12 @@ Czy chcesz przełączyć się na to konto?</string>
     <string name="get_help">Uzyskaj pomoc</string>
     <string name="error_cannot_decrypt">[błąd: nie można odszyfrować]</string>
     <string name="copy_error_report">Kopiuj raport błędu</string>
-    <string name="bitwarden_could_not_decrypt_this_vault_item_description_long">Bitwarden nie mógł odszyfrować elementu sejfu. Skopiuj i udostępnij raport błędu działowi obsługi klienta, aby uniknąć dodatkowej utraty danych.</string>
+    <string name="bitwarden_could_not_decrypt_this_vault_item_description_long">YoloVault nie mógł odszyfrować elementu sejfu. Skopiuj i udostępnij raport błędu działowi obsługi klienta, aby uniknąć dodatkowej utraty danych.</string>
     <plurals name="bitwarden_could_not_decrypt_x_vault_item_copy_and_share_description_long">
-        <item quantity="one">Bitwarden nie mógł odszyfrować %1$d elementu sejfu. Skopiuj i udostępnij raport błędu działowi obsługi klienta, aby uniknąć dodatkowej utraty danych.</item>
-        <item quantity="few">Bitwarden nie mógł odszyfrować %1$d elementów sejfu. Skopiuj i udostępnij raport błędu działowi obsługi klienta, aby uniknąć dodatkowej utraty danych.</item>
-        <item quantity="many">Bitwarden nie mógł odszyfrować %1$d elementów sejfu. Skopiuj i udostępnij raport błędu działowi obsługi klienta, aby uniknąć dodatkowej utraty danych.</item>
-        <item quantity="other">Bitwarden nie mógł odszyfrować %1$d elementów sejfu. Skopiuj i udostępnij raport błędu działowi obsługi klienta, aby uniknąć dodatkowej utraty danych.</item>
+        <item quantity="one">YoloVault nie mógł odszyfrować %1$d elementu sejfu. Skopiuj i udostępnij raport błędu działowi obsługi klienta, aby uniknąć dodatkowej utraty danych.</item>
+        <item quantity="few">YoloVault nie mógł odszyfrować %1$d elementów sejfu. Skopiuj i udostępnij raport błędu działowi obsługi klienta, aby uniknąć dodatkowej utraty danych.</item>
+        <item quantity="many">YoloVault nie mógł odszyfrować %1$d elementów sejfu. Skopiuj i udostępnij raport błędu działowi obsługi klienta, aby uniknąć dodatkowej utraty danych.</item>
+        <item quantity="other">YoloVault nie mógł odszyfrować %1$d elementów sejfu. Skopiuj i udostępnij raport błędu działowi obsługi klienta, aby uniknąć dodatkowej utraty danych.</item>
     </plurals>
     <string name="select_a_card_for_x">Wybierz kartę dla %s</string>
     <string name="choose_an_identity">Wybierz tożsamość</string>
@@ -1173,8 +1173,8 @@ Czy chcesz przełączyć się na to konto?</string>
     <string name="keep_your_credential_secure">Zabezpiecz dane logowania</string>
     <string name="learn_more_about_how_to_keep_credentirals_secure">Dowiedz się więcej o tym, jak zabezpieczyć dane logowania korzystając z wykrywania dopasowania w opcji „%1$s”.</string>
     <string name="are_you_sure_you_want_to_use">Czy na pewno chcesz użyć „%1$s”?</string>
-    <string name="default_uri_match_detection_description_advanced_options_incorrectly">Wykrywanie dopasowania to sposób, w jaki Bitwarden identyfikuje sugestie autouzupełniania.\n<annotation emphasis="bold">Ostrzeżenie:</annotation> „Wyrażenie regularne” jest zaawansowaną opcją zwiększającą ryzyko ujawnienia danych logowania.</string>
-    <string name="default_uri_match_detection_description_advanced_options">Wykrywanie dopasowania to sposób, w jaki Bitwarden identyfikuje sugestie autouzupełniania.\n<annotation emphasis="bold">Ostrzeżenie:</annotation> „Rozpoczyna się od” jest zaawansowaną opcją zwiększającą ryzyko ujawnienia danych logowania.</string>
+    <string name="default_uri_match_detection_description_advanced_options_incorrectly">Wykrywanie dopasowania to sposób, w jaki YoloVault identyfikuje sugestie autouzupełniania.\n<annotation emphasis="bold">Ostrzeżenie:</annotation> „Wyrażenie regularne” jest zaawansowaną opcją zwiększającą ryzyko ujawnienia danych logowania.</string>
+    <string name="default_uri_match_detection_description_advanced_options">Wykrywanie dopasowania to sposób, w jaki YoloVault identyfikuje sugestie autouzupełniania.\n<annotation emphasis="bold">Ostrzeżenie:</annotation> „Rozpoczyna się od” jest zaawansowaną opcją zwiększającą ryzyko ujawnienia danych logowania.</string>
     <string name="advanced_option_with_increased_risk_of_exposing_credentials">„Rozpoczyna się od” jest zaawansowaną opcją zwiększającą ryzyko ujawnienia danych logowania.</string>
     <string name="advanced_option_increased_risk_exposing_credentials_used_incorrectly">„Wyrażenie regularne” jest zaawansowaną opcją zwiększającą ryzyko ujawnienia danych logowania.</string>
     <string name="later">Później</string>
@@ -1201,17 +1201,17 @@ Czy chcesz przełączyć się na to konto?</string>
         <item quantity="other">Zaimportowano %1$d elementów do sejfu.</item>
     </plurals>
     <string name="enable_browser_autofill_to_keep_filling_passwords">Włącz autouzupełnianie w przeglądarce, aby uzupełniać hasła</string>
-    <string name="your_browser_recently_updated_how_autofill_works_singular">Twoja przeglądarka została zaktualizowana, co spowodowało wyłączenie autouzupełniania Bitwarden. Aby nadal uzupełniać hasła za pomocą Bitwarden, włącz autouzupełnianie w przeglądarce.</string>
+    <string name="your_browser_recently_updated_how_autofill_works_singular">Twoja przeglądarka została zaktualizowana, co spowodowało wyłączenie autouzupełniania YoloVault. Aby nadal uzupełniać hasła za pomocą YoloVault, włącz autouzupełnianie w przeglądarce.</string>
     <string name="not_now">Nie teraz</string>
     <string name="import_from_bitwarden">Importuj z Bitwarden</string>
     <string name="select_account">Wybierz konto</string>
     <string name="no_accounts_available">Brak dostępnych kont</string>
-    <string name="you_dont_have_any_accounts_you_can_import_from">Nie masz żadnych kont, z których można by zaimportować dane. Zasada bezpieczeństwa Twojej organizacji może ograniczać importowanie elementów z Bitwarden do innej aplikacji.</string>
+    <string name="you_dont_have_any_accounts_you_can_import_from">Nie masz żadnych kont, z których można by zaimportować dane. Zasada bezpieczeństwa Twojej organizacji może ograniczać importowanie elementów z YoloVault do innej aplikacji.</string>
     <string name="import_restricted_unable_to_import_credit_cards">Importowanie zostało ograniczone. Nie można zaimportować kart.</string>
     <string name="verify_your_master_password">Zweryfikuj hasło główne</string>
     <string name="having_trouble_with_autofill">Masz problem z autouzupełnianiem?</string>
     <string name="access_help_and_troubleshooting_documentation_here">Uzyskaj pomoc i dokumentacją tutaj</string>
-    <string name="import_passwords_passkeys_and_other_item_types_from_your_vault">Importuj hasła, klucze dostępu i inne elementy z sejfu Bitwarden.</string>
+    <string name="import_passwords_passkeys_and_other_item_types_from_your_vault">Importuj hasła, klucze dostępu i inne elementy z sejfu YoloVault.</string>
     <string name="items_to_import">Elementy do zaimportowania</string>
     <string name="exporting_items">Eksportowanie elementów…</string>
     <string name="passwords">Hasła</string>
@@ -1300,7 +1300,7 @@ Czy chcesz przełączyć się na to konto?</string>
     <string name="trusted">Zaufane</string>
     <string name="preview_not_available_for_files">Podgląd pliku %1$s jest niedostępny. Nadal możesz go pobrać na urządzenie.</string>
     <string name="this_file_is_too_large_to_preview">Plik jest zbyt duży, aby go wyświetlić. Nadal możesz go pobrać na urządzenie.</string>
-    <string name="bitwarden_could_not_decrypt_this_file_so_the_preview_cannot_be_displayed">Bitwarden nie mógł odszyfrować pliku, więc nie można wyświetlić podglądu.</string>
+    <string name="bitwarden_could_not_decrypt_this_file_so_the_preview_cannot_be_displayed">YoloVault nie mógł odszyfrować pliku, więc nie można wyświetlić podglądu.</string>
     <string name="preview_unavailable_for_this_file">Podgląd pliku jest niedostępny. Nadal możesz go pobrać na urządzenie.</string>
     <string name="preview_unavailable">Podgląd jest niedostępny</string>
     <string name="download_attachment">Pobierz załącznik</string>
@@ -1460,10 +1460,10 @@ Czy chcesz przełączyć się na to konto?</string>
     <string name="turn_off_biometric_question">Wyłączyć biometrię?</string>
     <string name="unlocking_will_require_your_master_password">Do odblokowania będzie wymagane hasło główne. W ułatwieniach możesz ponownie włączyć dane biometryczne.</string>
     <string name="set_up_autofill">Skonfiguruj autouzupełnianie</string>
-    <string name="bitwarden_can_suggest_your_passwords_and_other_credentials">Bitwarden może sugerować hasła i inne poświadczenia podczas logowania do aplikacji i stron internetowych.</string>
+    <string name="bitwarden_can_suggest_your_passwords_and_other_credentials">YoloVault może sugerować hasła i inne poświadczenia podczas logowania do aplikacji i stron internetowych.</string>
     <string name="dont_remind_me_again">Nie przypominaj ponownie</string>
     <string name="turn_on_autofill_in_x">Włącz autouzupełnianie w %1$s</string>
-    <string name="x_needs_one_more_setting_before_bitwarden_can_fill_your_passwords">Przeglądarka %1$s wymaga dodatkowej konfiguracji, zanim Bitwarden będzie mógł uzupełniać Twoje hasła.</string>
+    <string name="x_needs_one_more_setting_before_bitwarden_can_fill_your_passwords">Przeglądarka %1$s wymaga dodatkowej konfiguracji, zanim YoloVault będzie mógł uzupełniać Twoje hasła.</string>
     <string name="turn_on_in_x">Włącz w %1$s</string>
     <string name="having_trouble_get_help">Masz problem? Uzyskaj pomoc</string>
     <string name="text_to_share_required">Tekst do udostępnienia (wymagane)</string>

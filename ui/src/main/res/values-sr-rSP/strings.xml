@@ -75,9 +75,9 @@
     <string name="yes">Да</string>
     <string name="account">Налог</string>
     <string name="account_created_success">Ваш нови налог је направљен!</string>
-    <string name="set_bitwarden_as_passkey_manager_description">Постави Bitwarden као добављача приступног кључа у подешавањима уређаја.</string>
+    <string name="set_bitwarden_as_passkey_manager_description">Постави YoloVault као добављача приступног кључа у подешавањима уређаја.</string>
     <string name="avoid_ambiguous_characters">Избегавај двосмислене карактере</string>
-    <string name="bitwarden_autofill_service">Bitwarden Сервис ауто-попуњавања</string>
+    <string name="bitwarden_autofill_service">YoloVault Сервис ауто-попуњавања</string>
     <string name="change_master_password">Промени главну лозинку</string>
     <string name="close">Затвори</string>
     <string name="close_app">Затвори апликацију</string>
@@ -108,7 +108,7 @@
     <string name="vault_timeout_log_out_confirmation_title">Подесите време за сесију да бисте \"одјавили\"?</string>
     <string name="vault_timeout_log_out_confirmation_message">Након временског периода, бићете одјављени. Морат ћете бити повезани на Интернет да бисте се пријавили и приступили сефу поново. Ваша подешавања и ПИН сачувани на овом уређају се неће променити.</string>
     <string name="logging_in">Пријављивање…</string>
-    <string name="login_to_bitwarden">Пријави се на Bitwarden</string>
+    <string name="login_to_bitwarden">Пријави се на YoloVault</string>
     <string name="master_password_confirmation_val_message">Потврђена лозинка није тачна.</string>
     <string name="master_password_description">Главна Лозинка је лозинка коју користите за приступ Вашем сефу. Врло је важно да је не заборавите. Не постоји начин да повратите лозинку у случају да је заборавите.</string>
     <string name="master_password_hint">Савет Главне Лозинке (опционо)</string>
@@ -177,7 +177,7 @@
     <string name="no_items_for_vault">У вашем сефу нема ставке за \"%1$s\"</string>
     <string name="search_for_a_login_or_add_a_new_login">Потражите лозинку или додајте нову лозинку</string>
     <string name="disabled">Онемогућено</string>
-    <string name="bitwarden_autofill_service_alert2">Најлакши начин за додавање нових пријава у свој сеф је из сервиса ауто-попуњавања Bitwarden-а. Сазнајте више о коришћењу сервиса ауто-попуњавања Bitwarden-а преко екрана „Подешавања“.</string>
+    <string name="bitwarden_autofill_service_alert2">Најлакши начин за додавање нових пријава у свој сеф је из сервиса ауто-попуњавања YoloVault-а. Сазнајте више о коришћењу сервиса ауто-попуњавања YoloVault-а преко екрана „Подешавања“.</string>
     <string name="autofill_noun">Аутоматско попуњавање</string>
     <string name="autofill_verb">Аутоматско попуњавање</string>
     <string name="autofill_or_view">Да ли желите да ауто-попуните или да погледате ову ставку?</string>
@@ -298,7 +298,7 @@
     <string name="no_items_folder">Нема ставке у овој фасцикли.</string>
     <string name="no_items_trash">У отпад нема ставке.</string>
     <string name="autofill_accessibility_summary">Помозите при попуњавању поља за корисничко име и лозинку у другим апликацијама и на вебу.</string>
-    <string name="autofill_service_description">Bitwarden услуга ауто-пуњења користи Android Autofill Framework да би помогао у попуњавању података за пријављивање, кредитне картице и податке о идентитету у друге апликације на уређају.</string>
+    <string name="autofill_service_description">YoloVault услуга ауто-пуњења користи Android Autofill Framework да би помогао у попуњавању података за пријављивање, кредитне картице и податке о идентитету у друге апликације на уређају.</string>
     <string name="we_were_unable_to_automatically_open_the_autofill_settings">We were unable to automatically open the Android autofill settings menu for you. You can navigate to the autofill settings menu manually from Android Settings.</string>
     <string name="custom_field_name">Назив прилагођеног поља</string>
     <string name="field_type_boolean">Булове</string>
@@ -374,7 +374,7 @@
     <string name="pin">ПИН</string>
     <string name="unlock">Откључај</string>
     <string name="thirty_minutes">30 минута</string>
-    <string name="set_pin_description">Постави свој ПИН код за откључавање Bitwarden-а. Поставке ПИН-а ће се ресетовати ако се икада потпуно одјавите из апликације.</string>
+    <string name="set_pin_description">Постави свој ПИН код за откључавање YoloVault-а. Поставке ПИН-а ће се ресетовати ако се икада потпуно одјавите из апликације.</string>
     <string name="logged_in_as_on">Пријављен преко %1$s на %2$s.</string>
     <string name="vault_locked_master_password">Сеф је блокиран. Унеси главну лозинку за наставак.</string>
     <string name="vault_locked_pin">Сеф је блокиран. Провери ПИН код за наставак.</string>
@@ -388,7 +388,7 @@
     <string name="clear_clipboard">Очисти међуспремник</string>
     <string name="clear_clipboard_description">Аутоматски избриши копиране вредности из међуспремника.</string>
     <string name="default_uri_match_detection">Стандардно налажење УРЛ</string>
-    <string name="default_uri_match_detection_description">Детекција подударања URI-ја контролише на који Bitwarden идентификује предлоге за ауто-попуњавање.</string>
+    <string name="default_uri_match_detection_description">Детекција подударања URI-ја контролише на који YoloVault идентификује предлоге за ауто-попуњавање.</string>
     <string name="theme">Тема</string>
     <string name="theme_description">Промени боје апликације</string>
     <string name="copy_notes">Копирај белешке</string>
@@ -424,7 +424,7 @@
     <string name="password_generator_policy_in_effect">Једна или више смерница организације утичу на поставке вашег генератора</string>
     <string name="unable_to_save_attachment">Дошло је до проблема при чувању овог прилога. Ако се проблем настави, можете га сачувати из веб сефа.</string>
     <string name="save_attachment_success">Прилог успешно сачуван</string>
-    <string name="autofill_tile_accessibility_required">Омогући „Аутоматско попуњавање услуге приступачности“ из подешавања Bitwarden-а да би могао да користиш аутоматско попуњавање.</string>
+    <string name="autofill_tile_accessibility_required">Омогући „Аутоматско попуњавање услуге приступачности“ из подешавања YoloVault-а да би могао да користиш аутоматско попуњавање.</string>
     <string name="autofill_tile_uri_not_found">Поља са лозинкама нису нађена</string>
     <string name="soft_deleting">Слање у отпад…</string>
     <string name="item_soft_deleted">Ставка је послата у отпад.</string>
@@ -640,8 +640,8 @@
     <string name="forwarded_email_description">Генеришите псеудоним е-поште помоћу екстерне услуге прослеђивања.</string>
     <string name="accessibility_service_disclosure">Откривање услуге приступачности</string>
     <string name="accessibility_disclosure_text">Битварден користи услугу приступачности да тражи поља за пријаву у апликацијама и веб локацијама, а затим успоставља одговарајуће ИД-ове поља за уношење корисничког имена и лозинке када се пронађе подударање за апликацију или сајт. Не чувамо ниједну информацију коју нам пружа услуга, нити покушавамо да контролишемо било које елементе на екрану осим уноса текста акредитива.</string>
-    <string name="accessibility_disclosure_start_up_text_1">Ово обавештење је неопходно пре него што Bitwarden може да понуди аутоматско попуњавање засновано на приступачности.</string>
-    <string name="accessibility_disclosure_start_up_text_2">Bitwarden нуди опциону методу аутоматског попуњавања која користи Android-ову услугу приступачности за откривање поља за пријаву. Ако је омогућите, Bitwarden ће идентификовати одговарајућа поља и попунити ваше акредитиве када се пронађе подударање.</string>
+    <string name="accessibility_disclosure_start_up_text_1">Ово обавештење је неопходно пре него што YoloVault може да понуди аутоматско попуњавање засновано на приступачности.</string>
+    <string name="accessibility_disclosure_start_up_text_2">YoloVault нуди опциону методу аутоматског попуњавања која користи Android-ову услугу приступачности за откривање поља за пријаву. Ако је омогућите, YoloVault ће идентификовати одговарајућа поља и попунити ваше акредитиве када се пронађе подударање.</string>
     <string name="accessibility_disclosure_start_up_text_3">Не чувамо никакве информације о ономе што је на екрану док користите услугу приступачности и не контролишемо никакве елементе на екрану осим уноса акредитива.</string>
     <string name="i_understand">Разумем</string>
     <string name="accept">Прихвати</string>
@@ -650,7 +650,7 @@
     <string name="access_attempt_from_x_do_you_want_to_switch_to_this_account">Access attempt from:
 %1$s
 Do you want to switch to this account?</string>
-    <string name="new_to_bitwarden">Нов си у Bitwarden-у?</string>
+    <string name="new_to_bitwarden">Нов си у YoloVault-у?</string>
     <string name="get_master_passwordword_hint">Добити савет за Главну Лозинку</string>
     <string name="logging_in_as_x_on_y">Пријављен преко %1$s на %2$s</string>
     <string name="not_you">Не ти?</string>
@@ -720,7 +720,7 @@ Do you want to switch to this account?</string>
     <string name="session_timeout">Истек сесије</string>
     <string name="session_timeout_action">Акција на истек сесије</string>
     <string name="account_fingerprint_phrase">Сигурносна фраза налога</string>
-    <string name="passkey_management_explanation_long">Употребити Bitwarden да сачувате нове приступне кључеве и пријавите се са приступним кључевима ускладиштеним у вашем трезору.</string>
+    <string name="passkey_management_explanation_long">Употребити YoloVault да сачувате нове приступне кључеве и пријавите се са приступним кључевима ускладиштеним у вашем трезору.</string>
     <string name="autofill_services_explanation_long">Android Autofill Framework се користи за помоћ при попуњавању података за пријаву у друге апликације на вашем уређају.</string>
     <string name="use_inline_autofill_explanation_long">Користите ауто-попуњавање на линији ако га ваша изабрана тастатура подржава. У супротном, користите подразумевано преклапање.</string>
     <string name="additional_options">Додатне опције</string>
@@ -729,12 +729,12 @@ Do you want to switch to this account?</string>
     <string name="continue_to_help_center">Настави на помоћни центар?</string>
     <string name="continue_to_privacy_policy">Желите ли да наставите са политиком приватности?</string>
     <string name="continue_to_device_settings">Желите ли да наставите на подешавања уређаја?</string>
-    <string name="two_step_login_description_long">Учините свој налог сигурнијим подешавањем пријаве у два корака у Bitwarden веб апликацији.</string>
-    <string name="change_master_password_description_long">Можете променити главну лозинку на Bitwarden веб апликацији.</string>
+    <string name="two_step_login_description_long">Учините свој налог сигурнијим подешавањем пријаве у два корака у YoloVault веб апликацији.</string>
+    <string name="change_master_password_description_long">Можете променити главну лозинку на YoloVault веб апликацији.</string>
     <string name="learn_more_about_how_to_use_bitwarden_on_the_help_center">Learn more about how to use Bitwarden у помоћни центар.</string>
     <string name="privacy_policy_description_long">Погледајте нашу политику приватности на bitwarden.com.</string>
     <string name="explore_more_features_of_your_bitwarden_account_on_the_web_app">Истражите више својстава на Bitwarden налогу на веб апликаији.</string>
-    <string name="learn_about_organizations_description_long">Bitwarden вам омогућава да делите ставке сефа са другима користећи организацију. Сазнајте више на веб локацију bitwarden.com.</string>
+    <string name="learn_about_organizations_description_long">YoloVault вам омогућава да делите ставке сефа са другима користећи организацију. Сазнајте више на веб локацију bitwarden.com.</string>
     <string name="created_x">Креирано %1$s</string>
     <string name="your_organization_requires_you_to_set_a_master_password">Ваша организација захтева да поставите главну лозинку.</string>
     <string name="set_up_an_unlock_option_to_change_your_vault_timeout_action">Подесите опцију откључавања да бисте променили радњу временског ограничења сефа.</string>
@@ -744,8 +744,8 @@ Do you want to switch to this account?</string>
     <string name="duo_two_step_login_is_required_for_your_account">Duo пријава у два корака је потребна за ваш налог.</string>
     <string name="follow_the_steps_from_duo_to_finish_logging_in">Пратите кораке од Duo да завршите пријављивање.</string>
     <string name="launch_duo">Покренути Duo</string>
-    <string name="your_passkey_will_be_saved_to_your_bitwarden_vault_for_x">Ваш приступни кључ ће бити сачуван у вашем Bitwarden сефу за %1$s</string>
-    <string name="your_password_will_be_saved_to_your_bitwarden_vault_for_x">Ваша лозинка ће бити сачувана у вашем Bitwarden сефу за %1$s</string>
+    <string name="your_passkey_will_be_saved_to_your_bitwarden_vault_for_x">Ваш приступни кључ ће бити сачуван у вашем YoloVault сефу за %1$s</string>
+    <string name="your_password_will_be_saved_to_your_bitwarden_vault_for_x">Ваша лозинка ће бити сачувана у вашем YoloVault сефу за %1$s</string>
     <string name="passkeys_not_supported_for_this_app">Приступни кључеви нису подржани за ову апликацију</string>
     <string name="passkey_operation_failed_because_browser_is_not_privileged">Операција лозинке није успела јер прегледач није привилегован</string>
     <string name="passkey_operation_failed_because_browser_signature_does_not_match">Операција лозинке није успела јер се потпис прегледача не подудара</string>
@@ -773,13 +773,13 @@ Do you want to switch to this account?</string>
     <string name="email_verified">Е-пошта је верификована</string>
     <string name="get_emails_from_bitwarden_for_announcements_advices_and_research_opportunities_unsubscribe_any_time">Добијајте имјл од Bitwarden-а за најаве, савете и могућности истраживања. Откажите претплату у било ком тренутку.</string>
     <string name="security_prioritized">Сигурност, приоритет</string>
-    <string name="welcome_message_1">Сачувај пријаве, картице и идентитете у свом безбедном сефу. Bitwarden користи шифровање од почетка-до-краја да заштити оно што вам је важно.</string>
+    <string name="welcome_message_1">Сачувај пријаве, картице и идентитете у свом безбедном сефу. YoloVault користи шифровање од почетка-до-краја да заштити оно што вам је важно.</string>
     <string name="welcome_message_2">Подесите биометријско откључавање и аутоматско попуњавање да бисте се пријавили на своје налоге без уноса ниједног слова.</string>
     <string name="quick_and_easy_login">Брза и лака пријава</string>
     <string name="level_up_your_logins">Подигните ниво својих пријава</string>
     <string name="welcome_message_3">Користите генератор да креирате и сачувате јаке, јединствене лозинке за све ваше налоге.</string>
     <string name="your_data_when_and_where_you_need_it">Ваши подаци, када и где су вам потребни</string>
-    <string name="welcome_message_4">Сачувајте неограничене лозинке на неограниченим уређајима помоћу Bitwarden мобилних апликација, претраживача и десктоп апликација.</string>
+    <string name="welcome_message_4">Сачувајте неограничене лозинке на неограниченим уређајима помоћу YoloVault мобилних апликација, претраживача и десктоп апликација.</string>
     <string name="remove_passkey">Уклонити приступни кључ</string>
     <string name="passkey_removed">Приступни кључ је уклоњен</string>
     <string name="what_makes_a_password_strong">Шта лозинку чини јаком?</string>
@@ -810,8 +810,8 @@ Do you want to switch to this account?</string>
     <string name="select_the_link_in_the_email_to_verify_your_email_address_and_continue_creating_your_account">Изабери везу у е-поруци да верификујеш своју адресу е-поште и наставиш са прављењем налога.</string>
     <string name="change_email_address">Промени адресу Е-поште</string>
     <string name="next">Следеће</string>
-    <string name="bitwarden_cannot_recover_a_lost_or_forgotten_master_password">Bitwarden не може да поврати изгубљену или заборављену главну лозинку.</string>
-    <string name="bitwarden_cannot_reset_a_lost_or_forgotten_master_password">Bitwarden не може да рисетује изгубљену или заборављену главну лозинку.</string>
+    <string name="bitwarden_cannot_recover_a_lost_or_forgotten_master_password">YoloVault не може да поврати изгубљену или заборављену главну лозинку.</string>
+    <string name="bitwarden_cannot_reset_a_lost_or_forgotten_master_password">YoloVault не може да рисетује изгубљену или заборављену главну лозинку.</string>
     <string name="choose_your_master_password">Одаберите вашу главну лозинку</string>
     <string name="choose_a_unique_and_strong_password_to_keep_your_information_safe">Изаберите јединствену и јаку лозинку да бисте заштитили своје податке.</string>
     <plurals name="minimum_characters">
@@ -830,10 +830,10 @@ Do you want to switch to this account?</string>
     <string name="choose_autofill_using_another_service_in_your_browser">Choose ‘Autofill using another service’ in your browser</string>
     <string name="choose_autofill_using_another_service_in_your_browsers">Choose ‘Autofill using another service’ in your browsers</string>
     <string name="turn_on_browser_autofill_integration">Укључите интеграцију ауто-пуњења прегледача</string>
-    <string name="browser_requires_special_permissions_for_bitwarden_singular">Користите прегледач који захтева посебне дозволе да би Bitwarden аутоматски попунио ваше лозинке.</string>
-    <string name="browser_requires_special_permissions_for_bitwarden_plural">Користите прегледач који захтева посебне дозволе да би Bitwarden аутоматски попунио ваше лозинке.</string>
-    <string name="youre_using_a_browser_that_requires_special_permissions_singular">Користите прегледач који захтева посебне дозволе да би Bitwarden аутоматски попунио ваше лозинке. Омогућите жељену интеграцију аутоматског попуњавања испод.</string>
-    <string name="youre_using_browsers_that_require_special_permissions_plural">You’re using browsers that require special permissions for Bitwarden to autofill your passwords. Enable your preferred autofill integration below.</string>
+    <string name="browser_requires_special_permissions_for_bitwarden_singular">Користите прегледач који захтева посебне дозволе да би YoloVault аутоматски попунио ваше лозинке.</string>
+    <string name="browser_requires_special_permissions_for_bitwarden_plural">Користите прегледач који захтева посебне дозволе да би YoloVault аутоматски попунио ваше лозинке.</string>
+    <string name="youre_using_a_browser_that_requires_special_permissions_singular">Користите прегледач који захтева посебне дозволе да би YoloVault аутоматски попунио ваше лозинке. Омогућите жељену интеграцију аутоматског попуњавања испод.</string>
+    <string name="youre_using_browsers_that_require_special_permissions_plural">You’re using browsers that require special permissions for YoloVault to autofill your passwords. Enable your preferred autofill integration below.</string>
     <string name="use_autofill_to_log_into_your_accounts">Користите ауто-пуњење да бисте се пријавили на своје налоге једним додиром.</string>
     <string name="turn_on_later">Упалити касније</string>
     <string name="turn_on_autofill_later">Упалити ауто-пуњење касније?</string>
@@ -858,7 +858,7 @@ Do you want to switch to this account?</string>
     <string name="do_you_have_a_computer_available">Да ли имате рачунар на располагању?</string>
     <string name="the_following_instructions_will_guide_you_through_importing_logins">Следећа упутства ће вас водити кроз увоз података за пријављивање са вашег десктоп или лаптоп рачунара</string>
     <string name="import_logins">Увезите пријаве</string>
-    <string name="from_your_computer_follow_these_instructions_to_export_saved_passwords">Са рачунара пратите ова упутства да бисте извезли сачуване лозинке из прегледача или другог менаџера лозинки. Затим их безбедно увезите у Bitwarden.</string>
+    <string name="from_your_computer_follow_these_instructions_to_export_saved_passwords">Са рачунара пратите ова упутства да бисте извезли сачуване лозинке из прегледача или другог менаџера лозинки. Затим их безбедно увезите у YoloVault.</string>
     <string name="give_your_vault_a_head_start">Дајте предност свом сефу</string>
     <string name="class_3_biometrics_description">Откључавање биометријом захтева снажну биометријску аутентификацију и можда неће бити компатибилно са свим биометријским опцијама на овом уређају.</string>
     <string name="class_2_biometrics_description">Откључавање биометријом захтева снажну биометријску аутентификацију и није компатибилно са биометријским опцијама доступним на овом уређају.</string>
@@ -871,9 +871,9 @@ Do you want to switch to this account?</string>
     <string name="on_your_computer_open_a_new_browser_tab_and_go_to_vault_bitwarden_com">На рачунару отворите нову картицу прегледача и идите на vault.bitwarden.com</string>
     <string name="log_in_to_the_bitwarden_web_app">Пријавите се на веб-апликацију Bitwarden.</string>
     <string name="step_2_of_3">Корак 2 од 3</string>
-    <string name="log_in_to_bitwarden">Пријавите се на Bitwarden</string>
+    <string name="log_in_to_bitwarden">Пријавите се на YoloVault</string>
     <string name="step_3_of_3">Корак 3 од 3</string>
-    <string name="import_logins_to_bitwarden">Увезите пријаве у Bitwarden</string>
+    <string name="import_logins_to_bitwarden">Увезите пријаве у YoloVault</string>
     <string name="in_the_bitwarden_navigation_find_the_tools_option_and_select_import_data">У Bitwarden навигацији, пронађите опцију Алатке и изаберите Увези податке.</string>
     <string name="fill_out_the_form_and_import_your_saved_password_file">Попуните образац и увезите своју сачувану датотеку лозинке.</string>
     <string name="for_your_security_be_sure_to_delete_your_saved_password_file">Ради ваше безбедности, обавезно избришите своју сачувану датотеку лозинке.</string>
@@ -909,7 +909,7 @@ Do you want to switch to this account?</string>
         <item quantity="other">%d обавештења</item>
     </plurals>
     <string name="log_in_quickly_and_easily_across_devices">Пријавите се брзо и лако на више уређаја</string>
-    <string name="bitwarden_can_notify_you_each_time_you_receive_a_new_login_request_from_another_device">Bitwarden може да вас обавести сваки пут када добијете нови захтев за пријаву са другог уређаја.</string>
+    <string name="bitwarden_can_notify_you_each_time_you_receive_a_new_login_request_from_another_device">YoloVault може да вас обавести сваки пут када добијете нови захтев за пријаву са другог уређаја.</string>
     <string name="skip_for_now">Прескочи за сада</string>
     <string name="done_text">Готово</string>
     <string name="page_number_x_of_y">%1$s од %2$s</string>
@@ -961,7 +961,7 @@ Do you want to switch to this account?</string>
     <string name="coachmark_5_of_6">5 ОД 6</string>
     <string name="coachmark_6_of_6">6 ОД 6</string>
     <string name="use_these_options_to_adjust_your_password_to_your_account_requirements">Користите ове опције да прилагодите своју лозинку према захтевима веб сајта вашег налога.</string>
-    <string name="after_you_save_your_new_password_to_bitwarden_don_t_forget_to_update_it_on_your_account_website">Након што сачувате вашу нову лозинку у Bitwarden, не заборавите да је обновите на налогу веб сајта.</string>
+    <string name="after_you_save_your_new_password_to_bitwarden_don_t_forget_to_update_it_on_your_account_website">Након што сачувате вашу нову лозинку у YoloVault, не заборавите да је обновите на налогу веб сајта.</string>
     <string name="verify_your_identity">Потврдите свој идентитет</string>
     <string name="error_loading_certificate">Грешка приликом учитавања сертификата</string>
     <string name="certificate_alias">Алиас сертификата</string>
@@ -972,7 +972,7 @@ Do you want to switch to this account?</string>
     <string name="unsupported_certificate_type">Неподржан тип сертификата</string>
     <string name="certificate_password_incorrect">Погрешна лозинка сертификата</string>
     <string name="invalid_certificate_chain">Неважећи ланац сертификата</string>
-    <string name="system_certificates_are_not_as_secure_as_importing_certificates_to_bitwarden">Коришћење системских сертификата је мање безбедано него чување сертификата са Bitwarden. Наставак ће приказати листу доступних системских сертификата ако је неки већ инсталиран.</string>
+    <string name="system_certificates_are_not_as_secure_as_importing_certificates_to_bitwarden">Коришћење системских сертификата је мање безбедано него чување сертификата са YoloVault. Наставак ће приказати листу доступних системских сертификата ако је неки већ инсталиран.</string>
     <string name="link">Линк</string>
     <string name="passkey_operation_failed_because_host_url_is_not_present_in_request">Операција са кључем за приступ није успела јер URL адреса домаћина није присутна у захтеву.</string>
     <string name="passkey_operation_failed_because_app_signature_is_invalid">Операција са кључем за приступ није успела јер потпис апликације није важећи.</string>
@@ -1011,7 +1011,7 @@ Do you want to switch to this account?</string>
     <string name="to_get_started_set_a_logging_duration">Да бисте започели, подесите трајање бележења. Бележење 
 ће се аутоматски искључити после овог периода, дајући вам времена да снимите 
 активност приликом репродуковања било каквих проблема.</string>
-    <string name="logs_will_be_automatically_deleted_after_30_days">Записи ће бити аутоматски обрисани после 30 дана. Bitwarden може да приступи вашим подацима записа само када их поделите.</string>
+    <string name="logs_will_be_automatically_deleted_after_30_days">Записи ће бити аутоматски обрисани после 30 дана. YoloVault може да приступи вашим подацима записа само када их поделите.</string>
     <string name="for_details_on_what_is_and_isnt_logged">За детаље о томе шта се бележи, а шта не, посетите\n<annotation link="helpCenter">цentar за помоћ Bitwarden-а.</annotation></string>
     <string name="logging_duration">Трајање извештаја</string>
     <string name="flight_recorder_one_hour">1 сат</string>
@@ -1043,7 +1043,7 @@ Do you want to switch to this account?</string>
     <string name="unable_to_read_certificate">Није могуће прочитати сертификат.</string>
     <string name="cannot_delete_your_account">Није могуће избрисати Ваш налог</string>
     <string name="cannot_delete_your_account_explanation">Ова радња се не може довршити јер је ваш налог у власништву организације. Обратите се администратору своје организације за додатне детаље.</string>
-    <string name="this_account_will_soon_be_deleted_log_in_at_x_to_continue_using_bitwarden">Овај рачун ће ускоро бити избрисан. Пријавити се на %1$s да анставите са употребом Bitwarden-а.</string>
+    <string name="this_account_will_soon_be_deleted_log_in_at_x_to_continue_using_bitwarden">Овај рачун ће ускоро бити избрисан. Пријавити се на %1$s да анставите са употребом YoloVault-а.</string>
     <string name="view_file_send">Преглед датотеке Send</string>
     <string name="view_text_send">Преглед текст Send</string>
     <string name="delete_send">Избриши „Send“</string>
@@ -1054,13 +1054,13 @@ Do you want to switch to this account?</string>
     <string name="passkey_operation_failed_because_browser_x_is_not_trusted">Операција лозинке није успела јер прегледач (%1$s) није препознат. Изаберите „Повери“ да бисте додали %1$s на листу локално поузданих апликација.</string>
     <string name="passkey_operation_failed_because_the_browser_is_not_trusted">Операција кључа за приступ није успела јер прегледач није поуздан.</string>
     <string name="trust">Повери</string>
-    <string name="trusted_by_you_learn_more">Ово су апликације или прегледачи који Bitwarden не верује стандардно, али ВИ верујее да урадите операције са кључом за приступ.</string>
-    <string name="trusted_by_community_learn_more">Ово су апликације које нису укључене у Google Play Store, али Bitwarden поверење да обавља рад након што чланови заједнице користе и пријаве их као безбедно.</string>
+    <string name="trusted_by_you_learn_more">Ово су апликације или прегледачи који YoloVault не верује стандардно, али ВИ верујее да урадите операције са кључом за приступ.</string>
+    <string name="trusted_by_community_learn_more">Ово су апликације које нису укључене у Google Play Store, али YoloVault поверење да обавља рад након што чланови заједнице користе и пријаве их као безбедно.</string>
     <string name="trusted_by_google_learn_more">Ове апликације су сигурне са стране Google-а и доступне на Google Play Store.</string>
     <string name="trusted_by_you">Ви сте оверили</string>
     <string name="trusted_by_the_community">Заједница је оверила</string>
     <string name="trusted_by_google">Google је оверио</string>
-    <string name="privileged_apps_description">Да би заштитили кориснике да би се подржали лажирање, подразумевано, Bitwarden само довршава операције за кључ путем веб прегледача који је поверио Google или заједница Bitwarden-а.</string>
+    <string name="privileged_apps_description">Да би заштитили кориснике да би се подржали лажирање, подразумевано, YoloVault само довршава операције за кључ путем веб прегледача који је поверио Google или заједница YoloVault-а.</string>
     <string name="about_privileged_applications">О привилегованим апликацијама</string>
     <string name="learn_more_about_privileged_apps">Сазнајте више о привилегованим апликацијама</string>
     <string name="privileged_apps">Привилеговане апликације</string>
@@ -1125,7 +1125,7 @@ Do you want to switch to this account?</string>
     <string name="data_backup_title">Повратак података</string>
     <string name="data_backup_message">Направљена је резервна копија података Bitwarden Authenticator-а и могу се вратити помоћу редовних резервних копија уређаја.</string>
     <string name="import_2fas_password_protected_not_supported">Увоз из 2ФА датотека заштићених лозинком није подржан. Покушајте поново са извезеном датотеком која није заштићена лозинком.</string>
-    <string name="import_bitwarden_unsupported_format">Увоз Bitwarden CSV датотека није подржан. Покушајте поново са извезеном JSON датотеком.</string>
+    <string name="import_bitwarden_unsupported_format">Увоз YoloVault CSV датотека није подржан. Покушајте поново са извезеном JSON датотеком.</string>
     <string name="download_bitwarden_card_title">Преузмите апликацију Bitwarden</string>
     <string name="download_bitwarden_card_message">Чувајте све своје пријаве и синхронизујте верификационе кôдове директно са апликацијом Authenticator.</string>
     <string name="download_now">Преузми сада</string>
@@ -1156,11 +1156,11 @@ Do you want to switch to this account?</string>
     <string name="get_help">Потражи помоћ</string>
     <string name="error_cannot_decrypt">[грешка: неуспешна декрипција]</string>
     <string name="copy_error_report">Копирај извештај о грешци</string>
-    <string name="bitwarden_could_not_decrypt_this_vault_item_description_long">Bitwarden није могао да дешифрира овај сеф. Копирајте и делите овај извештај о грешци са успехом купца да бисте избегли додатни губитак података.</string>
+    <string name="bitwarden_could_not_decrypt_this_vault_item_description_long">YoloVault није могао да дешифрира овај сеф. Копирајте и делите овај извештај о грешци са успехом купца да бисте избегли додатни губитак података.</string>
     <plurals name="bitwarden_could_not_decrypt_x_vault_item_copy_and_share_description_long">
-        <item quantity="one">Bitwarden није могао да дешифрује %1$d ставку у трезору. Копирајте и поделите овај извештај о грешци са службом за кориснике како бисте избегли додатни губитак података.</item>
-        <item quantity="few">Bitwarden није могао да дешифрује %1$d ставке у трезору. Копирајте и поделите овај извештај о грешци са службом за кориснике како бисте избегли додатни губитак података.</item>
-        <item quantity="other">Bitwarden није могао да дешифрује %1$d ставке у трезору. Копирајте и поделите овај извештај о грешци са службом за кориснике како бисте избегли додатни губитак података.</item>
+        <item quantity="one">YoloVault није могао да дешифрује %1$d ставку у трезору. Копирајте и поделите овај извештај о грешци са службом за кориснике како бисте избегли додатни губитак података.</item>
+        <item quantity="few">YoloVault није могао да дешифрује %1$d ставке у трезору. Копирајте и поделите овај извештај о грешци са службом за кориснике како бисте избегли додатни губитак података.</item>
+        <item quantity="other">YoloVault није могао да дешифрује %1$d ставке у трезору. Копирајте и поделите овај извештај о грешци са службом за кориснике како бисте избегли додатни губитак података.</item>
     </plurals>
     <string name="select_a_card_for_x">Одабрати картицу за %s</string>
     <string name="choose_an_identity">Choose an identity</string>
@@ -1168,8 +1168,8 @@ Do you want to switch to this account?</string>
     <string name="keep_your_credential_secure">Чувајте своје акредитиве на сигурном</string>
     <string name="learn_more_about_how_to_keep_credentirals_secure">Сазнајте више о томе како да чувате акредитиве сигурне када користите “%1$s”.</string>
     <string name="are_you_sure_you_want_to_use">Јесте ли сигурни да желите да користите “%1$s”?</string>
-    <string name="default_uri_match_detection_description_advanced_options_incorrectly">Detekcija podudaranja URI-ja kontroliše kako Bitwarden identifikuje predloge za automatsko popunjavanje.\n<annotation emphasis="bold">Upozorenje:</annotation> „Regularni izraz“ je napredna opcija sa povećanim rizikom od otkrivanja akreditiva ako se nepravilno koristi.</string>
-    <string name="default_uri_match_detection_description_advanced_options">Detekcija podudaranja URI-ja kontroliše kako Bitwarden identifikuje predloge za automatsko popunjavanje.\n<annotation emphasis="bold">Upozorenje:</annotation> „Počinje sa“ je napredna opcija sa povećanim rizikom od otkrivanja akreditiva.</string>
+    <string name="default_uri_match_detection_description_advanced_options_incorrectly">Detekcija podudaranja URI-ja kontroliše kako YoloVault identifikuje predloge za automatsko popunjavanje.\n<annotation emphasis="bold">Upozorenje:</annotation> „Regularni izraz“ je napredna opcija sa povećanim rizikom od otkrivanja akreditiva ako se nepravilno koristi.</string>
+    <string name="default_uri_match_detection_description_advanced_options">Detekcija podudaranja URI-ja kontroliše kako YoloVault identifikuje predloge za automatsko popunjavanje.\n<annotation emphasis="bold">Upozorenje:</annotation> „Počinje sa“ je napredna opcija sa povećanim rizikom od otkrivanja akreditiva.</string>
     <string name="advanced_option_with_increased_risk_of_exposing_credentials">„Почиње са“ је напредна опција са повећаним ризиком од откривања акредитива.</string>
     <string name="advanced_option_increased_risk_exposing_credentials_used_incorrectly">„Регуларни израз“ је напредна опција са повећаним ризиком од откривања акредитива ако се неправилно користе.</string>
     <string name="later">Касније</string>
@@ -1195,17 +1195,17 @@ Do you want to switch to this account?</string>
         <item quantity="other">%1$d ставки су унете у сефу.</item>
     </plurals>
     <string name="enable_browser_autofill_to_keep_filling_passwords">Омогући аутоматско попуњавање претраживача да настави да уписује лозинке</string>
-    <string name="your_browser_recently_updated_how_autofill_works_singular">Vaš pregledač je nedavno ažuriran, što je onemogućilo Bitwarden automatsko popunjavanje. Da biste nastavili da popunjavate lozinke sa Bitwarden-om, omogućite automatsko popunjavanje pregledača u podešavanjima za automatsko popunjavanje.</string>
+    <string name="your_browser_recently_updated_how_autofill_works_singular">Vaš pregledač je nedavno ažuriran, što je onemogućilo YoloVault automatsko popunjavanje. Da biste nastavili da popunjavate lozinke sa YoloVault-om, omogućite automatsko popunjavanje pregledača u podešavanjima za automatsko popunjavanje.</string>
     <string name="not_now">Не сада</string>
     <string name="import_from_bitwarden">Увоз из Bitwarden-а</string>
     <string name="select_account">Изабери налог</string>
     <string name="no_accounts_available">Нема доступних налога</string>
-    <string name="you_dont_have_any_accounts_you_can_import_from">Nemate nijedan nalog iz kojeg možete da uvezete. Bezbednosna politika vaše organizacije može ograničiti uvoz stavki iz Bitwarden-a u drugu aplikaciju.</string>
+    <string name="you_dont_have_any_accounts_you_can_import_from">Nemate nijedan nalog iz kojeg možete da uvezete. Bezbednosna politika vaše organizacije može ograničiti uvoz stavki iz YoloVault-a u drugu aplikaciju.</string>
     <string name="import_restricted_unable_to_import_credit_cards">Увоз ограничен, не може да се увезу картице са овог рачуна.</string>
     <string name="verify_your_master_password">Верификуј Главну Лозинку</string>
     <string name="having_trouble_with_autofill">Имате проблема са ауто-пуњењем?</string>
     <string name="access_help_and_troubleshooting_documentation_here">Приступите овде документацији помоћи и решавање проблема</string>
-    <string name="import_passwords_passkeys_and_other_item_types_from_your_vault">Uvezite lozinke, pristupne ključeve i druge vrste stavki iz vašeg Bitwarden trezora.</string>
+    <string name="import_passwords_passkeys_and_other_item_types_from_your_vault">Uvezite lozinke, pristupne ključeve i druge vrste stavki iz vašeg YoloVault trezora.</string>
     <string name="items_to_import">Ставке за увоз</string>
     <string name="exporting_items">Извоз ставки…</string>
     <string name="passwords">Лозинке</string>
@@ -1294,7 +1294,7 @@ Do you want to switch to this account?</string>
     <string name="trusted">Pouzdan</string>
     <string name="preview_not_available_for_files">Преглед није доступан за %1$s датотеке. И даље можете да је преузмете да бисте је видели на свом уређају.</string>
     <string name="this_file_is_too_large_to_preview">Ова датотека је превелика за преглед. И даље можете да је преузмете да бисте је видели на свом уређају.</string>
-    <string name="bitwarden_could_not_decrypt_this_file_so_the_preview_cannot_be_displayed">Bitwarden није могао да дешифрује ову датотеку, па се преглед не може приказати.</string>
+    <string name="bitwarden_could_not_decrypt_this_file_so_the_preview_cannot_be_displayed">YoloVault није могао да дешифрује ову датотеку, па се преглед не може приказати.</string>
     <string name="preview_unavailable_for_this_file">Преглед није доступан за ову датотеку. И даље можете да је преузмете да бисте је видели на свом уређају.</string>
     <string name="preview_unavailable">Преглед недоступан</string>
     <string name="download_attachment">Преузети прилог</string>
@@ -1448,15 +1448,15 @@ Do you want to switch to this account?</string>
     <string name="use_this_username">Use this username</string>
     <string name="create_login">Create login</string>
     <string name="keep_unlocking_with_biometrics">Keep unlocking with biometrics</string>
-    <string name="confirm_your_biometrics_again_to_keep_using_them">Confirm your biometrics again to keep using them to unlock Bitwarden.</string>
+    <string name="confirm_your_biometrics_again_to_keep_using_them">Confirm your biometrics again to keep using them to unlock YoloVault.</string>
     <string name="turn_off">Turn off</string>
     <string name="turn_off_biometric_question">Turn off biometrics?</string>
     <string name="unlocking_will_require_your_master_password">Unlocking will require your master password. You can turn biometrics back on in Settings.</string>
     <string name="set_up_autofill">Подесити ауто-пуњење</string>
-    <string name="bitwarden_can_suggest_your_passwords_and_other_credentials">Bitwarden може да предлаже ваше лозинке и друге акредитиве када се пријављујете у апликације и на веб-сајтове.</string>
+    <string name="bitwarden_can_suggest_your_passwords_and_other_credentials">YoloVault може да предлаже ваше лозинке и друге акредитиве када се пријављујете у апликације и на веб-сајтове.</string>
     <string name="dont_remind_me_again">Don’t remind me again</string>
     <string name="turn_on_autofill_in_x">Turn on autofill in %1$s</string>
-    <string name="x_needs_one_more_setting_before_bitwarden_can_fill_your_passwords">%1$s needs one more setting before Bitwarden can fill your passwords.</string>
+    <string name="x_needs_one_more_setting_before_bitwarden_can_fill_your_passwords">%1$s needs one more setting before YoloVault can fill your passwords.</string>
     <string name="turn_on_in_x">Turn on in %1$s</string>
     <string name="having_trouble_get_help">Having trouble? Get help</string>
     <string name="text_to_share_required">Text to share (required)</string>

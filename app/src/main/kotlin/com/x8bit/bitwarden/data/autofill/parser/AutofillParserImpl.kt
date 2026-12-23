@@ -34,6 +34,9 @@ import timber.log.Timber
 private val BLOCK_LISTED_URIS: List<String> = listOf(
     "androidapp://android",
     "androidapp://com.android.settings",
+    "androidapp://org.pyfold.yolovault",
+    "androidapp://org.pyfold.yolovault.beta",
+    "androidapp://org.pyfold.yolovault.dev",
     "androidapp://com.x8bit.bitwarden",
     "androidapp://com.x8bit.bitwarden.beta",
     "androidapp://com.x8bit.bitwarden.dev",

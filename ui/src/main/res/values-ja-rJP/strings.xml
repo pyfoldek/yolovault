@@ -75,9 +75,9 @@
     <string name="yes">はい</string>
     <string name="account">アカウント</string>
     <string name="account_created_success">新しいアカウントを作成しました！</string>
-    <string name="set_bitwarden_as_passkey_manager_description">デバイス設定で Bitwarden をパスキープロバイダとして設定してください。</string>
+    <string name="set_bitwarden_as_passkey_manager_description">デバイス設定で YoloVault をパスキープロバイダとして設定してください。</string>
     <string name="avoid_ambiguous_characters">あいまいな文字を避ける</string>
-    <string name="bitwarden_autofill_service">Bitwarden 自動入力サービス</string>
+    <string name="bitwarden_autofill_service">YoloVault 自動入力サービス</string>
     <string name="change_master_password">マスターパスワードの変更</string>
     <string name="close">閉じる</string>
     <string name="close_app">アプリを終了</string>
@@ -108,7 +108,7 @@
     <string name="vault_timeout_log_out_confirmation_title">セッションタイムアウトを「ログアウト」に設定しますか？</string>
     <string name="vault_timeout_log_out_confirmation_message">タイムアウト期間が経過すると、ログアウトされます。再度ログインして保管庫にアクセスするには、インターネットに接続している必要があります。このデバイスに保存されている設定と PIN は変更されません。</string>
     <string name="logging_in">ログイン中…</string>
-    <string name="login_to_bitwarden">Bitwarden にログイン</string>
+    <string name="login_to_bitwarden">YoloVault にログイン</string>
     <string name="master_password_confirmation_val_message">パスワードの確認が正しくありません。</string>
     <string name="master_password_description">マスターパスワードは、パスワード保管庫へのアクセスに使用するパスワードです。マスターパスワードを忘れないように注意してください。忘れた場合、パスワードを回復する方法はありません。</string>
     <string name="master_password_hint">マスターパスワードのヒント (省略可能)</string>
@@ -175,7 +175,7 @@
     <string name="no_items_for_vault">\"%1$s\" に一致するアイテムは保管庫にありません</string>
     <string name="search_for_a_login_or_add_a_new_login">ログイン情報を検索するか、新しいログイン情報を追加します</string>
     <string name="disabled">無効</string>
-    <string name="bitwarden_autofill_service_alert2">ログイン情報を保管庫に追加する一番簡単な方法は Bitwarden の自動入力機能を使うことです。詳しくは「設定」画面に進んでください。</string>
+    <string name="bitwarden_autofill_service_alert2">ログイン情報を保管庫に追加する一番簡単な方法は YoloVault の自動入力機能を使うことです。詳しくは「設定」画面に進んでください。</string>
     <string name="autofill_noun">自動入力</string>
     <string name="autofill_verb">自動入力</string>
     <string name="autofill_or_view">このアイテムを自動入力するか表示しますか？</string>
@@ -296,7 +296,7 @@
     <string name="no_items_folder">このフォルダーにはアイテムがありません。</string>
     <string name="no_items_trash">ごみ箱にアイテムはありません。</string>
     <string name="autofill_accessibility_summary">他のアプリやウェブ上でのユーザー名やパスワードの入力を手助けします。</string>
-    <string name="autofill_service_description">Bitwarden 自動入力サービスは、Android の自動入力フレームワークを使用して、デバイス上の他のアプリへのログイン情報の入力を補助します。</string>
+    <string name="autofill_service_description">YoloVault 自動入力サービスは、Android の自動入力フレームワークを使用して、デバイス上の他のアプリへのログイン情報の入力を補助します。</string>
     <string name="we_were_unable_to_automatically_open_the_autofill_settings">Android の自動入力設定メニューを自動的に開けませんでした。手動で Android の設定から自動入力設定メニューに移動してください。</string>
     <string name="custom_field_name">カスタムフィールド名</string>
     <string name="field_type_boolean">真偽値</string>
@@ -370,7 +370,7 @@
     <string name="pin">PIN</string>
     <string name="unlock">ロック解除</string>
     <string name="thirty_minutes">30 分</string>
-    <string name="set_pin_description">Bitwarden のロックを解除するための PIN コードを設定します。アプリから完全にログアウトすると、PIN 設定はリセットされます。</string>
+    <string name="set_pin_description">YoloVault のロックを解除するための PIN コードを設定します。アプリから完全にログアウトすると、PIN 設定はリセットされます。</string>
     <string name="logged_in_as_on">%1$s として %2$s にログインしました。</string>
     <string name="vault_locked_master_password">保管庫がロックされています。開くにはマスターパスワードを入力してください。</string>
     <string name="vault_locked_pin">保管庫がロックされています。PIN コードで認証してください。</string>
@@ -384,7 +384,7 @@
     <string name="clear_clipboard">クリップボードの消去</string>
     <string name="clear_clipboard_description">コピー内容をクリップボードから自動的に消去します。</string>
     <string name="default_uri_match_detection">デフォルトの URI 一致検出方法</string>
-    <string name="default_uri_match_detection_description">URI 一致検出は、Bitwarden が自動入力の候補をどのように識別するかを制御します。</string>
+    <string name="default_uri_match_detection_description">URI 一致検出は、YoloVault が自動入力の候補をどのように識別するかを制御します。</string>
     <string name="theme">テーマ</string>
     <string name="theme_description">アプリケーションのカラーテーマを変更</string>
     <string name="copy_notes">メモをコピー</string>
@@ -420,7 +420,7 @@
     <string name="password_generator_policy_in_effect">一つ以上の組織のポリシーがパスワード生成の設定に影響しています。</string>
     <string name="unable_to_save_attachment">添付ファイルの保存時に問題が発生しました。問題が続くようであれば、ウェブ保管庫から保存してください。</string>
     <string name="save_attachment_success">添付ファイルを保存しました</string>
-    <string name="autofill_tile_accessibility_required">自動入力タイルを使用するには、Bitwarden の設定で「自動入力のユーザー補助」を有効にしてください。</string>
+    <string name="autofill_tile_accessibility_required">自動入力タイルを使用するには、YoloVault の設定で「自動入力のユーザー補助」を有効にしてください。</string>
     <string name="autofill_tile_uri_not_found">パスワード フィールドが見つかりませんでした</string>
     <string name="soft_deleting">ごみ箱に入れています…</string>
     <string name="item_soft_deleted">アイテムをごみ箱に入れました。</string>
@@ -631,9 +631,9 @@
     <string name="catch_all_email_description">ドメインで設定されたキャッチオール受信ボックスを使用します。</string>
     <string name="forwarded_email_description">外部転送サービスを使用してメールエイリアスを生成します。</string>
     <string name="accessibility_service_disclosure">アクセシビリティサービスの開示</string>
-    <string name="accessibility_disclosure_text">Bitwarden は、アプリやウェブサイトのログインフィールドを検索し、該当するアプリやサイトが見つかった場合にユーザー名とパスワードを入力するための適切なフィールドIDを確立するためにユーザー補助を使用しています。私たちはサービスから提供された情報を保存することはありませんし、資格情報のテキスト入力以外の画面要素の制御をしようとすることもありません。</string>
-    <string name="accessibility_disclosure_start_up_text_1">Bitwarden がユーザー補助ベースの自動入力を提供する前に、この通知が必要です。</string>
-    <string name="accessibility_disclosure_start_up_text_2">Bitwarden はログインフィールドを検出するために Android のユーザー補助サービスを使うオプションの自動入力方法を提供します。 有効にすると Bitwarden は適切なフィールドを特定し、一致するフィールドが見つかったときに資格情報を入力します。</string>
+    <string name="accessibility_disclosure_text">YoloVault は、アプリやウェブサイトのログインフィールドを検索し、該当するアプリやサイトが見つかった場合にユーザー名とパスワードを入力するための適切なフィールドIDを確立するためにユーザー補助を使用しています。私たちはサービスから提供された情報を保存することはありませんし、資格情報のテキスト入力以外の画面要素の制御をしようとすることもありません。</string>
+    <string name="accessibility_disclosure_start_up_text_1">YoloVault がユーザー補助ベースの自動入力を提供する前に、この通知が必要です。</string>
+    <string name="accessibility_disclosure_start_up_text_2">YoloVault はログインフィールドを検出するために Android のユーザー補助サービスを使うオプションの自動入力方法を提供します。 有効にすると YoloVault は適切なフィールドを特定し、一致するフィールドが見つかったときに資格情報を入力します。</string>
     <string name="accessibility_disclosure_start_up_text_3">ユーザー補助サービスを使用している間、私たちは画面上の情報を保存することはありません。また、資格情報の入力以外の画面上の要素を制御することもありません。</string>
     <string name="i_understand">理解しました</string>
     <string name="accept">同意</string>
@@ -712,8 +712,8 @@
     <string name="session_timeout">セッションタイムアウト</string>
     <string name="session_timeout_action">セッションタイムアウト時のアクション</string>
     <string name="account_fingerprint_phrase">アカウントのフィンガープリントフレーズ</string>
-    <string name="passkey_management_explanation_long">Bitwarden を使って新しいパスキーを保存し、保管庫に保存されているパスキーでログインします。</string>
-    <string name="autofill_services_explanation_long">Bitwarden が保存済みのログイン情報を使用して、デバイス上の他のアプリにサインインすることを許可します。</string>
+    <string name="passkey_management_explanation_long">YoloVault を使って新しいパスキーを保存し、保管庫に保存されているパスキーでログインします。</string>
+    <string name="autofill_services_explanation_long">YoloVault が保存済みのログイン情報を使用して、デバイス上の他のアプリにサインインすることを許可します。</string>
     <string name="use_inline_autofill_explanation_long">選択したキーボードがインライン入力をサポートしている場合は、インライン入力を使用します。そうでない場合は、デフォルトの自動入力を使用します。</string>
     <string name="additional_options">追加オプション</string>
     <string name="continue_to_web_app">ウェブアプリに進みますか?</string>
@@ -721,12 +721,12 @@
     <string name="continue_to_help_center">ヘルプセンターに進みますか?</string>
     <string name="continue_to_privacy_policy">プライバシーポリシーを確認しますか？</string>
     <string name="continue_to_device_settings">デバイス設定に進みますか？</string>
-    <string name="two_step_login_description_long">Bitwarden ウェブアプリで2段階認証を設定すると、アカウントがより安全になります。</string>
-    <string name="change_master_password_description_long">Bitwarden ウェブアプリでマスターパスワードを変更できます。</string>
+    <string name="two_step_login_description_long">YoloVault ウェブアプリで2段階認証を設定すると、アカウントがより安全になります。</string>
+    <string name="change_master_password_description_long">YoloVault ウェブアプリでマスターパスワードを変更できます。</string>
     <string name="learn_more_about_how_to_use_bitwarden_on_the_help_center">Bitwarden のヘルプセンターで使用方法の詳細をご覧ください。</string>
     <string name="privacy_policy_description_long">bitwarden.com でプライバシーポリシーをご覧ください。</string>
     <string name="explore_more_features_of_your_bitwarden_account_on_the_web_app">Bitwarden アカウントの機能をウェブアプリでご確認ください。</string>
-    <string name="learn_about_organizations_description_long">Bitwarden は組織を使って保管庫アイテムを他の人と共有することができます。詳細は bitwarden.com ウェブサイトをご覧ください。</string>
+    <string name="learn_about_organizations_description_long">YoloVault は組織を使って保管庫アイテムを他の人と共有することができます。詳細は bitwarden.com ウェブサイトをご覧ください。</string>
     <string name="created_x">作成: %1$s</string>
     <string name="your_organization_requires_you_to_set_a_master_password">あなたの組織では、マスターパスワードの設定が義務付けられています。</string>
     <string name="set_up_an_unlock_option_to_change_your_vault_timeout_action">保管庫のタイムアウト動作を変更するには、ロック解除方法を設定してください。</string>
@@ -736,8 +736,8 @@
     <string name="duo_two_step_login_is_required_for_your_account">アカウントには Duo 二段階認証が必要です。</string>
     <string name="follow_the_steps_from_duo_to_finish_logging_in">Duo の手順に従ってログインを完了してください。</string>
     <string name="launch_duo">Duo を起動</string>
-    <string name="your_passkey_will_be_saved_to_your_bitwarden_vault_for_x">あなたのパスキーは %1$s の Bitwarden 保管庫に保存されます。</string>
-    <string name="your_password_will_be_saved_to_your_bitwarden_vault_for_x">パスワードは %1$s の Bitwarden 保管庫に保存されます</string>
+    <string name="your_passkey_will_be_saved_to_your_bitwarden_vault_for_x">あなたのパスキーは %1$s の YoloVault 保管庫に保存されます。</string>
+    <string name="your_password_will_be_saved_to_your_bitwarden_vault_for_x">パスワードは %1$s の YoloVault 保管庫に保存されます</string>
     <string name="passkeys_not_supported_for_this_app">このアプリではパスキーに対応していません</string>
     <string name="passkey_operation_failed_because_browser_is_not_privileged">ブラウザに特権がないため、パスキーの操作に失敗しました</string>
     <string name="passkey_operation_failed_because_browser_signature_does_not_match">ブラウザの署名が一致しないため、パスキーの操作に失敗しました</string>
@@ -765,13 +765,13 @@
     <string name="email_verified">メールアドレスを認証しました</string>
     <string name="get_emails_from_bitwarden_for_announcements_advices_and_research_opportunities_unsubscribe_any_time">Bitwarden からメールでお知らせやアドバイス、アンケートを受け取ります。配信停止はいつでもできます。</string>
     <string name="security_prioritized">セキュリティ優先</string>
-    <string name="welcome_message_1">ログイン情報、カード、ID を安全な保管庫に保存します。Bitwarden はゼロ知識、エンドツーエンドの暗号化を使用して、あなたにとって重要なものを保護します。</string>
+    <string name="welcome_message_1">ログイン情報、カード、ID を安全な保管庫に保存します。YoloVault はゼロ知識、エンドツーエンドの暗号化を使用して、あなたにとって重要なものを保護します。</string>
     <string name="welcome_message_2">生体認証のロック解除と自動入力を設定して、文字を何も入力せずにアカウントにログインします。</string>
     <string name="quick_and_easy_login">すばやく簡単にログイン</string>
     <string name="level_up_your_logins">ログインをレベルアップ</string>
     <string name="welcome_message_3">パスワード生成を使用して、すべてのアカウントで強力な一意のパスワードを作成して保存できます。</string>
     <string name="your_data_when_and_where_you_need_it">必要なデータを、いつでもどこでも</string>
-    <string name="welcome_message_4">Bitwarden モバイルアプリ、ブラウザ、デスクトップアプリで、デバイスやパスワード数の制限なしに保存できます。</string>
+    <string name="welcome_message_4">YoloVault モバイルアプリ、ブラウザ、デスクトップアプリで、デバイスやパスワード数の制限なしに保存できます。</string>
     <string name="remove_passkey">パスキーを削除</string>
     <string name="passkey_removed">パスキーを削除しました</string>
     <string name="what_makes_a_password_strong">パスワードを強くする方法は?</string>
@@ -802,8 +802,8 @@
     <string name="select_the_link_in_the_email_to_verify_your_email_address_and_continue_creating_your_account">メール内のリンクを選択してメールアドレスを確認し、アカウント作成を続行してください。</string>
     <string name="change_email_address">メールアドレスを変更</string>
     <string name="next">次へ</string>
-    <string name="bitwarden_cannot_recover_a_lost_or_forgotten_master_password">Bitwarden は紛失した、または忘れられたマスターパスワードを復元できません。</string>
-    <string name="bitwarden_cannot_reset_a_lost_or_forgotten_master_password">Bitwarden は紛失した、または忘れられたマスターパスワードをリセットできません。</string>
+    <string name="bitwarden_cannot_recover_a_lost_or_forgotten_master_password">YoloVault は紛失した、または忘れられたマスターパスワードを復元できません。</string>
+    <string name="bitwarden_cannot_reset_a_lost_or_forgotten_master_password">YoloVault は紛失した、または忘れられたマスターパスワードをリセットできません。</string>
     <string name="choose_your_master_password">マスターパスワードを選択</string>
     <string name="choose_a_unique_and_strong_password_to_keep_your_information_safe">あなたの情報を安全に保つために、ユニークで強力なパスワードを選択してください。</string>
     <plurals name="minimum_characters">
@@ -820,10 +820,10 @@
     <string name="choose_autofill_using_another_service_in_your_browser">ブラウザーで「別のサービスを使用して自動入力」を選択してください</string>
     <string name="choose_autofill_using_another_service_in_your_browsers">ブラウザーで「別のサービスを使用して自動入力」を選択してください</string>
     <string name="turn_on_browser_autofill_integration">ブラウザの自動入力機能との連携を有効にする</string>
-    <string name="browser_requires_special_permissions_for_bitwarden_singular">お使いのブラウザでは、Bitwarden がパスワードを自動入力するために特別な権限が必要です。</string>
-    <string name="browser_requires_special_permissions_for_bitwarden_plural">お使いのブラウザでは、Bitwarden がパスワードを自動入力するために特別な権限が必要です。</string>
-    <string name="youre_using_a_browser_that_requires_special_permissions_singular">お使いのブラウザでは、Bitwarden がパスワードを自動入力するために特別な権限が必要です。以下でお好みの自動入力連携機能を有効にしてください。</string>
-    <string name="youre_using_browsers_that_require_special_permissions_plural">お使いのブラウザーでは、Bitwarden がパスワードを自動入力するために特別な権限が必要です。以下で自動入力連携機能を有効にしてください。</string>
+    <string name="browser_requires_special_permissions_for_bitwarden_singular">お使いのブラウザでは、YoloVault がパスワードを自動入力するために特別な権限が必要です。</string>
+    <string name="browser_requires_special_permissions_for_bitwarden_plural">お使いのブラウザでは、YoloVault がパスワードを自動入力するために特別な権限が必要です。</string>
+    <string name="youre_using_a_browser_that_requires_special_permissions_singular">お使いのブラウザでは、YoloVault がパスワードを自動入力するために特別な権限が必要です。以下でお好みの自動入力連携機能を有効にしてください。</string>
+    <string name="youre_using_browsers_that_require_special_permissions_plural">お使いのブラウザーでは、YoloVault がパスワードを自動入力するために特別な権限が必要です。以下で自動入力連携機能を有効にしてください。</string>
     <string name="use_autofill_to_log_into_your_accounts">自動入力を使用するとワンタップでアカウントにログインできます。</string>
     <string name="turn_on_later">後でオンにする</string>
     <string name="turn_on_autofill_later">後で自動入力をオンにしますか？</string>
@@ -848,7 +848,7 @@
     <string name="do_you_have_a_computer_available">コンピュータはありますか?</string>
     <string name="the_following_instructions_will_guide_you_through_importing_logins">以下の手順で、デスクトップまたはノートパソコンからログイン情報をインポートできます</string>
     <string name="import_logins">ログイン情報をインポート</string>
-    <string name="from_your_computer_follow_these_instructions_to_export_saved_passwords">以下の手順に従って、お使いのコンピュータに保存されたパスワードをブラウザまたは他のパスワードマネージャーからエクスポートしてください。その後、Bitwarden へ安全にインポートします。</string>
+    <string name="from_your_computer_follow_these_instructions_to_export_saved_passwords">以下の手順に従って、お使いのコンピュータに保存されたパスワードをブラウザまたは他のパスワードマネージャーからエクスポートしてください。その後、YoloVault へ安全にインポートします。</string>
     <string name="give_your_vault_a_head_start">保管庫に情報を入れましょう</string>
     <string name="class_3_biometrics_description">生体認証でロックを解除するには強力な生体認証が必要です。このデバイスのすべての生体認証オプションと互換性がないかもしれません。</string>
     <string name="class_2_biometrics_description">生体認証でロックを解除するには強力な生体認証が必要です。このデバイスのすべての生体認証オプションと互換性がないかもしれません。</string>
@@ -861,9 +861,9 @@
     <string name="on_your_computer_open_a_new_browser_tab_and_go_to_vault_bitwarden_com">コンピューターで新しいブラウザタブを開き、<annotation emphasis="bold">%1$s に移動します</annotation></string>
     <string name="log_in_to_the_bitwarden_web_app">Bitwarden ウェブアプリにログインします。</string>
     <string name="step_2_of_3">手順 2/3</string>
-    <string name="log_in_to_bitwarden">Bitwarden にログイン</string>
+    <string name="log_in_to_bitwarden">YoloVault にログイン</string>
     <string name="step_3_of_3">手順 3/3</string>
-    <string name="import_logins_to_bitwarden">Bitwarden にログイン情報をインポート</string>
+    <string name="import_logins_to_bitwarden">YoloVault にログイン情報をインポート</string>
     <string name="in_the_bitwarden_navigation_find_the_tools_option_and_select_import_data">Bitwardenのナビゲーションで、<annotation emphasis="bold">「ツール」オプションを見つけ</annotation>、<annotation emphasis="bold">「データをインポート」を選択します。</annotation></string>
     <string name="fill_out_the_form_and_import_your_saved_password_file">フォームに入力し、<annotation emphasis="bold">保存したパスワードファイルをインポートします。</annotation></string>
     <string name="for_your_security_be_sure_to_delete_your_saved_password_file">セキュリティのため、必ず<annotation emphasis="bold">保存したパスワード ファイル</annotation>を削除してください。</string>
@@ -949,7 +949,7 @@
     <string name="coachmark_5_of_6">5/6</string>
     <string name="coachmark_6_of_6">6/6</string>
     <string name="use_these_options_to_adjust_your_password_to_your_account_requirements">これらのオプションを使用して、アカウントのウェブサイトの要件を満たすためにパスワードを調整します。</string>
-    <string name="after_you_save_your_new_password_to_bitwarden_don_t_forget_to_update_it_on_your_account_website">新しいパスワードを Bitwarden に保存したら、そのアカウントのウェブサイトでも忘れずにパスワードを更新してください。</string>
+    <string name="after_you_save_your_new_password_to_bitwarden_don_t_forget_to_update_it_on_your_account_website">新しいパスワードを YoloVault に保存したら、そのアカウントのウェブサイトでも忘れずにパスワードを更新してください。</string>
     <string name="verify_your_identity">本人確認を行ってください</string>
     <string name="error_loading_certificate">証明書の読み込みエラー</string>
     <string name="certificate_alias">証明書のエイリアス</string>
@@ -1040,13 +1040,13 @@
     <string name="passkey_operation_failed_because_browser_x_is_not_trusted">ブラウザ (%1$s) が認識されないため、パスキー操作に失敗しました。「信頼」を選択して %1$s をローカルで信頼するアプリケーションのリストに追加してください。</string>
     <string name="passkey_operation_failed_because_the_browser_is_not_trusted">ブラウザが信頼されていないため、パスキー操作に失敗しました。</string>
     <string name="trust">信頼</string>
-    <string name="trusted_by_you_learn_more">これらは、Bitwarden がデフォルトでは信頼していないものの、パスキー操作を実行することをユーザーが信頼しているアプリまたはブラウザです。</string>
-    <string name="trusted_by_community_learn_more">これらは、Google Play ストアでは提供されていないアプリです。しかし、コミュニティのメンバーが実際に使用し、安全であると報告したものを、Bitwarden はパスキー操作を実行することを信頼しています。</string>
+    <string name="trusted_by_you_learn_more">これらは、YoloVault がデフォルトでは信頼していないものの、パスキー操作を実行することをユーザーが信頼しているアプリまたはブラウザです。</string>
+    <string name="trusted_by_community_learn_more">これらは、Google Play ストアでは提供されていないアプリです。しかし、コミュニティのメンバーが実際に使用し、安全であると報告したものを、YoloVault はパスキー操作を実行することを信頼しています。</string>
     <string name="trusted_by_google_learn_more">これらは、Google が安全であると判断し、Google Play ストアで提供されているアプリです。</string>
     <string name="trusted_by_you">あなたによる信頼</string>
     <string name="trusted_by_the_community">コミュニティによる信頼</string>
     <string name="trusted_by_google">Google による信頼</string>
-    <string name="privileged_apps_description">フィッシング攻撃からユーザーを保護するため、Bitwarden はデフォルトで、Google や Bitwarden コミュニティから信頼されているアプリやブラウザーのみでパスキー操作を行います。</string>
+    <string name="privileged_apps_description">フィッシング攻撃からユーザーを保護するため、YoloVault はデフォルトで、Google や YoloVault コミュニティから信頼されているアプリやブラウザーのみでパスキー操作を行います。</string>
     <string name="about_privileged_applications">特権アプリについて</string>
     <string name="learn_more_about_privileged_apps">特権アプリに関する詳細</string>
     <string name="privileged_apps">特権アプリ</string>
@@ -1109,7 +1109,7 @@
     <string name="data_backup_title">データのバックアップ</string>
     <string name="data_backup_message">Bitwarden Authenticator のデータは、端末の定期バックアップによってバックアップ・復元されます。</string>
     <string name="import_2fas_password_protected_not_supported">2FASのパスワードで保護されたファイルからのインポートには対応しておりません。パスワード保護されていないエクスポートファイルでもう一度お試しください。</string>
-    <string name="import_bitwarden_unsupported_format">Bitwarden CSVファイルのインポートはサポートされていません。エクスポートされたJSONファイルで再試行してください。</string>
+    <string name="import_bitwarden_unsupported_format">YoloVault CSVファイルのインポートはサポートされていません。エクスポートされたJSONファイルで再試行してください。</string>
     <string name="download_bitwarden_card_title">Bitwarden アプリをダウンロード</string>
     <string name="download_bitwarden_card_message">すべてのログイン情報を格納し、認証アプリに認証コードを直接同期します。</string>
     <string name="download_now">今すぐダウンロード</string>
@@ -1150,8 +1150,8 @@
     <string name="keep_your_credential_secure">資格情報を安全に保つ</string>
     <string name="learn_more_about_how_to_keep_credentirals_secure">“%1$s” を使用する際に認証情報を安全に保つ方法の詳細はこちら</string>
     <string name="are_you_sure_you_want_to_use">“%1$s” を使用してもよろしいですか？</string>
-    <string name="default_uri_match_detection_description_advanced_options_incorrectly">URI 一致検出は、Bitwarden が自動入力の候補をどのように識別するかを制御します。\n<annotation emphasis="bold">警告：</annotation> 「正規表現」は上級者向けオプションであり、誤って使用すると認証情報が漏洩するリスクが高まります。</string>
-    <string name="default_uri_match_detection_description_advanced_options">URI 一致検出は、Bitwarden が自動入力の候補をどのように識別するかを制御します。\n<annotation emphasis="bold">警告：</annotation> 「前方一致」は上級者向けオプションであり、認証情報が漏洩するリスクが高まります。</string>
+    <string name="default_uri_match_detection_description_advanced_options_incorrectly">URI 一致検出は、YoloVault が自動入力の候補をどのように識別するかを制御します。\n<annotation emphasis="bold">警告：</annotation> 「正規表現」は上級者向けオプションであり、誤って使用すると認証情報が漏洩するリスクが高まります。</string>
+    <string name="default_uri_match_detection_description_advanced_options">URI 一致検出は、YoloVault が自動入力の候補をどのように識別するかを制御します。\n<annotation emphasis="bold">警告：</annotation> 「前方一致」は上級者向けオプションであり、認証情報が漏洩するリスクが高まります。</string>
     <string name="advanced_option_with_increased_risk_of_exposing_credentials">「前方一致」は上級者向けオプションであり、認証情報を露出させるリスクが高まります。</string>
     <string name="advanced_option_increased_risk_exposing_credentials_used_incorrectly">「正規表現」は上級者向けオプションであり、誤って使用すると認証情報を露出させるリスクが高まります。</string>
     <string name="later">後で</string>
@@ -1175,17 +1175,17 @@
         <item quantity="other">%1$d 個のアイテムが保管庫にインポートされました。</item>
     </plurals>
     <string name="enable_browser_autofill_to_keep_filling_passwords">パスワード入力を続けるためにブラウザのオートフィルを有効にする</string>
-    <string name="your_browser_recently_updated_how_autofill_works_singular">お使いのブラウザが最近更新されたため、Bitwarden の自動入力機能が無効になっています。Bitwarden によるパスワードの自動入力を継続して使用するには、自動入力設定でブラウザの自動入力機能を有効にしてください。</string>
+    <string name="your_browser_recently_updated_how_autofill_works_singular">お使いのブラウザが最近更新されたため、YoloVault の自動入力機能が無効になっています。YoloVault によるパスワードの自動入力を継続して使用するには、自動入力設定でブラウザの自動入力機能を有効にしてください。</string>
     <string name="not_now">後で</string>
     <string name="import_from_bitwarden">Bitwarden からインポート</string>
     <string name="select_account">アカウントを選択</string>
     <string name="no_accounts_available">利用可能なアカウントがありません</string>
-    <string name="you_dont_have_any_accounts_you_can_import_from">インポート元となるアカウントがありません。組織のセキュリティ ポリシーにより、Bitwarden から他のアプリへのアイテムのインポートが制限されている可能性があります。</string>
+    <string name="you_dont_have_any_accounts_you_can_import_from">インポート元となるアカウントがありません。組織のセキュリティ ポリシーにより、YoloVault から他のアプリへのアイテムのインポートが制限されている可能性があります。</string>
     <string name="import_restricted_unable_to_import_credit_cards">インポートが制限されています。このアカウントからカードをインポートできません。</string>
     <string name="verify_your_master_password">マスターパスワードの確認</string>
     <string name="having_trouble_with_autofill">自動入力に問題がありますか?</string>
     <string name="access_help_and_troubleshooting_documentation_here">ヘルプとトラブルシューティングのドキュメントにアクセスします</string>
-    <string name="import_passwords_passkeys_and_other_item_types_from_your_vault">Bitwarden 保管庫からパスワード、パスキー、その他のアイテムタイプをインポートします。</string>
+    <string name="import_passwords_passkeys_and_other_item_types_from_your_vault">YoloVault 保管庫からパスワード、パスキー、その他のアイテムタイプをインポートします。</string>
     <string name="items_to_import">インポートするアイテム</string>
     <string name="exporting_items">アイテムをエクスポート中…</string>
     <string name="passwords">パスワード</string>
@@ -1274,7 +1274,7 @@
     <string name="trusted">信頼済み</string>
     <string name="preview_not_available_for_files">%1$s ファイルではプレビューできません。ダウンロードするとデバイスで表示できます。</string>
     <string name="this_file_is_too_large_to_preview">このファイルは大きすぎてプレビューできません。ダウンロードするとデバイス上で表示できます。</string>
-    <string name="bitwarden_could_not_decrypt_this_file_so_the_preview_cannot_be_displayed">Bitwarden はこのファイルを復号できませんでした。プレビューを表示できません。</string>
+    <string name="bitwarden_could_not_decrypt_this_file_so_the_preview_cannot_be_displayed">YoloVault はこのファイルを復号できませんでした。プレビューを表示できません。</string>
     <string name="preview_unavailable_for_this_file">このファイルではプレビューできません。ダウンロードするとデバイスで表示できます。</string>
     <string name="preview_unavailable">プレビューできません</string>
     <string name="download_attachment">添付ファイルをダウンロード</string>
@@ -1426,7 +1426,7 @@
     <string name="use_this_username">このユーザー名を使用する</string>
     <string name="create_login">ログイン情報の作成</string>
     <string name="keep_unlocking_with_biometrics">生体認証でロック解除を続ける</string>
-    <string name="confirm_your_biometrics_again_to_keep_using_them">Bitwarden のロック解除に生体認証を引き続き使用するには、生体認証を再度確認してください。</string>
+    <string name="confirm_your_biometrics_again_to_keep_using_them">YoloVault のロック解除に生体認証を引き続き使用するには、生体認証を再度確認してください。</string>
     <string name="turn_off">オフにする</string>
     <string name="turn_off_biometric_question">生体認証をオフにしますか？</string>
     <string name="unlocking_will_require_your_master_password">ロックを解除するにはマスターパスワードが必要です。設定で生体認証を再度有効にできます。</string>
@@ -1434,7 +1434,7 @@
     <string name="bitwarden_can_suggest_your_passwords_and_other_credentials">Bitwardenは、アプリやウェブサイトにサインインする際に、パスワードやその他の認証情報を提案できます。</string>
     <string name="dont_remind_me_again">次回から通知しない</string>
     <string name="turn_on_autofill_in_x">%1$s で自動入力をオンにする</string>
-    <string name="x_needs_one_more_setting_before_bitwarden_can_fill_your_passwords">%1$s は、Bitwarden があなたのパスワードを入力する前にもう一度設定する必要があります。</string>
+    <string name="x_needs_one_more_setting_before_bitwarden_can_fill_your_passwords">%1$s は、YoloVault があなたのパスワードを入力する前にもう一度設定する必要があります。</string>
     <string name="turn_on_in_x">%1$s でオンにする</string>
     <string name="having_trouble_get_help">問題がありますか？</string>
     <string name="text_to_share_required">共有するテキスト (必須)</string>

@@ -77,7 +77,7 @@
     <string name="account_created_success">Сиздин жаңы аккаунт түзүлдү!</string>
     <string name="set_bitwarden_as_passkey_manager_description">Түзмөк орнотууларында Bitwardenди өтүү ачкыч провайдери катары коюңуз.</string>
     <string name="avoid_ambiguous_characters">Эки маанилүү белгилерден алыс болуу</string>
-    <string name="bitwarden_autofill_service">Bitwarden Автолуктоо Кызматы</string>
+    <string name="bitwarden_autofill_service">YoloVault Автолуктоо Кызматы</string>
     <string name="change_master_password">Башкы сырсөздү өзгөртүү</string>
     <string name="close">Жабуу</string>
     <string name="close_app">Колдонмону жабуу</string>
@@ -176,7 +176,7 @@
     <string name="no_items_for_vault">Сиздин купчулда “%1$s” дал келген эч кандай элементтер жок</string>
     <string name="search_for_a_login_or_add_a_new_login">Кирүүнү издеңиз же жаңы кирүү кошуңуз</string>
     <string name="disabled">Өчүрүлгөн</string>
-    <string name="bitwarden_autofill_service_alert2">Купчулуңузга жаңы кирүүлөрдү кошуунун эң оңой жолу - Bitwarden Автолуктоо Кызматы аркылуу. Bitwarden Автолуктоо Кызматын колдонуу жөнүндө көбүрөөк билүү үчүн “Орнотуулар” бетине өтүңүз.</string>
+    <string name="bitwarden_autofill_service_alert2">Купчулуңузга жаңы кирүүлөрдү кошуунун эң оңой жолу - YoloVault Автолуктоо Кызматы аркылуу. YoloVault Автолуктоо Кызматын колдонуу жөнүндө көбүрөөк билүү үчүн “Орнотуулар” бетине өтүңүз.</string>
     <string name="autofill_noun">Автолуктоо</string>
     <string name="autofill_verb">Автолуктоо</string>
     <string name="autofill_or_view">Бул элементти автолуктоону же көрүүнү каалайсызбы?</string>
@@ -297,7 +297,7 @@
     <string name="no_items_folder">Бул папкада эч кандай элементтер жок.</string>
     <string name="no_items_trash">Себетте эч кандай элементтер жок.</string>
     <string name="autofill_accessibility_summary">Башка колдонмолордо жана вебде колдонуучу аты жана сырсөз талааларын толтурууга жардам берүү.</string>
-    <string name="autofill_service_description">Bitwarden автолуктоо кызматы түзмөгүңүздөгү башка колдонмолорго кирүү маалыматтарын толтурууга жардам берүү үчүн Android Автолуктоо рамкасын колдонот.</string>
+    <string name="autofill_service_description">YoloVault автолуктоо кызматы түзмөгүңүздөгү башка колдонмолорго кирүү маалыматтарын толтурууга жардам берүү үчүн Android Автолуктоо рамкасын колдонот.</string>
     <string name="we_were_unable_to_automatically_open_the_autofill_settings">We were unable to automatically open the Android autofill settings menu for you. You can navigate to the autofill settings menu manually from Android Settings.</string>
     <string name="custom_field_name">Ыңгайлаштырылган талаанын аты</string>
     <string name="field_type_boolean">Логикалык</string>
@@ -372,7 +372,7 @@
     <string name="pin">PIN</string>
     <string name="unlock">Ачуу</string>
     <string name="thirty_minutes">30 мүнөт</string>
-    <string name="set_pin_description">PIN кеминде 4 белгиден турушу керек. Эгерде сиз Bitwarden колдонмосунан кол менен чыксаңыз, PIN орнотууларыңыз кайра орнотулат.</string>
+    <string name="set_pin_description">PIN кеминде 4 белгиден турушу керек. Эгерде сиз YoloVault колдонмосунан кол менен чыксаңыз, PIN орнотууларыңыз кайра орнотулат.</string>
     <string name="logged_in_as_on">%2$s түзмөгүндө %1$s катары кирдиңиз.</string>
     <string name="vault_locked_master_password">Сиздин купчул кулпуланган. Улантуу үчүн башкы сырсөзүңүздү текшериңиз.</string>
     <string name="vault_locked_pin">Сиздин купчул кулпуланган. Улантуу үчүн PIN кодуңузду текшериңиз.</string>
@@ -422,7 +422,7 @@
     <string name="password_generator_policy_in_effect">Бир же бир нече уюм саясаты сиздин генератор орнотууларыңызга таасир этүүдө</string>
     <string name="unable_to_save_attachment">Бул тиркемени сактоодо көйгөй чыкты. Эгерде көйгөй уланса, аны веб купчулдан сактай аласыз.</string>
     <string name="save_attachment_success">Тиркеме ийгиликтүү сакталды</string>
-    <string name="autofill_tile_accessibility_required">Автолуктоо плиткасын колдонуу үчүн Bitwarden Орнотууларынан “Автолуктоо Жеткиликтүүлүк Кызматын” күйгүзүңүз.</string>
+    <string name="autofill_tile_accessibility_required">Автолуктоо плиткасын колдонуу үчүн YoloVault Орнотууларынан “Автолуктоо Жеткиликтүүлүк Кызматын” күйгүзүңүз.</string>
     <string name="autofill_tile_uri_not_found">Сырсөз талаалары аныкталган жок</string>
     <string name="soft_deleting">Себетке жөнөтүлүүдө…</string>
     <string name="item_soft_deleted">Элемент себетке жөнөтүлдү.</string>
@@ -635,9 +635,9 @@
     <string name="catch_all_email_description">Домениңиздин конфигурацияланган бардык каттарды кабыл алуучу кирүү кутусун колдонуу.</string>
     <string name="forwarded_email_description">Сырткы кайра жөнөтүү кызматы менен электрондук почтанын псевдонимирин түзүү.</string>
     <string name="accessibility_service_disclosure">Жеткиликтүүлүк Кызматынын Ачыкка Чыгаруусу</string>
-    <string name="accessibility_disclosure_text">Bitwarden колдонмолордон жана веб-сайттардан кирүү талааларын издөө үчүн Жеткиликтүүлүк Кызматын колдонот, андан кийин колдонмо же сайт үчүн дал келүү табылганда колдонуучу аты жана сырсөз киргизүү үчүн тийиштүү талаа IDлерин аныктайт. Биз кызмат тарабынан бизге берилген эч кандай маалыматты сактабайбыз, ошондой эле маалыматтардын тексттик киргизүүсүнөн тышкары экрандагы эч кандай элементтерди көзөмөлдөөгө аракет кылбайбыз.</string>
-    <string name="accessibility_disclosure_start_up_text_1">Bitwarden жеткиликтүүлүккө негизделген автолуктоону сунуштай электе бул эскертүү талап кылынат.</string>
-    <string name="accessibility_disclosure_start_up_text_2">Bitwarden кирүү талааларын аныктоо үчүн Androidдин Жеткиликтүүлүк Кызматын колдонгон милдеттүү эмес автолуктоо ыкмасын сунуштайт. Эгерде сиз аны иштетсеңиз, Bitwarden тийиштүү талааларды аныктап, дал келүү табылганда маалыматтарыңызды толтурат.</string>
+    <string name="accessibility_disclosure_text">YoloVault колдонмолордон жана веб-сайттардан кирүү талааларын издөө үчүн Жеткиликтүүлүк Кызматын колдонот, андан кийин колдонмо же сайт үчүн дал келүү табылганда колдонуучу аты жана сырсөз киргизүү үчүн тийиштүү талаа IDлерин аныктайт. Биз кызмат тарабынан бизге берилген эч кандай маалыматты сактабайбыз, ошондой эле маалыматтардын тексттик киргизүүсүнөн тышкары экрандагы эч кандай элементтерди көзөмөлдөөгө аракет кылбайбыз.</string>
+    <string name="accessibility_disclosure_start_up_text_1">YoloVault жеткиликтүүлүккө негизделген автолуктоону сунуштай электе бул эскертүү талап кылынат.</string>
+    <string name="accessibility_disclosure_start_up_text_2">YoloVault кирүү талааларын аныктоо үчүн Androidдин Жеткиликтүүлүк Кызматын колдонгон милдеттүү эмес автолуктоо ыкмасын сунуштайт. Эгерде сиз аны иштетсеңиз, YoloVault тийиштүү талааларды аныктап, дал келүү табылганда маалыматтарыңызды толтурат.</string>
     <string name="accessibility_disclosure_start_up_text_3">Биз Жеткиликтүүлүк Кызматын колдонуп жатканыңызда экранда эмне болуп жатканы тууралуу эч кандай маалыматты сактабайбыз жана маалыматтарды киргизүүдөн тышкары экрандагы эч кандай элементтерди көзөмөлдөбөйбүз.</string>
     <string name="i_understand">Түшүндүм</string>
     <string name="accept">Кабыл алуу</string>
@@ -646,7 +646,7 @@
     <string name="access_attempt_from_x_do_you_want_to_switch_to_this_account">Access attempt from:
 %1$s
 Do you want to switch to this account?</string>
-    <string name="new_to_bitwarden">Bitwarden жаңыбы?</string>
+    <string name="new_to_bitwarden">YoloVault жаңыбы?</string>
     <string name="get_master_passwordword_hint">Башкы сырсөз боюнча кеңеш алуу</string>
     <string name="logging_in_as_x_on_y">%2$s түзмөгүндө %1$s катары кирүү</string>
     <string name="not_you">Сиз эмессизби?</string>
@@ -725,12 +725,12 @@ Do you want to switch to this account?</string>
     <string name="continue_to_help_center">Жардам борборуна улантуу?</string>
     <string name="continue_to_privacy_policy">Купуялык саясатына улантуу?</string>
     <string name="continue_to_device_settings">Түзмөк Орнотууларына улантуу?</string>
-    <string name="two_step_login_description_long">Bitwarden веб колдонмосунда эки кадамдуу кирүүнү орнотуу менен аккаунтуңузду коопсуз кылыңыз.</string>
-    <string name="change_master_password_description_long">Сиз башкы сырсөзүңүздү Bitwarden веб колдонмосунда өзгөртө аласыз.</string>
+    <string name="two_step_login_description_long">YoloVault веб колдонмосунда эки кадамдуу кирүүнү орнотуу менен аккаунтуңузду коопсуз кылыңыз.</string>
+    <string name="change_master_password_description_long">Сиз башкы сырсөзүңүздү YoloVault веб колдонмосунда өзгөртө аласыз.</string>
     <string name="learn_more_about_how_to_use_bitwarden_on_the_help_center">Bitwardenди кантип колдонуу жөнүндө Жардам борборунан көбүрөөк билүү.</string>
     <string name="privacy_policy_description_long">bitwarden.com сайтындагы купуялык саясатыбыз менен таанышыңыз.</string>
     <string name="explore_more_features_of_your_bitwarden_account_on_the_web_app">Bitwarden аккаунтуңуздун дагы көп функцияларын веб колдонмодо изилдеңиз.</string>
-    <string name="learn_about_organizations_description_long">Bitwarden уюмду колдонуу менен купчул элементтериңизди башкалар менен бөлүшүүгө мүмкүнчүлүк берет. bitwarden.com веб-сайтында көбүрөөк билип алыңыз.</string>
+    <string name="learn_about_organizations_description_long">YoloVault уюмду колдонуу менен купчул элементтериңизди башкалар менен бөлүшүүгө мүмкүнчүлүк берет. bitwarden.com веб-сайтында көбүрөөк билип алыңыз.</string>
     <string name="created_x">%1$s түзүлгөн</string>
     <string name="your_organization_requires_you_to_set_a_master_password">Уюмуңуз сизден башкы сырсөз коюуну талап кылат.</string>
     <string name="set_up_an_unlock_option_to_change_your_vault_timeout_action">Купчул убактыңыздын аракетин өзгөртүү үчүн ачуу параметрин орнотуңуз.</string>
@@ -740,8 +740,8 @@ Do you want to switch to this account?</string>
     <string name="duo_two_step_login_is_required_for_your_account">Сиздин аккаунтуңуз үчүн Duo эки кадамдуу кирүү талап кылынат.</string>
     <string name="follow_the_steps_from_duo_to_finish_logging_in">Кирүүнү аяктоо үчүн Duo кадамдарын аткарыңыз.</string>
     <string name="launch_duo">Duo ишке киргизүү</string>
-    <string name="your_passkey_will_be_saved_to_your_bitwarden_vault_for_x">Сиздин өтүү ачкычыңыз %1$s үчүн Bitwarden купчулуңузга сакталат</string>
-    <string name="your_password_will_be_saved_to_your_bitwarden_vault_for_x">Сиздин сырсөзүңүз %1$s үчүн Bitwarden купчулуңузга сакталат</string>
+    <string name="your_passkey_will_be_saved_to_your_bitwarden_vault_for_x">Сиздин өтүү ачкычыңыз %1$s үчүн YoloVault купчулуңузга сакталат</string>
+    <string name="your_password_will_be_saved_to_your_bitwarden_vault_for_x">Сиздин сырсөзүңүз %1$s үчүн YoloVault купчулуңузга сакталат</string>
     <string name="passkeys_not_supported_for_this_app">Бул колдонмо үчүн өтүү ачкычтары колдоого алынбайт</string>
     <string name="passkey_operation_failed_because_browser_is_not_privileged">Өтүү ачкычы операциясы ишке ашпай калды, анткени браузер артыкчылыктуу эмес</string>
     <string name="passkey_operation_failed_because_browser_signature_does_not_match">Өтүү ачкычы операциясы ишке ашпай калды, анткени браузердин кол тамгасы дал келбейт</string>
@@ -769,13 +769,13 @@ Do you want to switch to this account?</string>
     <string name="email_verified">Электрондук почта текшерилди</string>
     <string name="get_emails_from_bitwarden_for_announcements_advices_and_research_opportunities_unsubscribe_any_time">Bitwardenден жарыялар, кеңештер жана изилдөө мүмкүнчүлүктөрү үчүн электрондук каттарды алыңыз. Каалаган убакта <annotation link="unsubscribe">Жазылуудан баш тартуу</annotation>.</string>
     <string name="security_prioritized">Коопсуздук, биринчи орунда</string>
-    <string name="welcome_message_1">Кирүүлөрдү, карталарды жана иденттүүлүктөрдү коопсуз купчулуңузга сактаңыз. Bitwarden сиз үчүн маанилүү нерселерди коргоо үчүн нөлдүк билимди, учтан-учка шифрлөөнү колдонот.</string>
+    <string name="welcome_message_1">Кирүүлөрдү, карталарды жана иденттүүлүктөрдү коопсуз купчулуңузга сактаңыз. YoloVault сиз үчүн маанилүү нерселерди коргоо үчүн нөлдүк билимди, учтан-учка шифрлөөнү колдонот.</string>
     <string name="welcome_message_2">Бир да тамга терип кирбестен эсептериңизге кирүү үчүн биометриялык ачууну жана автолуктоону орнотуңуз.</string>
     <string name="quick_and_easy_login">Тез жана оңой кирүү</string>
     <string name="level_up_your_logins">Кирүүлөрүңүздү жакшыртыңыз</string>
     <string name="welcome_message_3">Бардык эсептериңиз үчүн күчтүү, уникалдуу сырсөздөрдү түзүү жана сактоо үчүн генераторду колдонуңуз.</string>
     <string name="your_data_when_and_where_you_need_it">Сиздин маалыматтарыңыз, керек болгон убакта жана жерде</string>
-    <string name="welcome_message_4">Bitwarden мобилдик, браузер жана иш такта колдонмолору менен чектөөсүз түзмөктөрдө чектөөсүз сырсөздөрдү сактаңыз.</string>
+    <string name="welcome_message_4">YoloVault мобилдик, браузер жана иш такта колдонмолору менен чектөөсүз түзмөктөрдө чектөөсүз сырсөздөрдү сактаңыз.</string>
     <string name="remove_passkey">Өтүү ачкычын алып салуу</string>
     <string name="passkey_removed">Өтүү ачкычы алып салынды</string>
     <string name="what_makes_a_password_strong">Сырсөздү эмне күчтүү кылат?</string>
@@ -806,8 +806,8 @@ Do you want to switch to this account?</string>
     <string name="select_the_link_in_the_email_to_verify_your_email_address_and_continue_creating_your_account">Электрондук почта дарегиңизди текшерүү жана аккаунт түзүүнү улантуу үчүн электрондук каттагы шилтемени тандаңыз.</string>
     <string name="change_email_address">Электрондук почта дарегин өзгөртүү</string>
     <string name="next">Кийинки</string>
-    <string name="bitwarden_cannot_recover_a_lost_or_forgotten_master_password">Bitwarden жоготулган же унутулган башкы сырсөздү калыбына келтире албайт.</string>
-    <string name="bitwarden_cannot_reset_a_lost_or_forgotten_master_password">Bitwarden жоготулган же унутулган башкы сырсөздү кайра орното албайт.</string>
+    <string name="bitwarden_cannot_recover_a_lost_or_forgotten_master_password">YoloVault жоготулган же унутулган башкы сырсөздү калыбына келтире албайт.</string>
+    <string name="bitwarden_cannot_reset_a_lost_or_forgotten_master_password">YoloVault жоготулган же унутулган башкы сырсөздү кайра орното албайт.</string>
     <string name="choose_your_master_password">Башкы сырсөзүңүздү тандаңыз</string>
     <string name="choose_a_unique_and_strong_password_to_keep_your_information_safe">Маалыматыңызды коопсуз сактоо үчүн уникалдуу жана күчтүү сырсөздү тандаңыз.</string>
     <plurals name="minimum_characters">
@@ -828,7 +828,7 @@ Do you want to switch to this account?</string>
     <string name="browser_requires_special_permissions_for_bitwarden_singular">Сиз Bitwardenдин сырсөздөрүңүздү автолуктоосу үчүн атайын уруксаттарды талап кылган браузерди колдонуп жатасыз.</string>
     <string name="browser_requires_special_permissions_for_bitwarden_plural">Сиз Bitwardenдин сырсөздөрүңүздү автолуктоосу үчүн атайын уруксаттарды талап кылган браузерлерди колдонуп жатасыз.</string>
     <string name="youre_using_a_browser_that_requires_special_permissions_singular">Сиз Bitwardenдин сырсөздөрүңүздү автолуктоосу үчүн атайын уруксаттарды талап кылган браузерди колдонуп жатасыз. Төмөндө каалаган автолуктоо интеграцияңызды иштетиңиз.</string>
-    <string name="youre_using_browsers_that_require_special_permissions_plural">You’re using browsers that require special permissions for Bitwarden to autofill your passwords. Enable your preferred autofill integration below.</string>
+    <string name="youre_using_browsers_that_require_special_permissions_plural">You’re using browsers that require special permissions for YoloVault to autofill your passwords. Enable your preferred autofill integration below.</string>
     <string name="use_autofill_to_log_into_your_accounts">Бир басуу менен эсептериңизге кирүү үчүн автолуктоону колдонуңуз.</string>
     <string name="turn_on_later">Кийин күйгүзүү</string>
     <string name="turn_on_autofill_later">Автолуктоону кийин күйгүзүү?</string>
@@ -903,7 +903,7 @@ Do you want to switch to this account?</string>
         <item quantity="other">%d билдирүү</item>
     </plurals>
     <string name="log_in_quickly_and_easily_across_devices">Түзмөктөрдө тез жана оңой кирүү</string>
-    <string name="bitwarden_can_notify_you_each_time_you_receive_a_new_login_request_from_another_device">Bitwarden башка түзмөктөн жаңы кирүү сурамын алган сайын сизге билдире алат.</string>
+    <string name="bitwarden_can_notify_you_each_time_you_receive_a_new_login_request_from_another_device">YoloVault башка түзмөктөн жаңы кирүү сурамын алган сайын сизге билдире алат.</string>
     <string name="skip_for_now">Азыр өткөрүп жиберүү</string>
     <string name="done_text">Бүттү</string>
     <string name="page_number_x_of_y">%2$s ичинен %1$s</string>
@@ -966,7 +966,7 @@ Do you want to switch to this account?</string>
     <string name="unsupported_certificate_type">Колдоого алынбаган сертификат түрү</string>
     <string name="certificate_password_incorrect">Сертификаттын сырсөзү туура эмес</string>
     <string name="invalid_certificate_chain">Сертификат чынжыры туура эмес</string>
-    <string name="system_certificates_are_not_as_secure_as_importing_certificates_to_bitwarden">Система сертификатын колдонуу сертификатты Bitwarden менен сактоого караганда коопсуз эмес. Улантуу, эгерде бирөө мурун эле орнотулган болсо, жеткиликтүү системалык сертификаттардын тизмесин көрсөтөт.</string>
+    <string name="system_certificates_are_not_as_secure_as_importing_certificates_to_bitwarden">Система сертификатын колдонуу сертификатты YoloVault менен сактоого караганда коопсуз эмес. Улантуу, эгерде бирөө мурун эле орнотулган болсо, жеткиликтүү системалык сертификаттардын тизмесин көрсөтөт.</string>
     <string name="link">Шилтеме</string>
     <string name="passkey_operation_failed_because_host_url_is_not_present_in_request">Өтүү ачкычы операциясы ишке ашпай калды, анткени хост URL дареги сурамда жок.</string>
     <string name="passkey_operation_failed_because_app_signature_is_invalid">Өтүү ачкычы операциясы ишке ашпай калды, анткени колдонмонун кол тамгасы туура эмес.</string>
@@ -1003,7 +1003,7 @@ Do you want to switch to this account?</string>
     <string name="experiencing_an_issue">Көйгөйгө туш болуп жатасызбы?</string>
     <string name="enable_temporary_logging_to_collect_and_inspect_logs_locally">Журналдарды жергиликтүү түрдө чогултуу жана текшерүү үчүн убактылуу журналдоону иштетиңиз. Иштетилгенде, колдонмонун абалдары жана тармактык чакыруулар журналга жазылышы мүмкүн—эч качан купчулдун купуя маалыматтары эмес.</string>
     <string name="to_get_started_set_a_logging_duration">Баштоо үчүн, журналдоо узактыгын коюңуз. Бул мөөнөттөн кийин журналдоо автоматтык түрдө өчөт, бул сизге көйгөйлөрдү кайра жаратуу учурунда активдүүлүктү жазууга убакыт берет.</string>
-    <string name="logs_will_be_automatically_deleted_after_30_days">Журналдар 30 күндөн кийин автоматтык түрдө өчүрүлөт. Bitwarden сиздин журнал маалыматтарыңызга аны бөлүшкөнүңүздө гана кире алат.</string>
+    <string name="logs_will_be_automatically_deleted_after_30_days">Журналдар 30 күндөн кийин автоматтык түрдө өчүрүлөт. YoloVault сиздин журнал маалыматтарыңызга аны бөлүшкөнүңүздө гана кире алат.</string>
     <string name="for_details_on_what_is_and_isnt_logged">Эмне жазылып, эмне жазылбаганы тууралуу маалымат алуу үчүн\n<annotation link="helpCenter">Bitwarden жардам борборуна</annotation> кириңиз.</string>
     <string name="logging_duration">Журналдоо узактыгы</string>
     <string name="flight_recorder_one_hour">1 саат</string>
@@ -1046,13 +1046,13 @@ Do you want to switch to this account?</string>
     <string name="passkey_operation_failed_because_browser_x_is_not_trusted">Браузер (%1$s) таанылбагандыктан, өтмө ачкыч операциясы ийгиликсиз болду. %1$s ти жергиликтүү ишенимдүү тиркемелердин тизмесине кошуу үчүн “Ишенүү” баскычын тандаңыз.</string>
     <string name="passkey_operation_failed_because_the_browser_is_not_trusted">Браузер ишенимдүү эмес болгондуктан, өтмө ачкыч операциясы ийгиликсиз болду.</string>
     <string name="trust">Ишенүү</string>
-    <string name="trusted_by_you_learn_more">Булар Bitwarden дөөлөтү боюнча ишенбеген, бирок сиз өтмө ачкыч операцияларын аткарууга ишенген тиркемелер же браузерлер.</string>
-    <string name="trusted_by_community_learn_more">Булар Google Play Storeго кирбеген, бирок Bitwarden коомчулук мүчөлөрү аларды колдонуп, коопсуз деп билдиргенден кийин өтмө ачкыч операцияларын аткарууга ишенген тиркемелер.</string>
+    <string name="trusted_by_you_learn_more">Булар YoloVault дөөлөтү боюнча ишенбеген, бирок сиз өтмө ачкыч операцияларын аткарууга ишенген тиркемелер же браузерлер.</string>
+    <string name="trusted_by_community_learn_more">Булар Google Play Storeго кирбеген, бирок YoloVault коомчулук мүчөлөрү аларды колдонуп, коопсуз деп билдиргенден кийин өтмө ачкыч операцияларын аткарууга ишенген тиркемелер.</string>
     <string name="trusted_by_google_learn_more">Булар Google коопсуз деп эсептеген жана Google Play Storeдо жеткиликтүү тиркемелер.</string>
     <string name="trusted_by_you">Сиз ишенгендер</string>
     <string name="trusted_by_the_community">Коомчулук ишенгендер</string>
     <string name="trusted_by_google">Google ишенгендер</string>
-    <string name="privileged_apps_description">Колдонуучуларды фишинг аракеттеринен коргоо үчүн, Bitwarden дөөлөтү боюнча өтмө ачкыч операцияларын Google же Bitwarden коомчулугу ишенген тиркемелер же веб-браузерлер аркылуу гана аткарат.</string>
+    <string name="privileged_apps_description">Колдонуучуларды фишинг аракеттеринен коргоо үчүн, YoloVault дөөлөтү боюнча өтмө ачкыч операцияларын Google же YoloVault коомчулугу ишенген тиркемелер же веб-браузерлер аркылуу гана аткарат.</string>
     <string name="about_privileged_applications">Артыкчылыктуу тиркемелер жөнүндө</string>
     <string name="learn_more_about_privileged_apps">Артыкчылыктуу тиркемелер тууралуу көбүрөөк билүү</string>
     <string name="privileged_apps">Артыкчылыктуу тиркемелер</string>
@@ -1116,7 +1116,7 @@ Do you want to switch to this account?</string>
     <string name="data_backup_title">Маалыматтардын көчүрмөсү</string>
     <string name="data_backup_message">Bitwarden Authenticator маалыматтарынын көчүрмөсү алынып, аны түзмөгүңүздүн үзгүлтүксүз пландаштырылган көчүрмөлөрү менен калыбына келтирсеңиз болот.</string>
     <string name="import_2fas_password_protected_not_supported">2FAS сырсөз менен корголгон файлдардан импорттоо колдоого алынбайт. Сырсөз менен корголбогон экспорттолгон файл менен кайра аракет кылыңыз.</string>
-    <string name="import_bitwarden_unsupported_format">Bitwarden CSV файлдарын импорттоо колдоого алынбайт. Экспорттолгон JSON файлы менен кайра аракет кылыңыз.</string>
+    <string name="import_bitwarden_unsupported_format">YoloVault CSV файлдарын импорттоо колдоого алынбайт. Экспорттолгон JSON файлы менен кайра аракет кылыңыз.</string>
     <string name="download_bitwarden_card_title">Bitwarden колдонмосун жүктөп алыңыз</string>
     <string name="download_bitwarden_card_message">Бардык кирүү маалыматтарыңызды сактап, текшерүү коддорун Authenticator колдонмосу менен түздөн-түз синхрондоштуруңуз.</string>
     <string name="download_now">Азыр жүктөп алуу</string>
@@ -1147,10 +1147,10 @@ Do you want to switch to this account?</string>
     <string name="get_help">Жардам алуу</string>
     <string name="error_cannot_decrypt">[ката: чечүү мүмкүн эмес]</string>
     <string name="copy_error_report">Ката отчетун көчүрүү</string>
-    <string name="bitwarden_could_not_decrypt_this_vault_item_description_long">Bitwarden бул купчул элементин чече албай калды. Кошумча маалымат жоготууну болтурбоо үчүн бул ката отчетун көчүрүп, кардарларды тейлөө бөлүмү менен бөлүшүңүз.</string>
+    <string name="bitwarden_could_not_decrypt_this_vault_item_description_long">YoloVault бул купчул элементин чече албай калды. Кошумча маалымат жоготууну болтурбоо үчүн бул ката отчетун көчүрүп, кардарларды тейлөө бөлүмү менен бөлүшүңүз.</string>
     <plurals name="bitwarden_could_not_decrypt_x_vault_item_copy_and_share_description_long">
-        <item quantity="one">Bitwarden %1$d сейф буюмун чечүү мүмкүн болбой калды. Кошумча маалымат жоготууга жол бербөө үчүн бул ката билдирүүсүн көчүрүп, кардарларды колдоо кызматына бөлүшүңүз.</item>
-        <item quantity="other">Bitwarden %1$d сейф буюмун чечүү мүмкүн болбой калды. Кошумча маалымат жоготууга жол бербөө үчүн бул ката билдирүүсүн көчүрүп, кардарларды колдоо кызматына бөлүшүңүз.</item>
+        <item quantity="one">YoloVault %1$d сейф буюмун чечүү мүмкүн болбой калды. Кошумча маалымат жоготууга жол бербөө үчүн бул ката билдирүүсүн көчүрүп, кардарларды колдоо кызматына бөлүшүңүз.</item>
+        <item quantity="other">YoloVault %1$d сейф буюмун чечүү мүмкүн болбой калды. Кошумча маалымат жоготууга жол бербөө үчүн бул ката билдирүүсүн көчүрүп, кардарларды колдоо кызматына бөлүшүңүз.</item>
     </plurals>
     <string name="select_a_card_for_x">%s үчүн картаны тандаңыз</string>
     <string name="choose_an_identity">Choose an identity</string>
@@ -1184,7 +1184,7 @@ Do you want to switch to this account?</string>
         <item quantity="other">%1$d буюм сейфиңизге импорттолду.</item>
     </plurals>
     <string name="enable_browser_autofill_to_keep_filling_passwords">Сырсөздөрдү толтурууну улантуу үчүн браузердин Автотолтуруусун күйгүзүңүз</string>
-    <string name="your_browser_recently_updated_how_autofill_works_singular">Сиздин браузериңиз жакында жаңыртылды, бул Bitwarden автотолтуруусун өчүрүп койду. Bitwarden менен сырсөздөрүңүздү толтурууну улантуу үчүн, автотолтуруу жөндөөлөрүндө браузердин автотолтуруусун күйгүзүңүз.</string>
+    <string name="your_browser_recently_updated_how_autofill_works_singular">Сиздин браузериңиз жакында жаңыртылды, бул YoloVault автотолтуруусун өчүрүп койду. YoloVault менен сырсөздөрүңүздү толтурууну улантуу үчүн, автотолтуруу жөндөөлөрүндө браузердин автотолтуруусун күйгүзүңүз.</string>
     <string name="not_now">Азыр эмес</string>
     <string name="import_from_bitwarden">Bitwardenден импорттоо</string>
     <string name="select_account">Каттоо эсебин тандаңыз</string>
@@ -1194,7 +1194,7 @@ Do you want to switch to this account?</string>
     <string name="verify_your_master_password">Башкы сырсөзүңүздү текшериңиз</string>
     <string name="having_trouble_with_autofill">Автотолтурууда көйгөй барбы?</string>
     <string name="access_help_and_troubleshooting_documentation_here">Жардам жана көйгөйлөрдү чечүү боюнча документтерге ушул жерден кириңиз</string>
-    <string name="import_passwords_passkeys_and_other_item_types_from_your_vault">Bitwarden сейфиңизден сырсөздөрдү, өтмө ачкычтарды жана башка буюм түрлөрүн импорттоо.</string>
+    <string name="import_passwords_passkeys_and_other_item_types_from_your_vault">YoloVault сейфиңизден сырсөздөрдү, өтмө ачкычтарды жана башка буюм түрлөрүн импорттоо.</string>
     <string name="items_to_import">Импорттоо үчүн буюмдар</string>
     <string name="exporting_items">Буюмдарды экспорттоо…</string>
     <string name="passwords">Сырсөздөр</string>
@@ -1283,7 +1283,7 @@ Do you want to switch to this account?</string>
     <string name="trusted">Ишенимдүү</string>
     <string name="preview_not_available_for_files">%1$s файлдары үчүн алдын ала көрүү жеткиликтүү эмес. Аны көрүү үчүн дагы эле жүктөп алсаңыз болот.</string>
     <string name="this_file_is_too_large_to_preview">Бул файл алдын ала көрүү үчүн өтө чоң. Аны көрүү үчүн дагы эле жүктөп алсаңыз болот.</string>
-    <string name="bitwarden_could_not_decrypt_this_file_so_the_preview_cannot_be_displayed">Bitwarden бул файлды чечүү мүмкүн болбой калды, ошондуктан алдын ала көрүүнү көрсөтүү мүмкүн эмес.</string>
+    <string name="bitwarden_could_not_decrypt_this_file_so_the_preview_cannot_be_displayed">YoloVault бул файлды чечүү мүмкүн болбой калды, ошондуктан алдын ала көрүүнү көрсөтүү мүмкүн эмес.</string>
     <string name="preview_unavailable_for_this_file">Бул файл үчүн алдын ала көрүү жеткиликтүү эмес. Аны көрүү үчүн дагы эле жүктөп алсаңыз болот.</string>
     <string name="preview_unavailable">Алдын ала көрүү жеткиликтүү эмес</string>
     <string name="download_attachment">Тиркемени жүктөп алуу</string>
@@ -1436,15 +1436,15 @@ Do you want to switch to this account?</string>
     <string name="use_this_username">Use this username</string>
     <string name="create_login">Create login</string>
     <string name="keep_unlocking_with_biometrics">Keep unlocking with biometrics</string>
-    <string name="confirm_your_biometrics_again_to_keep_using_them">Confirm your biometrics again to keep using them to unlock Bitwarden.</string>
+    <string name="confirm_your_biometrics_again_to_keep_using_them">Confirm your biometrics again to keep using them to unlock YoloVault.</string>
     <string name="turn_off">Turn off</string>
     <string name="turn_off_biometric_question">Turn off biometrics?</string>
     <string name="unlocking_will_require_your_master_password">Unlocking will require your master password. You can turn biometrics back on in Settings.</string>
     <string name="set_up_autofill">Автолуктоону орнотуу</string>
-    <string name="bitwarden_can_suggest_your_passwords_and_other_credentials">Bitwarden колдонмолорго жана веб-сайттарга киргениңизде сырсөздөрүңүздү жана башка кирүү маалыматтарыңызды сунуштай алат.</string>
+    <string name="bitwarden_can_suggest_your_passwords_and_other_credentials">YoloVault колдонмолорго жана веб-сайттарга киргениңизде сырсөздөрүңүздү жана башка кирүү маалыматтарыңызды сунуштай алат.</string>
     <string name="dont_remind_me_again">Don’t remind me again</string>
     <string name="turn_on_autofill_in_x">Turn on autofill in %1$s</string>
-    <string name="x_needs_one_more_setting_before_bitwarden_can_fill_your_passwords">%1$s needs one more setting before Bitwarden can fill your passwords.</string>
+    <string name="x_needs_one_more_setting_before_bitwarden_can_fill_your_passwords">%1$s needs one more setting before YoloVault can fill your passwords.</string>
     <string name="turn_on_in_x">Turn on in %1$s</string>
     <string name="having_trouble_get_help">Having trouble? Get help</string>
     <string name="text_to_share_required">Text to share (required)</string>

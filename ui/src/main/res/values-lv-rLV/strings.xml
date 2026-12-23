@@ -75,9 +75,9 @@
     <string name="yes">Jā</string>
     <string name="account">Konts</string>
     <string name="account_created_success">Jaunais konts tika izveidots.</string>
-    <string name="set_bitwarden_as_passkey_manager_description">Bitwarden kā piekļuves atslēgu nodrošinātājs ir norādāms ierīces iestatījumos.</string>
+    <string name="set_bitwarden_as_passkey_manager_description">YoloVault kā piekļuves atslēgu nodrošinātājs ir norādāms ierīces iestatījumos.</string>
     <string name="avoid_ambiguous_characters">Izvairīties no viegli sajaucamām rakstzīmēm</string>
-    <string name="bitwarden_autofill_service">Bitwarden automātiskās aizpildes pakalpojums</string>
+    <string name="bitwarden_autofill_service">YoloVault automātiskās aizpildes pakalpojums</string>
     <string name="change_master_password">Mainīt galveno paroli</string>
     <string name="close">Aizvērt</string>
     <string name="close_app">Aizvērt lietotni</string>
@@ -108,7 +108,7 @@
     <string name="vault_timeout_log_out_confirmation_title">Vai iestatīt sesijas noildzi uz “Izrakstīties”?</string>
     <string name="vault_timeout_log_out_confirmation_message">Pēc noildzes laika beigām notiks atteikšanās. Būs nepiciešams savienojums ar internetu, lai piteiktos un atkal piekļūtu savai galbātavai. Šajā ierīcē saglabātie iestatījumi un PIN nemainīsies.</string>
     <string name="logging_in">Piesakās…</string>
-    <string name="login_to_bitwarden">Pieteikties Bitwarden</string>
+    <string name="login_to_bitwarden">Pieteikties YoloVault</string>
     <string name="master_password_confirmation_val_message">Paroles apstiprinājums nav pareizs.</string>
     <string name="master_password_description">Galvenā parole ir parole, kas tiek izmantota, lai piekļūtu glabātavai. Ir ļoti svarīgi, ka tā netiek aizmirsta, jo tādā gadījumā to nav iespējams atgūt.</string>
     <string name="master_password_hint">Galvenās paroles norāde (nav nepieciešama)</string>
@@ -177,7 +177,7 @@
     <string name="no_items_for_vault">Glabātavā nav vienumu, kas atbilst \"%1$s\"</string>
     <string name="search_for_a_login_or_add_a_new_login">Meklēt pieteikšanās vienumu vai pievienot jaunu</string>
     <string name="disabled">Atspējots</string>
-    <string name="bitwarden_autofill_service_alert2">Vieglākais veids, kā glabātavā pievienot jaunus pieteikšanās vienumus, ir ar Bitwarden automātiskās aizpildes pakalpojumu. Vairāk par Bitwarden automātisko aizpildi var uzzināt iestatījumu skatā.</string>
+    <string name="bitwarden_autofill_service_alert2">Vieglākais veids, kā glabātavā pievienot jaunus pieteikšanās vienumus, ir ar YoloVault automātiskās aizpildes pakalpojumu. Vairāk par YoloVault automātisko aizpildi var uzzināt iestatījumu skatā.</string>
     <string name="autofill_noun">Automātiskā aizpilde</string>
     <string name="autofill_verb">Automātiskā aizpilde</string>
     <string name="autofill_or_view">Automātiski aizpildīt vai apskatīt šo vienumu?</string>
@@ -298,7 +298,7 @@ Nolasīšana notiks automātiski.</string>
     <string name="no_items_folder">Šajā mapē nav vienumu.</string>
     <string name="no_items_trash">Atkritnē nav vienumu.</string>
     <string name="autofill_accessibility_summary">Palīdzēt ar lietotājvārda un paroles lauku aizpildīšanu citās lietotnēs tīmeklī.</string>
-    <string name="autofill_service_description">Bitwarden automātiskās aizpildes pakalpojums izmanto Android automātiskās aizpildes ietvaru, lai palīdzētu aizpildīt pieteikšanās, kredītkartes, un identitātes informācijas veidnes citās ierīces lietotnēs.</string>
+    <string name="autofill_service_description">YoloVault automātiskās aizpildes pakalpojums izmanto Android automātiskās aizpildes ietvaru, lai palīdzētu aizpildīt pieteikšanās, kredītkartes, un identitātes informācijas veidnes citās ierīces lietotnēs.</string>
     <string name="we_were_unable_to_automatically_open_the_autofill_settings">We were unable to automatically open the Android autofill settings menu for you. You can navigate to the autofill settings menu manually from Android Settings.</string>
     <string name="custom_field_name">Pielāgotā lauka nosaukums</string>
     <string name="field_type_boolean">Patiesuma vērtība</string>
@@ -374,7 +374,7 @@ Nolasīšana notiks automātiski.</string>
     <string name="pin">PIN</string>
     <string name="unlock">Atslēgt</string>
     <string name="thirty_minutes">30 minūtes</string>
-    <string name="set_pin_description">Iestatīt PIN kodu Bitwarden atslēgšanai. PIN iestatījumi tiks atiestatīti pēc pilnīgas izrakstīšanās no lietotnes.</string>
+    <string name="set_pin_description">Iestatīt PIN kodu YoloVault atslēgšanai. PIN iestatījumi tiks atiestatīti pēc pilnīgas izrakstīšanās no lietotnes.</string>
     <string name="logged_in_as_on">Pieteicies %2$s kā %1$s.</string>
     <string name="vault_locked_master_password">Glabātava ir aizslēgta. Nepieciešams norādīt galveno paroli, lai turpinātu.</string>
     <string name="vault_locked_pin">Glabātava ir aizslēgta. Nepieciešams norādīt PIN kodu, lai turpinātu.</string>
@@ -388,7 +388,7 @@ Nolasīšana notiks automātiski.</string>
     <string name="clear_clipboard">Notīrīt starpliktuvi</string>
     <string name="clear_clipboard_description">Automātiski noņemt starpliktuvē ievietotās vērtības.</string>
     <string name="default_uri_match_detection">Noklusējuma URI atbilstības noteikšana</string>
-    <string name="default_uri_match_detection_description">URI atbilstības noteikšana nosaka, kā Bitwarden nosaka automātiskās aizpildes ieteikumus.</string>
+    <string name="default_uri_match_detection_description">URI atbilstības noteikšana nosaka, kā YoloVault nosaka automātiskās aizpildes ieteikumus.</string>
     <string name="theme">Izskats</string>
     <string name="theme_description">Mainīt lietotnes krāsu paleti</string>
     <string name="copy_notes">Ievietot piezīmes starpliktuvē</string>
@@ -424,7 +424,7 @@ Nolasīšana notiks automātiski.</string>
     <string name="password_generator_policy_in_effect">Viens vai vairāki apvienības nosacījumi ietekmē veidotāja iestatījumus</string>
     <string name="unable_to_save_attachment">Šī pielikuma saglabāšanā radās sarežgījumi. Ja tie turpina pastāvēt, to var saglabāt tīmekļa glabātavā.</string>
     <string name="save_attachment_success">Pielikums veiksmīgi saglabāts</string>
-    <string name="autofill_tile_accessibility_required">Lūgums iespējot \"Automātiskās aizpildes pieejamības pakalpojums\" Bitwarden iestatījumos, lai izmantotu automātiskās aizpildes laukumu.</string>
+    <string name="autofill_tile_accessibility_required">Lūgums iespējot \"Automātiskās aizpildes pieejamības pakalpojums\" YoloVault iestatījumos, lai izmantotu automātiskās aizpildes laukumu.</string>
     <string name="autofill_tile_uri_not_found">Paroļu lauki netika atrasti</string>
     <string name="soft_deleting">Pārvieto uz atkritni…</string>
     <string name="item_soft_deleted">Vienums tika pārvietots uz atkritni.</string>
@@ -639,9 +639,9 @@ jāizvēlas \"Pievienot TOTP\", lai droši glabātu atslēgu.</string>
     <string name="catch_all_email_description">Izmanto sava domēna konfigurēto visu tverošo iesūtni!</string>
     <string name="forwarded_email_description">Izveidot e-pastu aizstājvārdu ar ārēju pārvirzīšanas pakalpojumu.</string>
     <string name="accessibility_service_disclosure">Pieejamības pakalpojuma izmantošanas skaidrojums</string>
-    <string name="accessibility_disclosure_text">Bitwarden izmanto pieejamības pakalpojumu, lai meklētu pieteikšanās laukus lietotnēs un tīmekļvietnēs, tad noskaidro atbistošus lauku identifikatorus lietotājvārda un paroles ievadīšanai, kad ir atrasta atbilstība lietotnei vai vietnei. Bitwarden neglabā neko no informācijas, ko nodrošina pakalpojums, kā arī nemēģina pārvaldīt ekrānā redzamās daļas, kas nav saistītas ar pieteikšanās datu ievadi.</string>
-    <string name="accessibility_disclosure_start_up_text_1">Šis paziņojums ir nepieciešams, pirms Bitwarden var piedāvāt piekļūstamībā balstītu automātisko aizpildi.</string>
-    <string name="accessibility_disclosure_start_up_text_2">Bitwarden piedāvā izvēles automātiskās aizpildes veidu, kas izmanto Android piekļūstamības pakalpojumu, lai noteiktu pieteikšanās laukus. Ja to iespējo, Bitwarden noteiks atbilstošos laukus un aizpildīs pieteikšanās datus, kad tiks atrasta atbilstība.</string>
+    <string name="accessibility_disclosure_text">YoloVault izmanto pieejamības pakalpojumu, lai meklētu pieteikšanās laukus lietotnēs un tīmekļvietnēs, tad noskaidro atbistošus lauku identifikatorus lietotājvārda un paroles ievadīšanai, kad ir atrasta atbilstība lietotnei vai vietnei. YoloVault neglabā neko no informācijas, ko nodrošina pakalpojums, kā arī nemēģina pārvaldīt ekrānā redzamās daļas, kas nav saistītas ar pieteikšanās datu ievadi.</string>
+    <string name="accessibility_disclosure_start_up_text_1">Šis paziņojums ir nepieciešams, pirms YoloVault var piedāvāt piekļūstamībā balstītu automātisko aizpildi.</string>
+    <string name="accessibility_disclosure_start_up_text_2">YoloVault piedāvā izvēles automātiskās aizpildes veidu, kas izmanto Android piekļūstamības pakalpojumu, lai noteiktu pieteikšanās laukus. Ja to iespējo, YoloVault noteiks atbilstošos laukus un aizpildīs pieteikšanās datus, kad tiks atrasta atbilstība.</string>
     <string name="accessibility_disclosure_start_up_text_3">Mēs neuzglabājam nekādu informāciju par to, kas ir redzams ekrānā, kamēr tiek izmantots piekļūstamības pakalpojums, un mēs nepārvaldām nevienu ekrānā redzamo sastāvdaļu, izņemot pieteikšanās datu ievadi.</string>
     <string name="i_understand">Es saprotu</string>
     <string name="accept">Pieņemt</string>
@@ -650,7 +650,7 @@ jāizvēlas \"Pievienot TOTP\", lai droši glabātu atslēgu.</string>
     <string name="access_attempt_from_x_do_you_want_to_switch_to_this_account">Access attempt from:
 %1$s
 Do you want to switch to this account?</string>
-    <string name="new_to_bitwarden">Bitwarden iepriekš nav izmantots?</string>
+    <string name="new_to_bitwarden">YoloVault iepriekš nav izmantots?</string>
     <string name="get_master_passwordword_hint">Saņemt galvenās paroles norādi</string>
     <string name="logging_in_as_x_on_y">Piesakās %2$s kā %1$s</string>
     <string name="not_you">Tas neesi Tu?</string>
@@ -720,7 +720,7 @@ Do you want to switch to this account?</string>
     <string name="session_timeout">Sesijas noildze</string>
     <string name="session_timeout_action">Sesijas noildzes darbība</string>
     <string name="account_fingerprint_phrase">Konta atpazīšanas vārdkopa</string>
-    <string name="passkey_management_explanation_long">Bitwarden ir izmantojams, lai saglabātu jaunas piekļuves atslēgas un pieteiktos ar tām, kas atrodas glabātavā.</string>
+    <string name="passkey_management_explanation_long">YoloVault ir izmantojams, lai saglabātu jaunas piekļuves atslēgas un pieteiktos ar tām, kas atrodas glabātavā.</string>
     <string name="autofill_services_explanation_long">Android automātiskās aizpildes ietvars tiek izmantots, lai palīdzētu aizpildīt pieteikšanās informāciju citās ierīces lietotnēs.</string>
     <string name="use_inline_autofill_explanation_long">Iekļautā automātiskā aizpilde ir izmantojama, ja izvēlētā tastatūra to nodrošina. Citādi ir jāizmanto noklusējuma pārklājums.</string>
     <string name="additional_options">Papildu iespējas</string>
@@ -729,12 +729,12 @@ Do you want to switch to this account?</string>
     <string name="continue_to_help_center">Pāriet uz palīdzības centru?</string>
     <string name="continue_to_privacy_policy">Pāriet uz privātuma nosacījumiem?</string>
     <string name="continue_to_device_settings">Pāriet uz ierīces iestatījumiem?</string>
-    <string name="two_step_login_description_long">Savu kontu var padarīt drošāku ar divpakāpju pieteikšanās uzstādīšanu Bitwarden tīmekļa lietotnē.</string>
-    <string name="change_master_password_description_long">Savu galveno paroli var mainīt Bitwarden tīmekļa lietotnē.</string>
+    <string name="two_step_login_description_long">Savu kontu var padarīt drošāku ar divpakāpju pieteikšanās uzstādīšanu YoloVault tīmekļa lietotnē.</string>
+    <string name="change_master_password_description_long">Savu galveno paroli var mainīt YoloVault tīmekļa lietotnē.</string>
     <string name="learn_more_about_how_to_use_bitwarden_on_the_help_center">Vairāk par to, kā izmantot Bitwarden, var uzzināt palīdzības centrā.</string>
     <string name="privacy_policy_description_long">Mūsu privātuma nosacījumi ir pārskatāmi bitwarden.com.</string>
     <string name="explore_more_features_of_your_bitwarden_account_on_the_web_app">Vairāk sava Bitwarden konta iespēju var izpētīt tīmekļa vietnē.</string>
-    <string name="learn_about_organizations_description_long">Bitwarden nodrošina iespēju kopīgot savas glabātavas vienumus ar citiem, kad tiek izmantota apvienība. Vairāk var uzzināt tīmekļvietnē bitwarden.com.</string>
+    <string name="learn_about_organizations_description_long">YoloVault nodrošina iespēju kopīgot savas glabātavas vienumus ar citiem, kad tiek izmantota apvienība. Vairāk var uzzināt tīmekļvietnē bitwarden.com.</string>
     <string name="created_x">Izveidots %1$s</string>
     <string name="your_organization_requires_you_to_set_a_master_password">Apvienība pieprasa iestatīt galveno paroli.</string>
     <string name="set_up_an_unlock_option_to_change_your_vault_timeout_action">Jāuzstāda atslēgšanas iespēja, lai mainītu glabātavas noildzes darbību.</string>
@@ -744,8 +744,8 @@ Do you want to switch to this account?</string>
     <string name="duo_two_step_login_is_required_for_your_account">Kontam ir nepieciešama Duo divpakāpju pieteikšanās.</string>
     <string name="follow_the_steps_from_duo_to_finish_logging_in">Jāseko Duo norādēm, lai pabeigtu pieteikšanos.</string>
     <string name="launch_duo">Palaist Duo</string>
-    <string name="your_passkey_will_be_saved_to_your_bitwarden_vault_for_x">%1$s piekļuves atslēga tiks saglabāta Bitwarden glabātavā</string>
-    <string name="your_password_will_be_saved_to_your_bitwarden_vault_for_x">Parole tiks saglabāta Bitwarden glabātavā %1$s</string>
+    <string name="your_passkey_will_be_saved_to_your_bitwarden_vault_for_x">%1$s piekļuves atslēga tiks saglabāta YoloVault glabātavā</string>
+    <string name="your_password_will_be_saved_to_your_bitwarden_vault_for_x">Parole tiks saglabāta YoloVault glabātavā %1$s</string>
     <string name="passkeys_not_supported_for_this_app">Šai lietotnei netiek nodrošinātas piekļuves atslēgas</string>
     <string name="passkey_operation_failed_because_browser_is_not_privileged">Darbība ar piekļuves atslēgu neizdevās, jo pārlūkam nav atļauju</string>
     <string name="passkey_operation_failed_because_browser_signature_does_not_match">Darbība ar piekļuves atslēgu neizdevās, jo neatbilst pārlūka paraksts</string>
@@ -773,13 +773,13 @@ Do you want to switch to this account?</string>
     <string name="email_verified">E-pasta adrese ir apliecināta</string>
     <string name="get_emails_from_bitwarden_for_announcements_advices_and_research_opportunities_unsubscribe_any_time">Saņemt e-pasta ziņojumus no Bitwarden par paziņojumiem, padomiem un izpētes iespējām. Abonēšanu atteikt var jebkurā brīdī.</string>
     <string name="security_prioritized">Drošība pirmajā vietā</string>
-    <string name="welcome_message_1">Pieteikšanās vienumu, karšu un identitāšu glabāšana savā drošajā glabātavā. Bitwarden izmanto nulles zināšanu pilnīgu šifrēšanu, lai aizsargātu to, kas Tev ir svarīgs.</string>
+    <string name="welcome_message_1">Pieteikšanās vienumu, karšu un identitāšu glabāšana savā drošajā glabātavā. YoloVault izmanto nulles zināšanu pilnīgu šifrēšanu, lai aizsargātu to, kas Tev ir svarīgs.</string>
     <string name="welcome_message_2">Iestati biometrisko atslēgšanu un automātiski aizpildi, lai pieteiktos savos kontos bez neviena burta ievadīšanas.</string>
     <string name="quick_and_easy_login">Ātra un vienkārša pieteikšanās</string>
     <string name="level_up_your_logins">Uzlabo savu pieteikšanos</string>
     <string name="welcome_message_3">Veidotājs ir izmantojams, lai izveidotu un saglabātu spēcīgas, neatkārtojamas paroles visiem Taviem kontiem.</string>
     <string name="your_data_when_and_where_you_need_it">Tavi dati, kad un kur vien tie ir nepieciešami</string>
-    <string name="welcome_message_4">Neierobežotu paroļu skaitu var saglabāt neierobežotā ierīdžu daudzumā ar Bitwarden mobilo, pārlūka un darbvirsmas lietotni.</string>
+    <string name="welcome_message_4">Neierobežotu paroļu skaitu var saglabāt neierobežotā ierīdžu daudzumā ar YoloVault mobilo, pārlūka un darbvirsmas lietotni.</string>
     <string name="remove_passkey">Noņemt piekļuves atslēgu</string>
     <string name="passkey_removed">Piekļuves atslēga noņemta</string>
     <string name="what_makes_a_password_strong">Kas paroli padara stipru?</string>
@@ -810,8 +810,8 @@ Do you want to switch to this account?</string>
     <string name="select_the_link_in_the_email_to_verify_your_email_address_and_continue_creating_your_account">Jāatver e-pasta ziņojumā esošā saite, lai apliecininātu savu e-pasta adresi un turpinātu sava konta izveidi.</string>
     <string name="change_email_address">Nomainīt e-pasta adresi</string>
     <string name="next">Turpināt</string>
-    <string name="bitwarden_cannot_recover_a_lost_or_forgotten_master_password">Bitwarden nevar atkopt pazaudētu vai aizmirstu galveno paroli.</string>
-    <string name="bitwarden_cannot_reset_a_lost_or_forgotten_master_password">Bitwarden nevar atiestatīt pazaudētu vai aizmirstu galveno paroli.</string>
+    <string name="bitwarden_cannot_recover_a_lost_or_forgotten_master_password">YoloVault nevar atkopt pazaudētu vai aizmirstu galveno paroli.</string>
+    <string name="bitwarden_cannot_reset_a_lost_or_forgotten_master_password">YoloVault nevar atiestatīt pazaudētu vai aizmirstu galveno paroli.</string>
     <string name="choose_your_master_password">Jāizvēlas galvenā parole</string>
     <string name="choose_a_unique_and_strong_password_to_keep_your_information_safe">Jāizvēlas vienreizēja un spēcīga parole, lai turētu savu informāciju drošībā.</string>
     <plurals name="minimum_characters">
@@ -830,10 +830,10 @@ Do you want to switch to this account?</string>
     <string name="choose_autofill_using_another_service_in_your_browser">Choose ‘Autofill using another service’ in your browser</string>
     <string name="choose_autofill_using_another_service_in_your_browsers">Choose ‘Autofill using another service’ in your browsers</string>
     <string name="turn_on_browser_autofill_integration">Ieslēgt pārlūka automātiskās aizpildes iekļaušanu</string>
-    <string name="browser_requires_special_permissions_for_bitwarden_singular">Tu izmanto pārlūku, kas pieprasa Bitwarden īpašas atļaujas, lai automātiski aizpildītu paroles.</string>
-    <string name="browser_requires_special_permissions_for_bitwarden_plural">Tu izmanto pārlūkus, kas pieprasa Bitwarden īpašas atļaujas, lai automātiski aizpildītu paroles.</string>
-    <string name="youre_using_a_browser_that_requires_special_permissions_singular">Tu izmanto pārlūku, kas pieprasta Bitwarden īpašas atļaujas, lai automātiski aizpildītu paroles. Zemāk jāiespējo vēlamā automātiskās aizpildes iekļaušana.</string>
-    <string name="youre_using_browsers_that_require_special_permissions_plural">You’re using browsers that require special permissions for Bitwarden to autofill your passwords. Enable your preferred autofill integration below.</string>
+    <string name="browser_requires_special_permissions_for_bitwarden_singular">Tu izmanto pārlūku, kas pieprasa YoloVault īpašas atļaujas, lai automātiski aizpildītu paroles.</string>
+    <string name="browser_requires_special_permissions_for_bitwarden_plural">Tu izmanto pārlūkus, kas pieprasa YoloVault īpašas atļaujas, lai automātiski aizpildītu paroles.</string>
+    <string name="youre_using_a_browser_that_requires_special_permissions_singular">Tu izmanto pārlūku, kas pieprasta YoloVault īpašas atļaujas, lai automātiski aizpildītu paroles. Zemāk jāiespējo vēlamā automātiskās aizpildes iekļaušana.</string>
+    <string name="youre_using_browsers_that_require_special_permissions_plural">You’re using browsers that require special permissions for YoloVault to autofill your passwords. Enable your preferred autofill integration below.</string>
     <string name="use_autofill_to_log_into_your_accounts">Automātiskā aizpilde ir izmantojama, lai pieteiktos savos kontos ar vienu piesitienu.</string>
     <string name="turn_on_later">Ieslēgt vēlāk</string>
     <string name="turn_on_autofill_later">Ieslēgt automātisko aizpildi vēlāk?</string>
@@ -858,7 +858,7 @@ Do you want to switch to this account?</string>
     <string name="do_you_have_a_computer_available">Vai ir pieejams dators?</string>
     <string name="the_following_instructions_will_guide_you_through_importing_logins">Zemāk esošās norādes palīdzēs ar pieteikšanās vienumu ievietošanu no darbvirsmas datora vai klēpjdatora</string>
     <string name="import_logins">Ievietot pieteikšanās vienumus</string>
-    <string name="from_your_computer_follow_these_instructions_to_export_saved_passwords">Datorā jāseko šīm norādēm, lai izgūtu saglabātās paroles no pārlūka vai cita paroļu pārvaldnieka. Tad tās var ievietot Bitwarden.</string>
+    <string name="from_your_computer_follow_these_instructions_to_export_saved_passwords">Datorā jāseko šīm norādēm, lai izgūtu saglabātās paroles no pārlūka vai cita paroļu pārvaldnieka. Tad tās var ievietot YoloVault.</string>
     <string name="give_your_vault_a_head_start">Sniedz savai glabātavai sākuma izrāvienu</string>
     <string name="class_3_biometrics_description">Atslēgšanai ar biometriju ir nepieciešama spēcīga biometriskā autentificēšana, un tā var nebūt saderīga ar visām šajā ierīcē pieejamajām biometriskajām iespējām.</string>
     <string name="class_2_biometrics_description">Atslēgšanai ar biometriju ir nepieciešama spēcīga biometriskā autentificēšana, un tā var saderīga ar šajā ierīcē pieejamajām biometriskajām iespējām.</string>
@@ -871,9 +871,9 @@ Do you want to switch to this account?</string>
     <string name="on_your_computer_open_a_new_browser_tab_and_go_to_vault_bitwarden_com">Savā datorā jāatver jauna pārlūka cilne un jādodas uz vault.bitwarden.com</string>
     <string name="log_in_to_the_bitwarden_web_app">Jāpiesakās Bitwarden tīmekļa lietotnē.</string>
     <string name="step_2_of_3">2. solis no 3</string>
-    <string name="log_in_to_bitwarden">Jāpiesakās Bitwarden</string>
+    <string name="log_in_to_bitwarden">Jāpiesakās YoloVault</string>
     <string name="step_3_of_3">3. solis no 3</string>
-    <string name="import_logins_to_bitwarden">Jāievieto pieteikšanās vienumi Bitwarden</string>
+    <string name="import_logins_to_bitwarden">Jāievieto pieteikšanās vienumi YoloVault</string>
     <string name="in_the_bitwarden_navigation_find_the_tools_option_and_select_import_data">Bitwarden izvēlnē jāatrod \"Rīki\" un jāatlasa \"Ievietot datus\".</string>
     <string name="fill_out_the_form_and_import_your_saved_password_file">Jāaizpilda veidlapa un jāievieto saglabātā paroļu datne.</string>
     <string name="for_your_security_be_sure_to_delete_your_saved_password_file">Drošības dēļ jānodrošina, ka paroļu datne tiek izdzēsta.</string>
@@ -909,7 +909,7 @@ Do you want to switch to this account?</string>
         <item quantity="other">%d paziņojumi</item>
     </plurals>
     <string name="log_in_quickly_and_easily_across_devices">Ātra un viegla pieteikšanās dažādās ierīcēs</string>
-    <string name="bitwarden_can_notify_you_each_time_you_receive_a_new_login_request_from_another_device">Bitwarden var paziņot par katru reizi, kad tiek saņemts jauns pieteikšanās pieprasījums no citas ierīces.</string>
+    <string name="bitwarden_can_notify_you_each_time_you_receive_a_new_login_request_from_another_device">YoloVault var paziņot par katru reizi, kad tiek saņemts jauns pieteikšanās pieprasījums no citas ierīces.</string>
     <string name="skip_for_now">Pagaidām izlaist</string>
     <string name="done_text">Darīts</string>
     <string name="page_number_x_of_y">%1$s. no %2$s</string>
@@ -961,7 +961,7 @@ Do you want to switch to this account?</string>
     <string name="coachmark_5_of_6">5 NO 6</string>
     <string name="coachmark_6_of_6">6 NO 6</string>
     <string name="use_these_options_to_adjust_your_password_to_your_account_requirements">Šīs iespējas ir izmantojamas, lai pielāgotu savas paroles atbilstību konta tīmekļvietnes prasībām.</string>
-    <string name="after_you_save_your_new_password_to_bitwarden_don_t_forget_to_update_it_on_your_account_website">Pēc savas jaunās paroles saglabāšanas Bitwarden nevajadzētu aizmirst par tās atjaunināšanu sava konta tīmekļvietnē.</string>
+    <string name="after_you_save_your_new_password_to_bitwarden_don_t_forget_to_update_it_on_your_account_website">Pēc savas jaunās paroles saglabāšanas YoloVault nevajadzētu aizmirst par tās atjaunināšanu sava konta tīmekļvietnē.</string>
     <string name="verify_your_identity">Apliecināt savu identitāti</string>
     <string name="error_loading_certificate">Kļūda sertifikāta ielādēšanā</string>
     <string name="certificate_alias">Sertifikāta aizstājvārds</string>
@@ -972,7 +972,7 @@ Do you want to switch to this account?</string>
     <string name="unsupported_certificate_type">Neatbalstīts sertifikāta veids</string>
     <string name="certificate_password_incorrect">Nepareiza sertifikāta parole</string>
     <string name="invalid_certificate_chain">Nederīga sertifikātu ķēde</string>
-    <string name="system_certificates_are_not_as_secure_as_importing_certificates_to_bitwarden">Sistēmas sertifikāta izmantošana ir mazāk droša kā sertifikāta glabāšana ar Bitwarden. Turpinot tiks attēlots pieejamo sistēmas sertifikātu saraksts, ja kāds jau ir uzstādīts.</string>
+    <string name="system_certificates_are_not_as_secure_as_importing_certificates_to_bitwarden">Sistēmas sertifikāta izmantošana ir mazāk droša kā sertifikāta glabāšana ar YoloVault. Turpinot tiks attēlots pieejamo sistēmas sertifikātu saraksts, ja kāds jau ir uzstādīts.</string>
     <string name="link">Saite</string>
     <string name="passkey_operation_failed_because_host_url_is_not_present_in_request">Darbība ar piekļuves atslēgu neizdevās, jo pieprasījumā nav pieejams saimniekdatora URL.</string>
     <string name="passkey_operation_failed_because_app_signature_is_invalid">Darbība ar piekļuves atslēgu neizdevās, jo lietotnes paraksts ir nederīgs.</string>
@@ -1009,7 +1009,7 @@ Do you want to switch to this account?</string>
     <string name="experiencing_an_issue">Ir kādas nebūšanas?</string>
     <string name="enable_temporary_logging_to_collect_and_inspect_logs_locally">Iespējot pagaidu žurnalēšanu, lai vietēji savāktu un izpētītu žurnālus. Kad iespējota, var tik žurnalēti lietotnes stāvokļi un tīkla izsaukumi, nekad jūtīga glabātavas informācija.</string>
     <string name="to_get_started_set_a_logging_duration">Lai uzsāktu, jāiestata žunalēšanas ilgums. Žurnalēšana automātiski izslēsies pēc šī laika posma, dodot laiku tvert darbības, kamēr tiek atkārtotas jebkādas nebūšanas.</string>
-    <string name="logs_will_be_automatically_deleted_after_30_days">Žurnāli tiks automātiski izdzēsti pēc 30 dienām. Bitwarden var piekļūt žurnālu datiem tikai tad, kad tos kopīgo.</string>
+    <string name="logs_will_be_automatically_deleted_after_30_days">Žurnāli tiks automātiski izdzēsti pēc 30 dienām. YoloVault var piekļūt žurnālu datiem tikai tad, kad tos kopīgo.</string>
     <string name="for_details_on_what_is_and_isnt_logged">Lai uzzinātu vairāk par to, kas tiek un netiek žurnalēts, jāapmeklē\n<annotation link="helpCenter">Bitwarden palīdzības centrs</annotation>.</string>
     <string name="logging_duration">Žurnalēšanas ilgums</string>
     <string name="flight_recorder_one_hour">1 stunda</string>
@@ -1041,7 +1041,7 @@ Do you want to switch to this account?</string>
     <string name="unable_to_read_certificate">Nav iespējams nolasīt sertifikātu.</string>
     <string name="cannot_delete_your_account">Nevar izdzēst Tavu kontu</string>
     <string name="cannot_delete_your_account_explanation">Šo darbību nevar pabeigt, jo konts pieder apvienībai. Jāsazinās ar savas apvienības pārvaldītāju, lai noskaidrotu vairāk.</string>
-    <string name="this_account_will_soon_be_deleted_log_in_at_x_to_continue_using_bitwarden">Šis konts drīzumā tiks izdzēsts. Jāpiesakās %1$s, lai turpinātu izmantot Bitwarden.</string>
+    <string name="this_account_will_soon_be_deleted_log_in_at_x_to_continue_using_bitwarden">Šis konts drīzumā tiks izdzēsts. Jāpiesakās %1$s, lai turpinātu izmantot YoloVault.</string>
     <string name="view_file_send">Apskatīt datnes Send</string>
     <string name="view_text_send">Apskatīt teksta Send</string>
     <string name="delete_send">Izdzēst Send</string>
@@ -1052,13 +1052,13 @@ Do you want to switch to this account?</string>
     <string name="passkey_operation_failed_because_browser_x_is_not_trusted">Darbība ar piekļuves atslēgu neizdevās, jo pārlūks (%1$s) nav atpazīts. Jāatlasa “Uzticēties”, lai pievienotu %1$s vietēji uzticamām lietotnēm.</string>
     <string name="passkey_operation_failed_because_the_browser_is_not_trusted">Darbība ar piekļuves atslēgu neizdevās, jo pārlūks nav uzticams.</string>
     <string name="trust">Uzticēties</string>
-    <string name="trusted_by_you_learn_more">Šīs ir lietotnes vai pārlūki, kam Bitwarden pēc noklusējuma neuzticas, bet TU uzticies, lai veiktu darbības ar piekļuves atslēgām.</string>
-    <string name="trusted_by_community_learn_more">Šīs ir lietotnes, kas nav iekļautas Google Play veikalā, bet Bitwarden uzticas, lai veiktu darbības ar piekļuves atslēgām pēc tam, kad kopienas dalībnieki ir izmantojuši šīs lieotnes un ir ziņojuši, ka tās ir drošas.</string>
+    <string name="trusted_by_you_learn_more">Šīs ir lietotnes vai pārlūki, kam YoloVault pēc noklusējuma neuzticas, bet TU uzticies, lai veiktu darbības ar piekļuves atslēgām.</string>
+    <string name="trusted_by_community_learn_more">Šīs ir lietotnes, kas nav iekļautas Google Play veikalā, bet YoloVault uzticas, lai veiktu darbības ar piekļuves atslēgām pēc tam, kad kopienas dalībnieki ir izmantojuši šīs lieotnes un ir ziņojuši, ka tās ir drošas.</string>
     <string name="trusted_by_google_learn_more">Šīs ir lietotnes, kuras Google atzīst par drošām un kuras ir pieejamas Google Play veikalā.</string>
     <string name="trusted_by_you">Tu uzticies</string>
     <string name="trusted_by_the_community">Kopiena uzticas</string>
     <string name="trusted_by_google">Google uzticas</string>
-    <string name="privileged_apps_description">Lai aizsargātu lietotājus no pikšķerēšanas mēģinājumiem, pēc noklusējuma Bitwarden pabeidz darbības ar piekļuves atslēgām tikai pārlūkos, kuriem uzticas Google vai Bitwarden kopiena.</string>
+    <string name="privileged_apps_description">Lai aizsargātu lietotājus no pikšķerēšanas mēģinājumiem, pēc noklusējuma YoloVault pabeidz darbības ar piekļuves atslēgām tikai pārlūkos, kuriem uzticas Google vai YoloVault kopiena.</string>
     <string name="about_privileged_applications">Par priviliģētajām lietotnēm</string>
     <string name="learn_more_about_privileged_apps">Uzzināt vairāk par priviliģētajām lietotnēm</string>
     <string name="privileged_apps">Priviliģētās lietotnes</string>
@@ -1123,7 +1123,7 @@ Do you want to switch to this account?</string>
     <string name="data_backup_title">Datu rezerves kopēšana</string>
     <string name="data_backup_message">Bitwarden autentificētāja dati tiek dublēti, un tos var atjaunot no ik pēc laika paredzētajām ierīces rezerves kopēšanām.</string>
     <string name="import_2fas_password_protected_not_supported">Ievietošana no 2FAS ar paroli aizsargātām datnēm netiek nodrošināta. Jāmēģina vēlreiz ar izgūto datni, kas nav aizsargāts ar paroli.</string>
-    <string name="import_bitwarden_unsupported_format">Bitwarden CSV datņu ievietošana netiek nodrošināta. Jāmēģina vēlreiz ar izgūtu JSON datni.</string>
+    <string name="import_bitwarden_unsupported_format">YoloVault CSV datņu ievietošana netiek nodrošināta. Jāmēģina vēlreiz ar izgūtu JSON datni.</string>
     <string name="download_bitwarden_card_title">Lejupielādēt Bitwarden lietotni</string>
     <string name="download_bitwarden_card_message">Glabā visus savus pieteikšanās datus un vienādo apliecināšanas kodus tieši ar autentificētāja lietotni!</string>
     <string name="download_now">Lejupielādēt tagad</string>
@@ -1154,11 +1154,11 @@ Do you want to switch to this account?</string>
     <string name="get_help">Saņemt palīdzību</string>
     <string name="error_cannot_decrypt">[kļūda: nevar atšifrēt]</string>
     <string name="copy_error_report">Ievietot kļūdas ziņojumu starpliktuvē</string>
-    <string name="bitwarden_could_not_decrypt_this_vault_item_description_long">Bitwarden nevarēja atšifrēt šo glabātavas vienumu. Šī kļūda jāievieto starpliktuvē un jākopīgo ar klientu atbalstu, lai izvairītos no papildu datu zudumiem.</string>
+    <string name="bitwarden_could_not_decrypt_this_vault_item_description_long">YoloVault nevarēja atšifrēt šo glabātavas vienumu. Šī kļūda jāievieto starpliktuvē un jākopīgo ar klientu atbalstu, lai izvairītos no papildu datu zudumiem.</string>
     <plurals name="bitwarden_could_not_decrypt_x_vault_item_copy_and_share_description_long">
-        <item quantity="zero">Bitwarden nevarēja atšifrēt %1$d glabātavas vienumus. Kopējiet un kopīgojiet šo kļūdas ziņojumu ar klientu atbalsta dienestu, lai izvairītos no papildu datu zudumiem.</item>
-        <item quantity="one">Bitwarden nevarēja atšifrēt %1$d glabātavas vienumu. Kopējiet un kopīgojiet šo kļūdas ziņojumu ar klientu atbalsta dienestu, lai izvairītos no papildu datu zudumiem.</item>
-        <item quantity="other">Bitwarden nevarēja atšifrēt %1$d glabātavas vienumus. Kopējiet un kopīgojiet šo kļūdas ziņojumu ar klientu atbalsta dienestu, lai izvairītos no papildu datu zudumiem.</item>
+        <item quantity="zero">YoloVault nevarēja atšifrēt %1$d glabātavas vienumus. Kopējiet un kopīgojiet šo kļūdas ziņojumu ar klientu atbalsta dienestu, lai izvairītos no papildu datu zudumiem.</item>
+        <item quantity="one">YoloVault nevarēja atšifrēt %1$d glabātavas vienumu. Kopējiet un kopīgojiet šo kļūdas ziņojumu ar klientu atbalsta dienestu, lai izvairītos no papildu datu zudumiem.</item>
+        <item quantity="other">YoloVault nevarēja atšifrēt %1$d glabātavas vienumus. Kopējiet un kopīgojiet šo kļūdas ziņojumu ar klientu atbalsta dienestu, lai izvairītos no papildu datu zudumiem.</item>
     </plurals>
     <string name="select_a_card_for_x">Atlasīt karti %s</string>
     <string name="choose_an_identity">Choose an identity</string>
@@ -1166,8 +1166,8 @@ Do you want to switch to this account?</string>
     <string name="keep_your_credential_secure">Turi savus pieteikšanās datus drošībā</string>
     <string name="learn_more_about_how_to_keep_credentirals_secure">Uzzini vairāk par to, kā turēt pieteikšanās datus drošībā, kad izmanto “%1$s”!</string>
     <string name="are_you_sure_you_want_to_use">Vai tiešām izmantot “%1$s”?</string>
-    <string name="default_uri_match_detection_description_advanced_options_incorrectly">URI atbilstības noteikšana nosaka, kā Bitwarden atrod automātiskās aizpildes ieteikumus.\n<annotation emphasis="bold">Uzmanību:</annotation> “Regulārā izteiksme” ir lietpratējiem paredzēta iespēja ar paaugstinātu pieteikšanās datu atkāšanas bīstamību, ja tā tiek izmantota nepareizi.</string>
-    <string name="default_uri_match_detection_description_advanced_options">URI atbilstības noteikšana nosaka, kā Bitwarden atrod automātiskās aizpildes ieteikumus.\n<annotation emphasis="bold">Uzmanību:</annotation> “Sākas” ir lietpratējiem paredzēta iespēja ar paaugstinātu pieteikšanās datu atkāšanas bīstamību.</string>
+    <string name="default_uri_match_detection_description_advanced_options_incorrectly">URI atbilstības noteikšana nosaka, kā YoloVault atrod automātiskās aizpildes ieteikumus.\n<annotation emphasis="bold">Uzmanību:</annotation> “Regulārā izteiksme” ir lietpratējiem paredzēta iespēja ar paaugstinātu pieteikšanās datu atkāšanas bīstamību, ja tā tiek izmantota nepareizi.</string>
+    <string name="default_uri_match_detection_description_advanced_options">URI atbilstības noteikšana nosaka, kā YoloVault atrod automātiskās aizpildes ieteikumus.\n<annotation emphasis="bold">Uzmanību:</annotation> “Sākas” ir lietpratējiem paredzēta iespēja ar paaugstinātu pieteikšanās datu atkāšanas bīstamību.</string>
     <string name="advanced_option_with_increased_risk_of_exposing_credentials">“Sākas ar” ir lietpratējiem paredzēta iespēja ar paaugstinātu piekļuves datu atklāšanas bīstamību.</string>
     <string name="advanced_option_increased_risk_exposing_credentials_used_incorrectly">“Regulārā izteiksme” ir lietpratējiem paredzēta iespēja ar paaugstinātu piekļuves datu atklāšanas bīstamību.</string>
     <string name="later">Vēlāk</string>
@@ -1193,17 +1193,17 @@ Do you want to switch to this account?</string>
         <item quantity="other">Glabātavā tika ievietoti %1$d vienumi.</item>
     </plurals>
     <string name="enable_browser_autofill_to_keep_filling_passwords">Jāiespējo pārlūka automātiskā aizpilde, lai turpinātu aizpildīt paroles</string>
-    <string name="your_browser_recently_updated_how_autofill_works_singular">Tavs pārlūks nesen ir atjaunināts, un tas atspējoja Bitwarden automātisko aizpildi. Lai turpinātu paroļu aizpildīšanu ar Bitwarden, pārlūka automātiskās aizpildes iestatījumos jāiespējo automātiskā aizpilde.</string>
+    <string name="your_browser_recently_updated_how_autofill_works_singular">Tavs pārlūks nesen ir atjaunināts, un tas atspējoja YoloVault automātisko aizpildi. Lai turpinātu paroļu aizpildīšanu ar YoloVault, pārlūka automātiskās aizpildes iestatījumos jāiespējo automātiskā aizpilde.</string>
     <string name="not_now">Ne tagad</string>
     <string name="import_from_bitwarden">Ievietot no Bitwarden</string>
     <string name="select_account">Atlasīt kontu</string>
     <string name="no_accounts_available">Nav pieejams neviens konts</string>
-    <string name="you_dont_have_any_accounts_you_can_import_from">Nav nevina konta, no kura ievietot. Apvienības drošības pamatnostādne var ierobežot vienumu ievietošanu citās lietotnēs no Bitwarden.</string>
+    <string name="you_dont_have_any_accounts_you_can_import_from">Nav nevina konta, no kura ievietot. Apvienības drošības pamatnostādne var ierobežot vienumu ievietošanu citās lietotnēs no YoloVault.</string>
     <string name="import_restricted_unable_to_import_credit_cards">Ievietošana ierobežota, no šī konta nav iespējams ievietot kartes.</string>
     <string name="verify_your_master_password">Apliecini savu galveno paroli</string>
     <string name="having_trouble_with_autofill">Ir nebūšanas ar automātisko aizpildi?</string>
     <string name="access_help_and_troubleshooting_documentation_here">Šeit var piekļūt palīdzībai un nepilnību novēršanas dokumentācijai</string>
-    <string name="import_passwords_passkeys_and_other_item_types_from_your_vault">Ievieto paroles, piekļuves atslēgas un citus vienumu veidus no savas Bitwarden glabātavas!</string>
+    <string name="import_passwords_passkeys_and_other_item_types_from_your_vault">Ievieto paroles, piekļuves atslēgas un citus vienumu veidus no savas YoloVault glabātavas!</string>
     <string name="items_to_import">Ievietojamie vienumi</string>
     <string name="exporting_items">Izgūst vienumus…</string>
     <string name="passwords">Paroles</string>
@@ -1292,7 +1292,7 @@ Do you want to switch to this account?</string>
     <string name="trusted">Uzticams</string>
     <string name="preview_not_available_for_files">Priekšskatījums nav pieejams %1$s datnēm. To joprojām var lejupielādēt, lai apskatītu savā ierīcē.</string>
     <string name="this_file_is_too_large_to_preview">Šī ir pārāk liela priekšskatīšanai. To joprojām var lejupielādēt, lai apskatītu savā ierīcē.</string>
-    <string name="bitwarden_could_not_decrypt_this_file_so_the_preview_cannot_be_displayed">Bitwarden nevarēja atšifrēt šo datni, tāpēc priekšskatījumu nevar parādīt.</string>
+    <string name="bitwarden_could_not_decrypt_this_file_so_the_preview_cannot_be_displayed">YoloVault nevarēja atšifrēt šo datni, tāpēc priekšskatījumu nevar parādīt.</string>
     <string name="preview_unavailable_for_this_file">Priekšskatījums nav pieejams šai datnei. To joprojām var lejupielādēt, lai apskatītu savā ierīcē.</string>
     <string name="preview_unavailable">Priekšskatījums nav pieejams</string>
     <string name="download_attachment">Lejupielādēt pielikumu</string>
@@ -1446,15 +1446,15 @@ Do you want to switch to this account?</string>
     <string name="use_this_username">Use this username</string>
     <string name="create_login">Create login</string>
     <string name="keep_unlocking_with_biometrics">Keep unlocking with biometrics</string>
-    <string name="confirm_your_biometrics_again_to_keep_using_them">Confirm your biometrics again to keep using them to unlock Bitwarden.</string>
+    <string name="confirm_your_biometrics_again_to_keep_using_them">Confirm your biometrics again to keep using them to unlock YoloVault.</string>
     <string name="turn_off">Turn off</string>
     <string name="turn_off_biometric_question">Turn off biometrics?</string>
     <string name="unlocking_will_require_your_master_password">Unlocking will require your master password. You can turn biometrics back on in Settings.</string>
     <string name="set_up_autofill">Iestatīt automātisko aizpildi</string>
-    <string name="bitwarden_can_suggest_your_passwords_and_other_credentials">Bitwarden var ieteikt paroles un citus pieteikšanās datus, kad piesakies lietotnēs un tīmekļvietnēs.</string>
+    <string name="bitwarden_can_suggest_your_passwords_and_other_credentials">YoloVault var ieteikt paroles un citus pieteikšanās datus, kad piesakies lietotnēs un tīmekļvietnēs.</string>
     <string name="dont_remind_me_again">Don’t remind me again</string>
     <string name="turn_on_autofill_in_x">Turn on autofill in %1$s</string>
-    <string name="x_needs_one_more_setting_before_bitwarden_can_fill_your_passwords">%1$s needs one more setting before Bitwarden can fill your passwords.</string>
+    <string name="x_needs_one_more_setting_before_bitwarden_can_fill_your_passwords">%1$s needs one more setting before YoloVault can fill your passwords.</string>
     <string name="turn_on_in_x">Turn on in %1$s</string>
     <string name="having_trouble_get_help">Having trouble? Get help</string>
     <string name="text_to_share_required">Text to share (required)</string>

@@ -75,9 +75,9 @@
     <string name="yes">Taip</string>
     <string name="account">Paskyra</string>
     <string name="account_created_success">Jūsų nauja paskyra sukurta!</string>
-    <string name="set_bitwarden_as_passkey_manager_description">Nustatykite „Bitwarden“ kaip prieigos raktų teikėją įrenginio nustatymuose.</string>
+    <string name="set_bitwarden_as_passkey_manager_description">Nustatykite „YoloVault“ kaip prieigos raktų teikėją įrenginio nustatymuose.</string>
     <string name="avoid_ambiguous_characters">Vengti dviprasmiškų simbolių</string>
-    <string name="bitwarden_autofill_service">„Bitwarden“ automatinio užpildymo paslauga</string>
+    <string name="bitwarden_autofill_service">„YoloVault“ automatinio užpildymo paslauga</string>
     <string name="change_master_password">Keisti pagrindinį slaptažodį</string>
     <string name="close">Uždaryti</string>
     <string name="close_app">Uždaryti programą</string>
@@ -108,7 +108,7 @@
     <string name="vault_timeout_log_out_confirmation_title">Nustatyti sesijos pabaigos veiksmą į „Atsijungti“?</string>
     <string name="vault_timeout_log_out_confirmation_message">Pasibaigus laikui, būsite atjungti. Norėdami vėl prisijungti ir pasiekti savo saugyklą, turėsite būti prisijungę prie interneto. Jūsų nustatymai ir PIN kodas, išsaugoti šiame įrenginyje, nepasikeis.</string>
     <string name="logging_in">Prisijungiama…</string>
-    <string name="login_to_bitwarden">Prisijungti prie „Bitwarden“</string>
+    <string name="login_to_bitwarden">Prisijungti prie „YoloVault“</string>
     <string name="master_password_confirmation_val_message">Slaptažodžio patvirtinimas neteisingas.</string>
     <string name="master_password_description">Pagrindinis slaptažodis yra slaptažodis, kurį naudojate norėdami pasiekti savo saugyklą. Labai svarbu nepamiršti pagrindinio slaptažodžio. Negalėsite atkurti slaptažodį, jei jį pamiršote.</string>
     <string name="master_password_hint">Pagrindinio slaptažodžio užuomina (neprivaloma)</string>
@@ -178,7 +178,7 @@
     <string name="no_items_for_vault">Jūsų saugykloje nėra elementų, atitinkančių „%1$s“</string>
     <string name="search_for_a_login_or_add_a_new_login">Ieškoti prisijungimo arba pridėti naują prisijungimą</string>
     <string name="disabled">Išjungta</string>
-    <string name="bitwarden_autofill_service_alert2">Lengviausias būdas pridėti naujus prisijungimus prie saugyklos yra naudojant „Bitwarden“ automatinio pildymo paslaugą. Daugiau apie „Bitwarden“ automatinio pildymo paslaugos naudojimą sužinokite eidami į ekraną „Nustatymai“.</string>
+    <string name="bitwarden_autofill_service_alert2">Lengviausias būdas pridėti naujus prisijungimus prie saugyklos yra naudojant „YoloVault“ automatinio pildymo paslaugą. Daugiau apie „YoloVault“ automatinio pildymo paslaugos naudojimą sužinokite eidami į ekraną „Nustatymai“.</string>
     <string name="autofill_noun">Automatinis pildymas</string>
     <string name="autofill_verb">Pildyti automatiškai</string>
     <string name="autofill_or_view">Ar norite automatiškai užpildyti ar peržiūrėti šį elementą?</string>
@@ -299,7 +299,7 @@ Nuskaitymas vyks automatiškai.</string>
     <string name="no_items_folder">Šiame aplanke elementų nėra.</string>
     <string name="no_items_trash">Šiukšliadėžėje elementų nėra.</string>
     <string name="autofill_accessibility_summary">Padėti pildyti vartotojo vardo ir slaptažodžio laukus kitose programose ir internete.</string>
-    <string name="autofill_service_description">„Bitwarden“ automatinio pildymo paslauga naudoja „Android“ automatinio pildymo sistemą, kad padėtų užpildyti prisijungimo informaciją į kitas jūsų įrenginio programas.</string>
+    <string name="autofill_service_description">„YoloVault“ automatinio pildymo paslauga naudoja „Android“ automatinio pildymo sistemą, kad padėtų užpildyti prisijungimo informaciją į kitas jūsų įrenginio programas.</string>
     <string name="we_were_unable_to_automatically_open_the_autofill_settings">We were unable to automatically open the Android autofill settings menu for you. You can navigate to the autofill settings menu manually from Android Settings.</string>
     <string name="custom_field_name">Pasirinktinio lauko pavadinimas</string>
     <string name="field_type_boolean">Dvejetainiai veiksmai</string>
@@ -376,7 +376,7 @@ Nuskaitymas vyks automatiškai.</string>
     <string name="pin">PIN</string>
     <string name="unlock">Atrakinti</string>
     <string name="thirty_minutes">30 minučių</string>
-    <string name="set_pin_description">Nustatykite savo PIN kodą, kad atrakintumėte „Bitwarden“. Jūsų PIN nustatymai bus nustatyti iš naujo, jei kada nors visiškai atsijungsite nuo programos.</string>
+    <string name="set_pin_description">Nustatykite savo PIN kodą, kad atrakintumėte „YoloVault“. Jūsų PIN nustatymai bus nustatyti iš naujo, jei kada nors visiškai atsijungsite nuo programos.</string>
     <string name="logged_in_as_on">Prisijungęs kaip %1$s %2$s.</string>
     <string name="vault_locked_master_password">Jūsų saugykla užrakinta. Norėdami tęsti, patikrinkite pagrindinį slaptažodį.</string>
     <string name="vault_locked_pin">Jūsų saugykla užrakinta. Norėdami tęsti, patikrinkite pagrindinį slaptažodį.</string>
@@ -390,7 +390,7 @@ Nuskaitymas vyks automatiškai.</string>
     <string name="clear_clipboard">Išvalyti iškarpinę</string>
     <string name="clear_clipboard_description">Automatiškai išvalyti nukopijuotas reikšmes iškarpinėje.</string>
     <string name="default_uri_match_detection">Numatytasis URI atitikties aptikimas</string>
-    <string name="default_uri_match_detection_description">URI atitikimo aptikimas valdo, kaip „Bitwarden“ atpažįsta automatinio užpildymo pasiūlymus.</string>
+    <string name="default_uri_match_detection_description">URI atitikimo aptikimas valdo, kaip „YoloVault“ atpažįsta automatinio užpildymo pasiūlymus.</string>
     <string name="theme">Tema</string>
     <string name="theme_description">Pakeisti programos spalvų temą</string>
     <string name="copy_notes">Kopijuoti pastabas</string>
@@ -426,7 +426,7 @@ Nuskaitymas vyks automatiškai.</string>
     <string name="password_generator_policy_in_effect">Viena ar daugiau organizacijos strategijų turi įtakos jūsų generatoriaus nustatymams</string>
     <string name="unable_to_save_attachment">Išsaugant šį priedą kilo problema. Jei problema išlieka, galite ją išsaugoti žiniatinklio saugykloje.</string>
     <string name="save_attachment_success">Priedas sėkmingai išsaugotas</string>
-    <string name="autofill_tile_accessibility_required">Norėdami naudoti automatinio pildymo plytelę, įjunkite „Automatinio pildymo prieinamumo paslaugą“ iš „Bitwarden“ nustatymų.</string>
+    <string name="autofill_tile_accessibility_required">Norėdami naudoti automatinio pildymo plytelę, įjunkite „Automatinio pildymo prieinamumo paslaugą“ iš „YoloVault“ nustatymų.</string>
     <string name="autofill_tile_uri_not_found">Slaptažodžio laukų neaptikta</string>
     <string name="soft_deleting">Perkeliama į šiukšlinę…</string>
     <string name="item_soft_deleted">Elementas išsiųstas į šiukšliadėžę.</string>
@@ -643,9 +643,9 @@ pasirinkite Pridėti TOTP, kad raktas būtų saugiai išsaugotas</string>
     <string name="catch_all_email_description">Naudokite savo domeno sukonfigūruotą bendrąjį pašto dėžutę.</string>
     <string name="forwarded_email_description">Sukurkite elektroninio pašto slapyvardį naudodami išorinę persiuntimo paslaugą.</string>
     <string name="accessibility_service_disclosure">Prieinamumo paslaugos atskleidimas</string>
-    <string name="accessibility_disclosure_text">„Bitwarden“ naudoja pritaikymo neįgaliesiems paslaugą, kad ieškotų prisijungimo laukų programose ir svetainėse, tada nustato atitinkamus lauko ID, kad būtų įvestas vartotojo vardas ir slaptažodis, kai randama programos ar svetainės atitiktis. Mes nesaugome jokios informacijos, kurią mums teikia paslauga, ir nesistengiame valdyti jokių ekrano elementų, išskyrus teksto įvedimo kredencialus.</string>
-    <string name="accessibility_disclosure_start_up_text_1">Šis pranešimas yra būtinas prieš „Bitwarden“ siūlant automatinį pildymą, pagrįstą prieinamumu.</string>
-    <string name="accessibility_disclosure_start_up_text_2">„Bitwarden“ siūlo pasirenkamą automatinio pildymo metodą, kuris naudoja „Android“ prieinamumo paslaugą prisijungimo laukams aptikti. Jei jį įjungsite, „Bitwarden“ nustatys atitinkamus laukus ir, radęs atitikmenį, užpildys jūsų prisijungimo duomenis.</string>
+    <string name="accessibility_disclosure_text">„YoloVault“ naudoja pritaikymo neįgaliesiems paslaugą, kad ieškotų prisijungimo laukų programose ir svetainėse, tada nustato atitinkamus lauko ID, kad būtų įvestas vartotojo vardas ir slaptažodis, kai randama programos ar svetainės atitiktis. Mes nesaugome jokios informacijos, kurią mums teikia paslauga, ir nesistengiame valdyti jokių ekrano elementų, išskyrus teksto įvedimo kredencialus.</string>
+    <string name="accessibility_disclosure_start_up_text_1">Šis pranešimas yra būtinas prieš „YoloVault“ siūlant automatinį pildymą, pagrįstą prieinamumu.</string>
+    <string name="accessibility_disclosure_start_up_text_2">„YoloVault“ siūlo pasirenkamą automatinio pildymo metodą, kuris naudoja „Android“ prieinamumo paslaugą prisijungimo laukams aptikti. Jei jį įjungsite, „YoloVault“ nustatys atitinkamus laukus ir, radęs atitikmenį, užpildys jūsų prisijungimo duomenis.</string>
     <string name="accessibility_disclosure_start_up_text_3">Nekeičiame jokios informacijos apie tai, kas rodoma ekrane, kai naudojate prieinamumo paslaugą, ir nekontroliuojame jokių ekrano elementų, išskyrus prisijungimo duomenų įvedimą.</string>
     <string name="i_understand">Suprantu</string>
     <string name="accept">Priimti</string>
@@ -654,7 +654,7 @@ pasirinkite Pridėti TOTP, kad raktas būtų saugiai išsaugotas</string>
     <string name="access_attempt_from_x_do_you_want_to_switch_to_this_account">Access attempt from:
 %1$s
 Do you want to switch to this account?</string>
-    <string name="new_to_bitwarden">Naujas „Bitwarden“?</string>
+    <string name="new_to_bitwarden">Naujas „YoloVault“?</string>
     <string name="get_master_passwordword_hint">Gauti pagrindinio slaptažodžio užuominą</string>
     <string name="logging_in_as_x_on_y">Prisijungiama kaip %1$s įrenginyje %2$s</string>
     <string name="not_you">Ne jūs?</string>
@@ -724,8 +724,8 @@ Do you want to switch to this account?</string>
     <string name="session_timeout">Sesijos laikas</string>
     <string name="session_timeout_action">Sesijos pabaigos veiksmas</string>
     <string name="account_fingerprint_phrase">Paskyros piršto atspaudo frazė</string>
-    <string name="passkey_management_explanation_long">Naudokite „Bitwarden“, kad išsaugotumėte naujus prieigos raktus ir prisijungtumėte naudodami saugykloje saugomus prieigos raktus.</string>
-    <string name="autofill_services_explanation_long">Leiskite „Bitwarden“ naudoti jūsų išsaugotą prisijungimo informaciją, kad prisijungtumėte prie kitų įrenginio programų.</string>
+    <string name="passkey_management_explanation_long">Naudokite „YoloVault“, kad išsaugotumėte naujus prieigos raktus ir prisijungtumėte naudodami saugykloje saugomus prieigos raktus.</string>
+    <string name="autofill_services_explanation_long">Leiskite „YoloVault“ naudoti jūsų išsaugotą prisijungimo informaciją, kad prisijungtumėte prie kitų įrenginio programų.</string>
     <string name="use_inline_autofill_explanation_long">Pasirinkite, kaip jūsų automatinio pildymo pasiūlymai atrodys, kai prisijungsite prie kitų įrenginio programų.</string>
     <string name="additional_options">Papildomos parinktys</string>
     <string name="continue_to_web_app">Tęsti internetinėje programoje?</string>
@@ -733,12 +733,12 @@ Do you want to switch to this account?</string>
     <string name="continue_to_help_center">Tęsti pagalbos centre?</string>
     <string name="continue_to_privacy_policy">Tęsti privatumo politiką?</string>
     <string name="continue_to_device_settings">Tęsti įrenginio nustatymuose?</string>
-    <string name="two_step_login_description_long">Padidinkite savo paskyros saugumą, nustatydami dviejų veiksnių prisijungimą „Bitwarden“ internetinėje programoje.</string>
-    <string name="change_master_password_description_long">Savo pagrindinį slaptažodį galite pakeisti „Bitwarden“ internetinėje programoje.</string>
+    <string name="two_step_login_description_long">Padidinkite savo paskyros saugumą, nustatydami dviejų veiksnių prisijungimą „YoloVault“ internetinėje programoje.</string>
+    <string name="change_master_password_description_long">Savo pagrindinį slaptažodį galite pakeisti „YoloVault“ internetinėje programoje.</string>
     <string name="learn_more_about_how_to_use_bitwarden_on_the_help_center">Sužinokite daugiau apie tai, kaip naudoti „Bitwarden“ pagalbos centre.</string>
     <string name="privacy_policy_description_long">Peržiūrėkite mūsų privatumo politiką bitwarden.com.</string>
     <string name="explore_more_features_of_your_bitwarden_account_on_the_web_app">Naršykite daugiau „Bitwarden“ paskyros funkcijų internetinėje programoje.</string>
-    <string name="learn_about_organizations_description_long">„Bitwarden“ leidžia dalytis saugyklos elementais su kitais naudojant organizaciją. Daugiau sužinokite bitwarden.com svetainėje.</string>
+    <string name="learn_about_organizations_description_long">„YoloVault“ leidžia dalytis saugyklos elementais su kitais naudojant organizaciją. Daugiau sužinokite bitwarden.com svetainėje.</string>
     <string name="created_x">Sukurta %1$s</string>
     <string name="your_organization_requires_you_to_set_a_master_password">Jūsų organizacijos nuostatos reikalauja Jus nustatyti pagrindinį slaptažodį.</string>
     <string name="set_up_an_unlock_option_to_change_your_vault_timeout_action">Nustatykite atrakinimo būdą, kad pakeistumėte Jūsų saugyklos laiko limito veiksmą.</string>
@@ -748,8 +748,8 @@ Do you want to switch to this account?</string>
     <string name="duo_two_step_login_is_required_for_your_account">Tavo paskyrai reikalingas Duo dviejų veiksmų prisijungimas.</string>
     <string name="follow_the_steps_from_duo_to_finish_logging_in">Vykdykite „Duo“ nurodytus veiksmus, kad užbaigtumėte prisijungimą.</string>
     <string name="launch_duo">Paleisti „Duo“</string>
-    <string name="your_passkey_will_be_saved_to_your_bitwarden_vault_for_x">Jūsų prieigos raktas bus išsaugotas jūsų „Bitwarden“ saugykloje, skirtas %1$s</string>
-    <string name="your_password_will_be_saved_to_your_bitwarden_vault_for_x">Jūsų slaptažodis bus išsaugotas jūsų „Bitwarden“ saugykloje, skirtas %1$s</string>
+    <string name="your_passkey_will_be_saved_to_your_bitwarden_vault_for_x">Jūsų prieigos raktas bus išsaugotas jūsų „YoloVault“ saugykloje, skirtas %1$s</string>
+    <string name="your_password_will_be_saved_to_your_bitwarden_vault_for_x">Jūsų slaptažodis bus išsaugotas jūsų „YoloVault“ saugykloje, skirtas %1$s</string>
     <string name="passkeys_not_supported_for_this_app">Šiai programai prieigos raktai nepalaikomi</string>
     <string name="passkey_operation_failed_because_browser_is_not_privileged">Prieigos rakto operacija nepavyko, nes naršyklė neturi privilegijų</string>
     <string name="passkey_operation_failed_because_browser_signature_does_not_match">Prieigos rakto operacija nepavyko, nes naršyklės parašas neatitinka</string>
@@ -777,13 +777,13 @@ Do you want to switch to this account?</string>
     <string name="email_verified">Patvirtintas el. paštas</string>
     <string name="get_emails_from_bitwarden_for_announcements_advices_and_research_opportunities_unsubscribe_any_time">Gaukite el. laiškus iš „Bitwarden“ su pranešimais, patarimais ir galimybėmis dalyvauti tyrimuose. <annotation link="unsubscribe">Atsisakyti prenumeratos</annotation> galite bet kada.</string>
     <string name="security_prioritized">Saugumas, kaip prioritetas</string>
-    <string name="welcome_message_1">Išsaugokite prisijungimus, korteles ir tapatybes savo saugioje saugykloje. „Bitwarden“ naudoja nulinio žinojimo, galinio-galio šifravimą, kad apsaugotų tai, kas jums svarbu.</string>
+    <string name="welcome_message_1">Išsaugokite prisijungimus, korteles ir tapatybes savo saugioje saugykloje. „YoloVault“ naudoja nulinio žinojimo, galinio-galio šifravimą, kad apsaugotų tai, kas jums svarbu.</string>
     <string name="welcome_message_2">Nustatykite atrakinimą biometrija ir automatinį pildymą, kad galėtumėte prisijungti prie paskyrų neįvesdami nė vienos raidės.</string>
     <string name="quick_and_easy_login">Greitas ir paprastas prisijungimas</string>
     <string name="level_up_your_logins">Patobulinkite savo prisijungimus</string>
     <string name="welcome_message_3">Naudokite generatorių, kad sukurtumėte ir išsaugotumėte stiprius, unikalius slaptažodžius visoms savo paskyroms.</string>
     <string name="your_data_when_and_where_you_need_it">Jūsų duomenys, kada ir kur jų reikia</string>
-    <string name="welcome_message_4">Išsaugokite neribotą kiekį slaptažodžių neribotame įrenginių skaičiuje naudodami „Bitwarden“ mobiliąsias, naršyklės ir darbalaukio programas.</string>
+    <string name="welcome_message_4">Išsaugokite neribotą kiekį slaptažodžių neribotame įrenginių skaičiuje naudodami „YoloVault“ mobiliąsias, naršyklės ir darbalaukio programas.</string>
     <string name="remove_passkey">Pašalinti slaptaraktį</string>
     <string name="passkey_removed">Pašalintas slaptaraktis</string>
     <string name="what_makes_a_password_strong">Kas daro slaptažodį stiprų?</string>
@@ -814,8 +814,8 @@ Do you want to switch to this account?</string>
     <string name="select_the_link_in_the_email_to_verify_your_email_address_and_continue_creating_your_account">Spustelėkite nuorodą el. laiške, kad patvirtintumėte savo el. pašto adresą ir tęstumėte paskyros kūrimą.</string>
     <string name="change_email_address">Pakeisti el. pašto adresą</string>
     <string name="next">Kitas</string>
-    <string name="bitwarden_cannot_recover_a_lost_or_forgotten_master_password">„Bitwarden“ negali atkurti pamiršto ar prarasto pagrindinio slaptažodžio.</string>
-    <string name="bitwarden_cannot_reset_a_lost_or_forgotten_master_password">„Bitwarden“ negali atkurti pamiršto ar prarasto pagrindinio slaptažodžio.</string>
+    <string name="bitwarden_cannot_recover_a_lost_or_forgotten_master_password">„YoloVault“ negali atkurti pamiršto ar prarasto pagrindinio slaptažodžio.</string>
+    <string name="bitwarden_cannot_reset_a_lost_or_forgotten_master_password">„YoloVault“ negali atkurti pamiršto ar prarasto pagrindinio slaptažodžio.</string>
     <string name="choose_your_master_password">Pasirinkite savo pagrindinį slaptažodį</string>
     <string name="choose_a_unique_and_strong_password_to_keep_your_information_safe">Pasirinkite unikalų ir stiprų slaptažodį, kad jūsų informacija būtų saugi.</string>
     <plurals name="minimum_characters">
@@ -835,10 +835,10 @@ Do you want to switch to this account?</string>
     <string name="choose_autofill_using_another_service_in_your_browser">Choose ‘Autofill using another service’ in your browser</string>
     <string name="choose_autofill_using_another_service_in_your_browsers">Choose ‘Autofill using another service’ in your browsers</string>
     <string name="turn_on_browser_autofill_integration">Įjungti naršyklės automatinio pildymo integraciją</string>
-    <string name="browser_requires_special_permissions_for_bitwarden_singular">Naudojate naršyklę, kuriai reikalingi specialūs leidimai, kad „Bitwarden“ galėtų automatiškai užpildyti jūsų slaptažodžius.</string>
-    <string name="browser_requires_special_permissions_for_bitwarden_plural">Naudojate naršykles, kurioms reikalingi specialūs leidimai, kad „Bitwarden“ galėtų automatiškai užpildyti jūsų slaptažodžius.</string>
-    <string name="youre_using_a_browser_that_requires_special_permissions_singular">Naudojate naršyklę, kuriai reikalingi specialūs leidimai, kad „Bitwarden“ galėtų automatiškai užpildyti jūsų slaptažodžius. Žemiau įjunkite norimą automatinio pildymo integraciją.</string>
-    <string name="youre_using_browsers_that_require_special_permissions_plural">You’re using browsers that require special permissions for Bitwarden to autofill your passwords. Enable your preferred autofill integration below.</string>
+    <string name="browser_requires_special_permissions_for_bitwarden_singular">Naudojate naršyklę, kuriai reikalingi specialūs leidimai, kad „YoloVault“ galėtų automatiškai užpildyti jūsų slaptažodžius.</string>
+    <string name="browser_requires_special_permissions_for_bitwarden_plural">Naudojate naršykles, kurioms reikalingi specialūs leidimai, kad „YoloVault“ galėtų automatiškai užpildyti jūsų slaptažodžius.</string>
+    <string name="youre_using_a_browser_that_requires_special_permissions_singular">Naudojate naršyklę, kuriai reikalingi specialūs leidimai, kad „YoloVault“ galėtų automatiškai užpildyti jūsų slaptažodžius. Žemiau įjunkite norimą automatinio pildymo integraciją.</string>
+    <string name="youre_using_browsers_that_require_special_permissions_plural">You’re using browsers that require special permissions for YoloVault to autofill your passwords. Enable your preferred autofill integration below.</string>
     <string name="use_autofill_to_log_into_your_accounts">Naudokite automatinį pildymą, kad vienu bakstelėjimu prisijungtumėte prie savo paskyrų.</string>
     <string name="turn_on_later">Įjungti vėliau</string>
     <string name="turn_on_autofill_later">Įjungti automatinį pildymą vėliau?</string>
@@ -863,7 +863,7 @@ Do you want to switch to this account?</string>
     <string name="do_you_have_a_computer_available">Ar turite prieinamą kompiuterį?</string>
     <string name="the_following_instructions_will_guide_you_through_importing_logins">Toliau pateiktos instrukcijos padės jums importuoti prisijungimus iš jūsų stalinio ar nešiojamojo kompiuterio</string>
     <string name="import_logins">Importuoti prisijungimus</string>
-    <string name="from_your_computer_follow_these_instructions_to_export_saved_passwords">Savo kompiuteryje vykdykite šias instrukcijas, kad eksportuotumėte išsaugotus slaptažodžius iš naršyklės ar kitos slaptažodžių tvarkyklės. Tada saugiai importuokite juos į „Bitwarden“.</string>
+    <string name="from_your_computer_follow_these_instructions_to_export_saved_passwords">Savo kompiuteryje vykdykite šias instrukcijas, kad eksportuotumėte išsaugotus slaptažodžius iš naršyklės ar kitos slaptažodžių tvarkyklės. Tada saugiai importuokite juos į „YoloVault“.</string>
     <string name="give_your_vault_a_head_start">Suteikite savo saugyklai pranašumą</string>
     <string name="class_3_biometrics_description">Atrakinimui naudojant biometriją reikalingas stiprus biometrinis autentifikavimas ir jis gali būti nesuderinamas su visomis šio įrenginio biometrinėmis parinktimis.</string>
     <string name="class_2_biometrics_description">Atrakinimui naudojant biometriją reikalingas stiprus biometrinis autentifikavimas ir jis nėra suderinamas su šiame įrenginyje esančiomis biometrinėmis parinktimis.</string>
@@ -876,9 +876,9 @@ Do you want to switch to this account?</string>
     <string name="on_your_computer_open_a_new_browser_tab_and_go_to_vault_bitwarden_com">Savo kompiuteryje atidarykite naują naršyklės skirtuką ir <annotation emphasis="bold">eikite į <annotation arg="0">%1$s</annotation></annotation></string>
     <string name="log_in_to_the_bitwarden_web_app">Prisijunkite prie „Bitwarden“ internetinės programos.</string>
     <string name="step_2_of_3">2 veiksmas iš 3</string>
-    <string name="log_in_to_bitwarden">Prisijungti prie „Bitwarden“</string>
+    <string name="log_in_to_bitwarden">Prisijungti prie „YoloVault“</string>
     <string name="step_3_of_3">3 veiksmas iš 3</string>
-    <string name="import_logins_to_bitwarden">Importuoti prisijungimus į „Bitwarden“</string>
+    <string name="import_logins_to_bitwarden">Importuoti prisijungimus į „YoloVault“</string>
     <string name="in_the_bitwarden_navigation_find_the_tools_option_and_select_import_data">„Bitwarden“ naršymo srityje <annotation emphasis="bold">raskite parinktį Įrankiai</annotation> ir <annotation emphasis="bold">pasirinkite Importuoti duomenis.</annotation></string>
     <string name="fill_out_the_form_and_import_your_saved_password_file">Užpildykite formą ir <annotation emphasis="bold">importuokite savo išsaugotą slaptažodžių failą.</annotation></string>
     <string name="for_your_security_be_sure_to_delete_your_saved_password_file">Dėl savo saugumo būtinai <annotation emphasis="bold">ištrinkite savo išsaugotą slaptažodžių failą.</annotation></string>
@@ -915,7 +915,7 @@ Do you want to switch to this account?</string>
         <item quantity="other">%d pranešimų</item>
     </plurals>
     <string name="log_in_quickly_and_easily_across_devices">Greitai ir lengvai prisijunkite įvairiuose įrenginiuose</string>
-    <string name="bitwarden_can_notify_you_each_time_you_receive_a_new_login_request_from_another_device">„Bitwarden“ gali jums pranešti kiekvieną kartą, kai gaunate naują prisijungimo užklausą iš kito įrenginio.</string>
+    <string name="bitwarden_can_notify_you_each_time_you_receive_a_new_login_request_from_another_device">„YoloVault“ gali jums pranešti kiekvieną kartą, kai gaunate naują prisijungimo užklausą iš kito įrenginio.</string>
     <string name="skip_for_now">Praleisti dabar</string>
     <string name="done_text">Atlikta</string>
     <string name="page_number_x_of_y">%1$s iš %2$s</string>
@@ -967,7 +967,7 @@ Do you want to switch to this account?</string>
     <string name="coachmark_5_of_6">5 IŠ 6</string>
     <string name="coachmark_6_of_6">6 IŠ 6</string>
     <string name="use_these_options_to_adjust_your_password_to_your_account_requirements">Naudokite šias parinktis, kad pritaikytumėte savo slaptažodį pagal paskyros svetainės reikalavimus.</string>
-    <string name="after_you_save_your_new_password_to_bitwarden_don_t_forget_to_update_it_on_your_account_website">Išsaugoję naują slaptažodį programoje „Bitwarden“, nepamirškite jį atnaujinti ir savo paskyros svetainėje.</string>
+    <string name="after_you_save_your_new_password_to_bitwarden_don_t_forget_to_update_it_on_your_account_website">Išsaugoję naują slaptažodį programoje „YoloVault“, nepamirškite jį atnaujinti ir savo paskyros svetainėje.</string>
     <string name="verify_your_identity">Patvirtinkite savo tapatybę</string>
     <string name="error_loading_certificate">Klaida įkeliant sertifikatą</string>
     <string name="certificate_alias">Sertifikato pseudonimas</string>
@@ -978,7 +978,7 @@ Do you want to switch to this account?</string>
     <string name="unsupported_certificate_type">Nepalaikomas sertifikato tipas</string>
     <string name="certificate_password_incorrect">Sertifikato slaptažodis neteisingas</string>
     <string name="invalid_certificate_chain">Netinkama sertifikatų grandinė</string>
-    <string name="system_certificates_are_not_as_secure_as_importing_certificates_to_bitwarden">Sistemos sertifikato naudojimas yra mažiau saugus nei sertifikato saugojimas su „Bitwarden“. Tęsiant bus rodomas galimų sistemos sertifikatų sąrašas, jei toks jau yra įdiegtas.</string>
+    <string name="system_certificates_are_not_as_secure_as_importing_certificates_to_bitwarden">Sistemos sertifikato naudojimas yra mažiau saugus nei sertifikato saugojimas su „YoloVault“. Tęsiant bus rodomas galimų sistemos sertifikatų sąrašas, jei toks jau yra įdiegtas.</string>
     <string name="link">Nuoroda</string>
     <string name="passkey_operation_failed_because_host_url_is_not_present_in_request">Prieigos rakto operacija nepavyko, nes užklausoje nėra pagrindinio kompiuterio URL.</string>
     <string name="passkey_operation_failed_because_app_signature_is_invalid">Prieigos rakto operacija nepavyko, nes programos parašas netinkamas.</string>
@@ -1015,7 +1015,7 @@ Do you want to switch to this account?</string>
     <string name="experiencing_an_issue">Susidūrėte su problema?</string>
     <string name="enable_temporary_logging_to_collect_and_inspect_logs_locally">Įjunkite laikiną registravimą, kad galėtumėte rinkti ir peržiūrėti žurnalus vietoje. Kai įjungta, gali būti registruojamos programos būsenos ir tinklo užklausos – niekada jautri saugyklos informacija.</string>
     <string name="to_get_started_set_a_logging_duration">Norėdami pradėti, nustatykite registravimo trukmę. Registravimas automatiškai išsijungs pasibaigus šiam laikotarpiui, suteikdamas jums laiko užfiksuoti veiklą atkuriant problemas.</string>
-    <string name="logs_will_be_automatically_deleted_after_30_days">Žurnalai bus automatiškai ištrinti po 30 dienų. „Bitwarden“ gali pasiekti jūsų žurnalo duomenis tik tada, kai juos bendrinate.</string>
+    <string name="logs_will_be_automatically_deleted_after_30_days">Žurnalai bus automatiškai ištrinti po 30 dienų. „YoloVault“ gali pasiekti jūsų žurnalo duomenis tik tada, kai juos bendrinate.</string>
     <string name="for_details_on_what_is_and_isnt_logged">Išsamią informaciją apie tai, kas ir kas nėra registruojama, rasite\n<annotation link="helpCenter">„Bitwarden“ pagalbos centre.</annotation></string>
     <string name="logging_duration">Registravimo trukmė</string>
     <string name="flight_recorder_one_hour">1 valanda</string>
@@ -1047,24 +1047,24 @@ Do you want to switch to this account?</string>
     <string name="unable_to_read_certificate">Nepavyko nuskaityti sertifikato.</string>
     <string name="cannot_delete_your_account">Negalima ištrinti jūsų paskyros</string>
     <string name="cannot_delete_your_account_explanation">Šio veiksmo atlikti negalima, nes jūsų paskyra priklauso organizacijai. Dėl išsamesnės informacijos kreipkitės į savo organizacijos administratorių.</string>
-    <string name="this_account_will_soon_be_deleted_log_in_at_x_to_continue_using_bitwarden">Ši paskyra netrukus bus ištrinta. Prisijunkite adresu %1$s, kad galėtumėte toliau naudotis „Bitwarden“.</string>
+    <string name="this_account_will_soon_be_deleted_log_in_at_x_to_continue_using_bitwarden">Ši paskyra netrukus bus ištrinta. Prisijunkite adresu %1$s, kad galėtumėte toliau naudotis „YoloVault“.</string>
     <string name="view_file_send">Peržiūrėti failo siuntimą</string>
     <string name="view_text_send">Peržiūrėti teksto siuntimą</string>
     <string name="delete_send">Ištrinti siuntinį</string>
     <string name="missing_send_resync_your_vault">Trūksta siuntimo – iš naujo sinchronizuokite savo saugyklą</string>
     <string name="use_dynamic_colors">Naudoti dinamines spalvas</string>
     <string name="use_dynamic_colors_question">Naudoti dinamines spalvas?</string>
-    <string name="dynamic_colors_may_not_adhere_to_accessibility_guidelines">Ši spalvų schema automatiškai pritaiko sistemos spalvas „Bitwarden“ pagal jūsų dabartinį darbalaukio foną. Šios spalvos gali neatitikti visų prieinamumo gairių.</string>
+    <string name="dynamic_colors_may_not_adhere_to_accessibility_guidelines">Ši spalvų schema automatiškai pritaiko sistemos spalvas „YoloVault“ pagal jūsų dabartinį darbalaukio foną. Šios spalvos gali neatitikti visų prieinamumo gairių.</string>
     <string name="passkey_operation_failed_because_browser_x_is_not_trusted">Prieigos rakto operacija nepavyko, nes naršyklė (%1$s) neatpažinta. Pasirinkite „Pasitikėti“, kad pridėtumėte %1$s prie vietoje patikimų programų sąrašo.</string>
     <string name="passkey_operation_failed_because_the_browser_is_not_trusted">Prieigos rakto operacija nepavyko, nes naršyklė nėra patikima.</string>
     <string name="trust">Patikėti</string>
-    <string name="trusted_by_you_learn_more">Tai programos ar naršyklės, kuriomis „Bitwarden“ pagal numatytuosius nustatymus nepasitiki, bet jūs pasitikite, kad jos atliktų prieigos raktų operacijas.</string>
-    <string name="trusted_by_community_learn_more">Tai programos, neįtrauktos į „Google Play“ parduotuvę, tačiau „Bitwarden“ jomis pasitiki atlikti prieigos raktų operacijas, kai bendruomenės nariai jas naudoja ir praneša, kad jos yra saugios.</string>
+    <string name="trusted_by_you_learn_more">Tai programos ar naršyklės, kuriomis „YoloVault“ pagal numatytuosius nustatymus nepasitiki, bet jūs pasitikite, kad jos atliktų prieigos raktų operacijas.</string>
+    <string name="trusted_by_community_learn_more">Tai programos, neįtrauktos į „Google Play“ parduotuvę, tačiau „YoloVault“ jomis pasitiki atlikti prieigos raktų operacijas, kai bendruomenės nariai jas naudoja ir praneša, kad jos yra saugios.</string>
     <string name="trusted_by_google_learn_more">Tai programos, kurias „Google“ laiko saugiomis ir yra prieinamos „Google“ parduotuvėje „Play“. </string>
     <string name="trusted_by_you">Patikimas jūsų</string>
     <string name="trusted_by_the_community">Patikimas bendruomenės</string>
     <string name="trusted_by_google">Patikimas „Google“</string>
-    <string name="privileged_apps_description">Norėdami apsaugoti naudotojus nuo sukčiavimo bandymų, pagal numatytuosius nustatymus „Bitwarden“ atlieka prieigos raktų operacijas tik per programas ar žiniatinklio naršykles, kuriomis pasitiki „Google“ arba „Bitwarden“ bendruomenė.</string>
+    <string name="privileged_apps_description">Norėdami apsaugoti naudotojus nuo sukčiavimo bandymų, pagal numatytuosius nustatymus „YoloVault“ atlieka prieigos raktų operacijas tik per programas ar žiniatinklio naršykles, kuriomis pasitiki „Google“ arba „YoloVault“ bendruomenė.</string>
     <string name="about_privileged_applications">Apie privilegijuotąsias programas</string>
     <string name="learn_more_about_privileged_apps">Sužinoti daugiau apie privilegijuotąsias programas</string>
     <string name="privileged_apps">Privilegijuotosios programos</string>
@@ -1130,7 +1130,7 @@ Do you want to switch to this account?</string>
     <string name="data_backup_title">Duomenų atsarginė kopija</string>
     <string name="data_backup_message">„Bitwarden“ autentifikatoriaus duomenys yra atsargiai kopijuojami ir gali būti atkurti iš jūsų įrenginio įprastų atsarginių kopijų.</string>
     <string name="import_2fas_password_protected_not_supported">Importas iš slaptažodžiu apsaugotų 2FAS failų nepalaikomas. Bandykite dar kartą su eksportuotu failu, kuris nėra apsaugotas slaptažodžiu.</string>
-    <string name="import_bitwarden_unsupported_format">„Bitwarden“ CSV failų importas nepalaikomas. Bandykite dar kartą su eksportuotu JSON failu.</string>
+    <string name="import_bitwarden_unsupported_format">„YoloVault“ CSV failų importas nepalaikomas. Bandykite dar kartą su eksportuotu JSON failu.</string>
     <string name="download_bitwarden_card_title">Atsisiųskite „Bitwarden“ programą</string>
     <string name="download_bitwarden_card_message">Saugokite visus savo prisijungimus ir sinchronizuokite patikrinimo kodus tiesiogiai su autentifikatoriaus programa.</string>
     <string name="download_now">Atsisiųsti dabar</string>
@@ -1161,12 +1161,12 @@ Do you want to switch to this account?</string>
     <string name="get_help">Gauti pagalbą</string>
     <string name="error_cannot_decrypt">[klaida: nepavyko iššifruoti]</string>
     <string name="copy_error_report">Kopijuoti klaidų ataskaitą</string>
-    <string name="bitwarden_could_not_decrypt_this_vault_item_description_long">„Bitwarden“ nepavyko iššifruoti šio saugyklos elemento. Nukopijuokite ir bendrinkite šią klaidų ataskaitą su klientų aptarnavimo tarnyba, kad išvengtumėte papildomų duomenų praradimų.</string>
+    <string name="bitwarden_could_not_decrypt_this_vault_item_description_long">„YoloVault“ nepavyko iššifruoti šio saugyklos elemento. Nukopijuokite ir bendrinkite šią klaidų ataskaitą su klientų aptarnavimo tarnyba, kad išvengtumėte papildomų duomenų praradimų.</string>
     <plurals name="bitwarden_could_not_decrypt_x_vault_item_copy_and_share_description_long">
-        <item quantity="one">„Bitwarden“ nepavyko iššifruoti %1$d saugyklos elemento. Nukopijuokite ir bendrinkite šią klaidų ataskaitą su klientų aptarnavimo tarnyba, kad išvengtumėte papildomų duomenų praradimų.</item>
-        <item quantity="few">„Bitwarden“ nepavyko iššifruoti %1$d saugyklos elementų. Nukopijuokite ir bendrinkite šią klaidų ataskaitą su klientų aptarnavimo tarnyba, kad išvengtumėte papildomų duomenų praradimų.</item>
-        <item quantity="many">„Bitwarden“ nepavyko iššifruoti %1$d saugyklos elementų. Nukopijuokite ir bendrinkite šią klaidų ataskaitą su klientų aptarnavimo tarnyba, kad išvengtumėte papildomų duomenų praradimų.</item>
-        <item quantity="other">„Bitwarden“ nepavyko iššifruoti %1$d saugyklos elementų. Nukopijuokite ir bendrinkite šią klaidų ataskaitą su klientų aptarnavimo tarnyba, kad išvengtumėte papildomų duomenų praradimų.</item>
+        <item quantity="one">„YoloVault“ nepavyko iššifruoti %1$d saugyklos elemento. Nukopijuokite ir bendrinkite šią klaidų ataskaitą su klientų aptarnavimo tarnyba, kad išvengtumėte papildomų duomenų praradimų.</item>
+        <item quantity="few">„YoloVault“ nepavyko iššifruoti %1$d saugyklos elementų. Nukopijuokite ir bendrinkite šią klaidų ataskaitą su klientų aptarnavimo tarnyba, kad išvengtumėte papildomų duomenų praradimų.</item>
+        <item quantity="many">„YoloVault“ nepavyko iššifruoti %1$d saugyklos elementų. Nukopijuokite ir bendrinkite šią klaidų ataskaitą su klientų aptarnavimo tarnyba, kad išvengtumėte papildomų duomenų praradimų.</item>
+        <item quantity="other">„YoloVault“ nepavyko iššifruoti %1$d saugyklos elementų. Nukopijuokite ir bendrinkite šią klaidų ataskaitą su klientų aptarnavimo tarnyba, kad išvengtumėte papildomų duomenų praradimų.</item>
     </plurals>
     <string name="select_a_card_for_x">Pasirinkite kortelę, skirtą %s</string>
     <string name="choose_an_identity">Choose an identity</string>
@@ -1174,8 +1174,8 @@ Do you want to switch to this account?</string>
     <string name="keep_your_credential_secure">Laikykite savo prisijungimo duomenis saugius</string>
     <string name="learn_more_about_how_to_keep_credentirals_secure">Sužinokite daugiau, kaip išlaikyti prisijungimo duomenis saugius naudojant „%1$s“.</string>
     <string name="are_you_sure_you_want_to_use">Ar tikrai norite naudoti „%1$s“?</string>
-    <string name="default_uri_match_detection_description_advanced_options_incorrectly">URI atitikties nustatymas kontroliuoja, kaip „Bitwarden“ nustato automatinio pildymo pasiūlymus.\n<annotation emphasis="bold">Įspėjimas:</annotation> „Reguliarioji išraiška“ yra išplėstinė parinktis, kuri netinkamai naudojant padidina prisijungimo duomenų atskleidimo riziką.</string>
-    <string name="default_uri_match_detection_description_advanced_options">URI atitikties nustatymas kontroliuoja, kaip „Bitwarden“ nustato automatinio pildymo pasiūlymus.\n<annotation emphasis="bold">Įspėjimas:</annotation> „Prasideda“ yra išplėstinė parinktis, kuri padidina prisijungimo duomenų atskleidimo riziką.</string>
+    <string name="default_uri_match_detection_description_advanced_options_incorrectly">URI atitikties nustatymas kontroliuoja, kaip „YoloVault“ nustato automatinio pildymo pasiūlymus.\n<annotation emphasis="bold">Įspėjimas:</annotation> „Reguliarioji išraiška“ yra išplėstinė parinktis, kuri netinkamai naudojant padidina prisijungimo duomenų atskleidimo riziką.</string>
+    <string name="default_uri_match_detection_description_advanced_options">URI atitikties nustatymas kontroliuoja, kaip „YoloVault“ nustato automatinio pildymo pasiūlymus.\n<annotation emphasis="bold">Įspėjimas:</annotation> „Prasideda“ yra išplėstinė parinktis, kuri padidina prisijungimo duomenų atskleidimo riziką.</string>
     <string name="advanced_option_with_increased_risk_of_exposing_credentials">„Prasideda“ yra išplėstinė parinktis, kuri padidina prisijungimo duomenų atskleidimo riziką.</string>
     <string name="advanced_option_increased_risk_exposing_credentials_used_incorrectly">„Reguliarioji išraiška“ yra išplėstinė parinktis, kuri netinkamai naudojant padidina prisijungimo duomenų atskleidimo riziką.</string>
     <string name="later">Vėliau</string>
@@ -1202,17 +1202,17 @@ Do you want to switch to this account?</string>
         <item quantity="other">%1$d elementų buvo importuota į jūsų saugyklą.</item>
     </plurals>
     <string name="enable_browser_autofill_to_keep_filling_passwords">Įjunkite naršyklės automatinį pildymą, kad toliau pildytumėte slaptažodžius</string>
-    <string name="your_browser_recently_updated_how_autofill_works_singular">Jūsų naršyklė neseniai buvo atnaujinta, dėl to „Bitwarden“ automatinis pildymas buvo išjungtas. Norėdami toliau pildyti slaptažodžius su „Bitwarden“, įjunkite naršyklės automatinį pildymą automatinio pildymo nustatymuose.</string>
+    <string name="your_browser_recently_updated_how_autofill_works_singular">Jūsų naršyklė neseniai buvo atnaujinta, dėl to „YoloVault“ automatinis pildymas buvo išjungtas. Norėdami toliau pildyti slaptažodžius su „YoloVault“, įjunkite naršyklės automatinį pildymą automatinio pildymo nustatymuose.</string>
     <string name="not_now">Ne dabar</string>
     <string name="import_from_bitwarden">Importuoti iš „Bitwarden“</string>
     <string name="select_account">Pasirinkti paskyrą</string>
     <string name="no_accounts_available">Nėra prieinamų paskyrų</string>
-    <string name="you_dont_have_any_accounts_you_can_import_from">Neturite jokių paskyrų, iš kurių galėtumėte importuoti. Jūsų organizacijos saugos politika gali apriboti elementų importavimą iš „Bitwarden“ į kitą programą.</string>
+    <string name="you_dont_have_any_accounts_you_can_import_from">Neturite jokių paskyrų, iš kurių galėtumėte importuoti. Jūsų organizacijos saugos politika gali apriboti elementų importavimą iš „YoloVault“ į kitą programą.</string>
     <string name="import_restricted_unable_to_import_credit_cards">Importas apribotas, nepavyko importuoti kortelių iš šios paskyros.</string>
     <string name="verify_your_master_password">Patvirtinkite savo pagrindinį slaptažodį</string>
     <string name="having_trouble_with_autofill">Kyla problemų su automatiniu pildymu?</string>
     <string name="access_help_and_troubleshooting_documentation_here">Čia rasite pagalbos ir trikčių šalinimo dokumentaciją</string>
-    <string name="import_passwords_passkeys_and_other_item_types_from_your_vault">Importuokite slaptažodžius, prieigos raktus ir kitus elementų tipus iš savo „Bitwarden“ saugyklos.</string>
+    <string name="import_passwords_passkeys_and_other_item_types_from_your_vault">Importuokite slaptažodžius, prieigos raktus ir kitus elementų tipus iš savo „YoloVault“ saugyklos.</string>
     <string name="items_to_import">Importuotini elementai</string>
     <string name="exporting_items">Eksportuojami elementai…</string>
     <string name="passwords">Slaptažodžiai</string>
@@ -1301,7 +1301,7 @@ Do you want to switch to this account?</string>
     <string name="trusted">Patikimas</string>
     <string name="preview_not_available_for_files">Peržiūra nepasiekiama %1$s failams. Vis tiek galite jį atsisiųsti, kad peržiūrėtumėte savo įrenginyje.</string>
     <string name="this_file_is_too_large_to_preview">Šis failas yra per didelis, kad būtų galima peržiūrėti. Vis tiek galite jį atsisiųsti, kad peržiūrėtumėte savo įrenginyje.</string>
-    <string name="bitwarden_could_not_decrypt_this_file_so_the_preview_cannot_be_displayed">„Bitwarden“ nepavyko iššifruoti šio failo, todėl peržiūra negali būti rodoma.</string>
+    <string name="bitwarden_could_not_decrypt_this_file_so_the_preview_cannot_be_displayed">„YoloVault“ nepavyko iššifruoti šio failo, todėl peržiūra negali būti rodoma.</string>
     <string name="preview_unavailable_for_this_file">Šio failo peržiūra nepasiekiama. Vis tiek galite jį atsisiųsti, kad peržiūrėtumėte savo įrenginyje.</string>
     <string name="preview_unavailable">Peržiūra nepasiekiama</string>
     <string name="download_attachment">Atsisiųsti priedą</string>
@@ -1456,15 +1456,15 @@ Do you want to switch to this account?</string>
     <string name="use_this_username">Use this username</string>
     <string name="create_login">Create login</string>
     <string name="keep_unlocking_with_biometrics">Keep unlocking with biometrics</string>
-    <string name="confirm_your_biometrics_again_to_keep_using_them">Confirm your biometrics again to keep using them to unlock Bitwarden.</string>
+    <string name="confirm_your_biometrics_again_to_keep_using_them">Confirm your biometrics again to keep using them to unlock YoloVault.</string>
     <string name="turn_off">Turn off</string>
     <string name="turn_off_biometric_question">Turn off biometrics?</string>
     <string name="unlocking_will_require_your_master_password">Unlocking will require your master password. You can turn biometrics back on in Settings.</string>
     <string name="set_up_autofill">Nustatyti automatinį pildymą</string>
-    <string name="bitwarden_can_suggest_your_passwords_and_other_credentials">„Bitwarden“ gali pasiūlyti jūsų slaptažodžius ir kitus prisijungimo duomenis, kai prisijungiate prie programų ir svetainių.</string>
+    <string name="bitwarden_can_suggest_your_passwords_and_other_credentials">„YoloVault“ gali pasiūlyti jūsų slaptažodžius ir kitus prisijungimo duomenis, kai prisijungiate prie programų ir svetainių.</string>
     <string name="dont_remind_me_again">Don’t remind me again</string>
     <string name="turn_on_autofill_in_x">Turn on autofill in %1$s</string>
-    <string name="x_needs_one_more_setting_before_bitwarden_can_fill_your_passwords">%1$s needs one more setting before Bitwarden can fill your passwords.</string>
+    <string name="x_needs_one_more_setting_before_bitwarden_can_fill_your_passwords">%1$s needs one more setting before YoloVault can fill your passwords.</string>
     <string name="turn_on_in_x">Turn on in %1$s</string>
     <string name="having_trouble_get_help">Having trouble? Get help</string>
     <string name="text_to_share_required">Text to share (required)</string>

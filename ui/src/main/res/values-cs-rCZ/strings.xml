@@ -75,7 +75,7 @@
     <string name="yes">Ano</string>
     <string name="account">Účet</string>
     <string name="account_created_success">Váš nový účet byl vytvořen!</string>
-    <string name="set_bitwarden_as_passkey_manager_description">Nastaví Bitwarden jako poskytovatele přístupového hesla v nastavení zařízení.</string>
+    <string name="set_bitwarden_as_passkey_manager_description">Nastaví YoloVault jako poskytovatele přístupového hesla v nastavení zařízení.</string>
     <string name="avoid_ambiguous_characters">Nepoužívat zaměnitelné znaky</string>
     <string name="bitwarden_autofill_service">Služba automatického vyplňování</string>
     <string name="change_master_password">Změnit hlavní heslo</string>
@@ -178,7 +178,7 @@
     <string name="no_items_for_vault">Žádné položky ve Vašem trezoru se shodou s \"%1$s\"</string>
     <string name="search_for_a_login_or_add_a_new_login">Hledat přihlášení nebo přidat nové přihlášení</string>
     <string name="disabled">Zakázáno</string>
-    <string name="bitwarden_autofill_service_alert2">Nejjednodušší způsob, jak přidat nové přihlašovací údaje do Vašeho trezoru, je služba automatického vyplňování Bitwarden. Další informace o použití této služby naleznete na obrazovce \"Nastavení\".</string>
+    <string name="bitwarden_autofill_service_alert2">Nejjednodušší způsob, jak přidat nové přihlašovací údaje do Vašeho trezoru, je služba automatického vyplňování YoloVault. Další informace o použití této služby naleznete na obrazovce \"Nastavení\".</string>
     <string name="autofill_noun">Automatické vyplňování</string>
     <string name="autofill_verb">Automatické vyplňování</string>
     <string name="autofill_or_view">Chcete automaticky vyplnit nebo zobrazit tyto přihlašovací údaje?</string>
@@ -390,7 +390,7 @@ Načtení proběhne automaticky.</string>
     <string name="clear_clipboard">Vymazat schránku</string>
     <string name="clear_clipboard_description">Automaticky vymaže zkopírované hodnoty z Vaší schránky.</string>
     <string name="default_uri_match_detection">Výchozí zjišťování shody URI</string>
-    <string name="default_uri_match_detection_description">Detekce shody URI ovládá způsob, jakým Bitwarden identifikuje návrhy automatického vyplňování.</string>
+    <string name="default_uri_match_detection_description">Detekce shody URI ovládá způsob, jakým YoloVault identifikuje návrhy automatického vyplňování.</string>
     <string name="theme">Motiv</string>
     <string name="theme_description">Změní barevný motiv aplikace</string>
     <string name="copy_notes">Kopírovat poznámku</string>
@@ -642,9 +642,9 @@ Načtení proběhne automaticky.</string>
     <string name="catch_all_email_description">Použije nastavenou univerzální schránku Vaší domény.</string>
     <string name="forwarded_email_description">Vygeneruje alias e-mailu pomocí externí přeposílací služby.</string>
     <string name="accessibility_service_disclosure">Prohlášení služby usnadnění přístupu</string>
-    <string name="accessibility_disclosure_text">Bitwarden používá službu usnadnění přístupu k hledání přihlašovacích polí v aplikacích a webových stránkách a pokud bude nalezena shoda pro aplikaci nebo stránku, pak vytvoří odpovídající ID pole pro zadání uživatelského jména a hesla. Neukládáme žádné informace, které nám služba poskytla, ani se nepokoušíme kontrolovat jakékoli prvky na obrazovce mimo zadání textových údajů.</string>
-    <string name="accessibility_disclosure_start_up_text_1">Toto upozornění je nutné, aby Bitwarden mohl nabídnout automatické vyplňování na základě funkcí usnadnění přístupu.</string>
-    <string name="accessibility_disclosure_start_up_text_2">Bitwarden nabízí volitelnou funkci automatického vyplňování, která k rozpoznání přihlašovacích polí využívá službu usnadnění přístupu systému Android. Pokud tuto funkci zapnete, Bitwarden rozpozná příslušná pole a po nalezení shody do nich vyplní Vaše přihlašovací údaje.</string>
+    <string name="accessibility_disclosure_text">YoloVault používá službu usnadnění přístupu k hledání přihlašovacích polí v aplikacích a webových stránkách a pokud bude nalezena shoda pro aplikaci nebo stránku, pak vytvoří odpovídající ID pole pro zadání uživatelského jména a hesla. Neukládáme žádné informace, které nám služba poskytla, ani se nepokoušíme kontrolovat jakékoli prvky na obrazovce mimo zadání textových údajů.</string>
+    <string name="accessibility_disclosure_start_up_text_1">Toto upozornění je nutné, aby YoloVault mohl nabídnout automatické vyplňování na základě funkcí usnadnění přístupu.</string>
+    <string name="accessibility_disclosure_start_up_text_2">YoloVault nabízí volitelnou funkci automatického vyplňování, která k rozpoznání přihlašovacích polí využívá službu usnadnění přístupu systému Android. Pokud tuto funkci zapnete, YoloVault rozpozná příslušná pole a po nalezení shody do nich vyplní Vaše přihlašovací údaje.</string>
     <string name="accessibility_disclosure_start_up_text_3">Během používání služby pro usnadnění přístupu neukládáme žádné informace o obsahu obrazovky a kromě zadávání přihlašovacích údajů nemáme kontrolu nad žádnými prvky na obrazovce.</string>
     <string name="i_understand">Rozumím</string>
     <string name="accept">Potvrdit</string>
@@ -723,7 +723,7 @@ Chcete se přepnout na tento účet?</string>
     <string name="session_timeout">Časový limit relace</string>
     <string name="session_timeout_action">Akce časového limitu relace</string>
     <string name="account_fingerprint_phrase">Fráze otisku prstu účtu</string>
-    <string name="passkey_management_explanation_long">Použijte Bitwarden pro ukládání nových přístupových klíčů a přihlašování se pomocí přístupových klíčů uložených ve Vašem trezoru.</string>
+    <string name="passkey_management_explanation_long">Použijte YoloVault pro ukládání nových přístupových klíčů a přihlašování se pomocí přístupových klíčů uložených ve Vašem trezoru.</string>
     <string name="autofill_services_explanation_long">Povolí Bitwardenu používat uložené přihlašovací údaje k přihlášení do jiných aplikací na Vašem zařízení.</string>
     <string name="use_inline_autofill_explanation_long">Zvolte, jak se budou Vaše návrhy automatického vyplňování zobrazovat při přihlášení do jiných aplikací na Vašem zařízení.</string>
     <string name="additional_options">Další volby</string>
@@ -732,12 +732,12 @@ Chcete se přepnout na tento účet?</string>
     <string name="continue_to_help_center">Pokračovat do centra nápovědy?</string>
     <string name="continue_to_privacy_policy">Pokračovat na Zásady ochrany osobních údajů?</string>
     <string name="continue_to_device_settings">Pokračovat do nastavení zařízení?</string>
-    <string name="two_step_login_description_long">Vytvořte svůj účet bezpečnějším nastavením dvoufázového přihlášení ve webové aplikaci Bitwarden.</string>
-    <string name="change_master_password_description_long">Hlavní heslo můžete změnit ve webové aplikaci Bitwarden.</string>
+    <string name="two_step_login_description_long">Vytvořte svůj účet bezpečnějším nastavením dvoufázového přihlášení ve webové aplikaci YoloVault.</string>
+    <string name="change_master_password_description_long">Hlavní heslo můžete změnit ve webové aplikaci YoloVault.</string>
     <string name="learn_more_about_how_to_use_bitwarden_on_the_help_center">Přečtěte si více o tom, jak používat Bitwarden v centru nápovědy.</string>
     <string name="privacy_policy_description_long">Podívejte se na naše Zásady ochrany osobních údajů na bitwarden.com.</string>
     <string name="explore_more_features_of_your_bitwarden_account_on_the_web_app">Prozkoumejte další funkce Vašeho účtu Bitwarden ve webové aplikaci.</string>
-    <string name="learn_about_organizations_description_long">Bitwarden Vám umožňuje sdílet položky v trezoru s ostatními prostřednictvím organizace. Více informací naleznete na bitwarden.com.</string>
+    <string name="learn_about_organizations_description_long">YoloVault Vám umožňuje sdílet položky v trezoru s ostatními prostřednictvím organizace. Více informací naleznete na bitwarden.com.</string>
     <string name="created_x">Vytvořeno: %1$s</string>
     <string name="your_organization_requires_you_to_set_a_master_password">Vaše organizace vyžaduje nastavení hlavního hesla.</string>
     <string name="set_up_an_unlock_option_to_change_your_vault_timeout_action">Nastavte volbu odemknutí, abyste změnili časový limit Vašeho trezoru.</string>
@@ -776,7 +776,7 @@ Chcete se přepnout na tento účet?</string>
     <string name="email_verified">E-mail byl ověřen</string>
     <string name="get_emails_from_bitwarden_for_announcements_advices_and_research_opportunities_unsubscribe_any_time">Získejte e-maily od Bitwardenu pro oznámení, poradenství a výzkumné příležitosti. <annotation link="unsubscribe">Odhlásit</annotation> se můžete kdykoli.</string>
     <string name="security_prioritized">Bezpečnost, priorita</string>
-    <string name="welcome_message_1">Uložte si přihlašovací údaje, karty a identity do zabezpečeného trezoru. Bitwarden používá šifrování end-to-end s nulovou znalostí, aby ochránil to, co je pro Vás důležité.</string>
+    <string name="welcome_message_1">Uložte si přihlašovací údaje, karty a identity do zabezpečeného trezoru. YoloVault používá šifrování end-to-end s nulovou znalostí, aby ochránil to, co je pro Vás důležité.</string>
     <string name="welcome_message_2">Nastavte biometrické odemknutí a automatické vyplňování pro přihlášení k Vašim účtům bez zadání jediného písmene.</string>
     <string name="quick_and_easy_login">Rychlé a snadné přihlášení</string>
     <string name="level_up_your_logins">Zvýšit úroveň přihlašování</string>
@@ -813,8 +813,8 @@ Chcete se přepnout na tento účet?</string>
     <string name="select_the_link_in_the_email_to_verify_your_email_address_and_continue_creating_your_account">Klepnutím na odkaz v e-mailu ověřte svou e-mailovou adresu a pokračujte ve vytváření účtu.</string>
     <string name="change_email_address">Změnit e-mailovou adresu</string>
     <string name="next">Další</string>
-    <string name="bitwarden_cannot_recover_a_lost_or_forgotten_master_password">Bitwarden nemůže obnovit ztracené nebo zapomenuté hlavní heslo.</string>
-    <string name="bitwarden_cannot_reset_a_lost_or_forgotten_master_password">Bitwarden nemůže obnovit ztracené nebo zapomenuté hlavní heslo.</string>
+    <string name="bitwarden_cannot_recover_a_lost_or_forgotten_master_password">YoloVault nemůže obnovit ztracené nebo zapomenuté hlavní heslo.</string>
+    <string name="bitwarden_cannot_reset_a_lost_or_forgotten_master_password">YoloVault nemůže obnovit ztracené nebo zapomenuté hlavní heslo.</string>
     <string name="choose_your_master_password">Zvolte hlavní heslo</string>
     <string name="choose_a_unique_and_strong_password_to_keep_your_information_safe">Zvolte jedinečné a silné heslo pro zabezpečení Vašich informací.</string>
     <plurals name="minimum_characters">
@@ -834,10 +834,10 @@ Chcete se přepnout na tento účet?</string>
     <string name="choose_autofill_using_another_service_in_your_browser">Ve Vašem prohlížeči zvolte volbu \"Automaticky vyplnit pomocí jiné služby\"</string>
     <string name="choose_autofill_using_another_service_in_your_browsers">Ve Vašich prohlížečích zvolte volbu \"Automaticky vyplnit pomocí jiné služby\"</string>
     <string name="turn_on_browser_autofill_integration">Zapnout integraci automatického vyplňování</string>
-    <string name="browser_requires_special_permissions_for_bitwarden_singular">Používáte prohlížeč, který vyžaduje pro Bitwarden zvláštní oprávnění pro automatické vyplňování hesel.</string>
-    <string name="browser_requires_special_permissions_for_bitwarden_plural">Používáte prohlížeče, které vyžadují pro Bitwarden zvláštní oprávnění pro automatické vyplňování hesel.</string>
-    <string name="youre_using_a_browser_that_requires_special_permissions_singular">Používáte prohlížeč, který vyžaduje zvláštní oprávnění pro Bitwarden k automatickému vyplňování hesel. Povolte Vaši preferovanou integraci automatického vyplňování níže.</string>
-    <string name="youre_using_browsers_that_require_special_permissions_plural">Používáte prohlížeče, které vyžadují zvláštní oprávnění pro Bitwarden k automatickému vyplňování hesel. Povolte Vaši preferovanou integraci automatického vyplňování níže.</string>
+    <string name="browser_requires_special_permissions_for_bitwarden_singular">Používáte prohlížeč, který vyžaduje pro YoloVault zvláštní oprávnění pro automatické vyplňování hesel.</string>
+    <string name="browser_requires_special_permissions_for_bitwarden_plural">Používáte prohlížeče, které vyžadují pro YoloVault zvláštní oprávnění pro automatické vyplňování hesel.</string>
+    <string name="youre_using_a_browser_that_requires_special_permissions_singular">Používáte prohlížeč, který vyžaduje zvláštní oprávnění pro YoloVault k automatickému vyplňování hesel. Povolte Vaši preferovanou integraci automatického vyplňování níže.</string>
+    <string name="youre_using_browsers_that_require_special_permissions_plural">Používáte prohlížeče, které vyžadují zvláštní oprávnění pro YoloVault k automatickému vyplňování hesel. Povolte Vaši preferovanou integraci automatického vyplňování níže.</string>
     <string name="use_autofill_to_log_into_your_accounts">Použijte automatické vyplňování pro přihlášení do svých účtů jediným klepnutím.</string>
     <string name="turn_on_later">Zapnout později</string>
     <string name="turn_on_autofill_later">Zapnout automatické vyplňování později?</string>
@@ -862,7 +862,7 @@ Chcete se přepnout na tento účet?</string>
     <string name="do_you_have_a_computer_available">Máte k dispozici počítač?</string>
     <string name="the_following_instructions_will_guide_you_through_importing_logins">Následující pokyny Vás povedou importováním přihlašovacích údajů z Vašeho stolního počítače nebo notebooku</string>
     <string name="import_logins">Import přihlašovacích údajů</string>
-    <string name="from_your_computer_follow_these_instructions_to_export_saved_passwords">Chcete-li exportovat uložená hesla z prohlížeče nebo jiného správce hesel, postupujte v počítači podle těchto pokynů. Poté je bezpečně importujte do aplikace Bitwarden.</string>
+    <string name="from_your_computer_follow_these_instructions_to_export_saved_passwords">Chcete-li exportovat uložená hesla z prohlížeče nebo jiného správce hesel, postupujte v počítači podle těchto pokynů. Poté je bezpečně importujte do aplikace YoloVault.</string>
     <string name="give_your_vault_a_head_start">Dejte svému trezoru náskok</string>
     <string name="class_3_biometrics_description">Odemykání pomocí biometrie vyžaduje silné biometrické ověření a nemusí být kompatibilní se všemi biometrickými volbami tohoto zařízení.</string>
     <string name="class_2_biometrics_description">Odemykání pomocí biometrie vyžaduje silné biometrické ověření a není kompatibilní s volbami biometrie dostupnými v tomto zařízení.</string>
@@ -914,7 +914,7 @@ Chcete se přepnout na tento účet?</string>
         <item quantity="other">%d oznámení</item>
     </plurals>
     <string name="log_in_quickly_and_easily_across_devices">Přihlašujte se rychle a snadno napříč zařízeními</string>
-    <string name="bitwarden_can_notify_you_each_time_you_receive_a_new_login_request_from_another_device">Bitwarden Vás může upozornit pokaždé, když obdržíte novou žádost o přihlášení z jiného zařízení.</string>
+    <string name="bitwarden_can_notify_you_each_time_you_receive_a_new_login_request_from_another_device">YoloVault Vás může upozornit pokaždé, když obdržíte novou žádost o přihlášení z jiného zařízení.</string>
     <string name="skip_for_now">Prozatím přeskočit</string>
     <string name="done_text">Hotovo</string>
     <string name="page_number_x_of_y">%1$s z %2$s</string>
@@ -1016,7 +1016,7 @@ Chcete se přepnout na tento účet?</string>
     <string name="to_get_started_set_a_logging_duration">Chcete-li začít, nastavte dobu trvání logování. Logování 
 se po tomto období automaticky vypne, což Vám poskytne čas pro zachycení aktivity 
 při opakování problémů.</string>
-    <string name="logs_will_be_automatically_deleted_after_30_days">Logy budou automaticky smazány po 30 dnech. Bitwarden má přístup k Vašim logům jen pokud je sdílíte.</string>
+    <string name="logs_will_be_automatically_deleted_after_30_days">Logy budou automaticky smazány po 30 dnech. YoloVault má přístup k Vašim logům jen pokud je sdílíte.</string>
     <string name="for_details_on_what_is_and_isnt_logged">Pro podrobnosti o tom, co je a není logováno, navštivte\n<annotation link="helpCenter">centrum nápovědy Bitwardenu</annotation>.</string>
     <string name="logging_duration">Doba logování</string>
     <string name="flight_recorder_one_hour">1 hodina</string>
@@ -1055,17 +1055,17 @@ při opakování problémů.</string>
     <string name="missing_send_resync_your_vault">Chybějící Send - znovu synchronizujte trezor</string>
     <string name="use_dynamic_colors">Použít dynamické barvy</string>
     <string name="use_dynamic_colors_question">Použít dynamické barvy?</string>
-    <string name="dynamic_colors_may_not_adhere_to_accessibility_guidelines">Toto barevné schéma automaticky použije systémové barvy na Bitwarden na základě Vaší aktuální tapety. Tyto barvy nemusí splňovat všechny pokyny pro přístupnost.</string>
+    <string name="dynamic_colors_may_not_adhere_to_accessibility_guidelines">Toto barevné schéma automaticky použije systémové barvy na YoloVault na základě Vaší aktuální tapety. Tyto barvy nemusí splňovat všechny pokyny pro přístupnost.</string>
     <string name="passkey_operation_failed_because_browser_x_is_not_trusted">Operace přístupového klíče se nezdařila, protože prohlížeč (%1$s) není důvěryhodný. Vyberte \"Důvěřovat\" pro přidání %1$s do seznamu důvěryhodných aplikací nebo \"Zrušit\" pro zrušení operace.</string>
     <string name="passkey_operation_failed_because_the_browser_is_not_trusted">Operace přístupového klíče se nezdařila, protože prohlížeč není důvěryhodný.</string>
     <string name="trust">Důvěřovat</string>
-    <string name="trusted_by_you_learn_more">Toto jsou aplikace nebo prohlížeče, kterým Bitwarden ve výchozím nastavení nedůvěřuje, ale Vy důvěřujete tomu, že může provádět operace s přístupovými klíči.</string>
-    <string name="trusted_by_community_learn_more">Jedná se o aplikace, které nejsou zahrnuty v Obchodě Google Play, ale Bitwarden jim věří, že budou provádět operace s přístupovými klíči poté, co je členové komunity použijí a nahlásí jako bezpečné.</string>
+    <string name="trusted_by_you_learn_more">Toto jsou aplikace nebo prohlížeče, kterým YoloVault ve výchozím nastavení nedůvěřuje, ale Vy důvěřujete tomu, že může provádět operace s přístupovými klíči.</string>
+    <string name="trusted_by_community_learn_more">Jedná se o aplikace, které nejsou zahrnuty v Obchodě Google Play, ale YoloVault jim věří, že budou provádět operace s přístupovými klíči poté, co je členové komunity použijí a nahlásí jako bezpečné.</string>
     <string name="trusted_by_google_learn_more">Tyto aplikace považuje Google za bezpečné a jsou k dispozici v Obchodě Google Play.</string>
     <string name="trusted_by_you">Důvěryhodné pro Vás</string>
     <string name="trusted_by_the_community">Důvěryhodné pro komunitu</string>
     <string name="trusted_by_google">Důvěryhodné pro Google</string>
-    <string name="privileged_apps_description">Aby byli uživatelé chráněni před pokusy o phishing, Bitwarden ve výchozím nastavení provádí operace s přístupovými klíči jen prostřednictvím webových prohlížečů, kterým důvěřuje Google nebo komunita Bitwardenu.</string>
+    <string name="privileged_apps_description">Aby byli uživatelé chráněni před pokusy o phishing, YoloVault ve výchozím nastavení provádí operace s přístupovými klíči jen prostřednictvím webových prohlížečů, kterým důvěřuje Google nebo komunita Bitwardenu.</string>
     <string name="about_privileged_applications">O privilegovaných aplikacích</string>
     <string name="learn_more_about_privileged_apps">Další informace o privilegovaných aplikacích</string>
     <string name="privileged_apps">Privilegované aplikace</string>
@@ -1162,12 +1162,12 @@ při opakování problémů.</string>
     <string name="get_help">Získat pomoc</string>
     <string name="error_cannot_decrypt">[error: cannot decrypt]</string>
     <string name="copy_error_report">Zpráva o chybě kopírování</string>
-    <string name="bitwarden_could_not_decrypt_this_vault_item_description_long">Bitwarden nemohl dešifrovat tuto položku trezoru. Zkopírujte a sdílejte tuto zprávu o chybě s oddělením zákaznické podpory, abyste předešli další ztrátě dat.</string>
+    <string name="bitwarden_could_not_decrypt_this_vault_item_description_long">YoloVault nemohl dešifrovat tuto položku trezoru. Zkopírujte a sdílejte tuto zprávu o chybě s oddělením zákaznické podpory, abyste předešli další ztrátě dat.</string>
     <plurals name="bitwarden_could_not_decrypt_x_vault_item_copy_and_share_description_long">
-        <item quantity="one">Bitwarden nemohl dešifrovat %1$d položku trezoru. Zkopírujte a sdílejte tuto zprávu o chybě s oddělením zákaznické podpory, abyste předešli další ztrátě dat.</item>
-        <item quantity="few">Bitwarden nemohl dešifrovat %1$d položky trezoru. Zkopírujte a sdílejte tuto zprávu o chybě s oddělením zákaznické podpory, abyste předešli další ztrátě dat.</item>
-        <item quantity="many">Bitwarden nemohl dešifrovat %1$d položek trezoru. Zkopírujte a sdílejte tuto zprávu o chybě s oddělením zákaznické podpory, abyste předešli další ztrátě dat.</item>
-        <item quantity="other">Bitwarden nemohl dešifrovat %1$d položek trezoru. Zkopírujte a sdílejte tuto zprávu o chybě s oddělením zákaznické podpory, abyste předešli další ztrátě dat.</item>
+        <item quantity="one">YoloVault nemohl dešifrovat %1$d položku trezoru. Zkopírujte a sdílejte tuto zprávu o chybě s oddělením zákaznické podpory, abyste předešli další ztrátě dat.</item>
+        <item quantity="few">YoloVault nemohl dešifrovat %1$d položky trezoru. Zkopírujte a sdílejte tuto zprávu o chybě s oddělením zákaznické podpory, abyste předešli další ztrátě dat.</item>
+        <item quantity="many">YoloVault nemohl dešifrovat %1$d položek trezoru. Zkopírujte a sdílejte tuto zprávu o chybě s oddělením zákaznické podpory, abyste předešli další ztrátě dat.</item>
+        <item quantity="other">YoloVault nemohl dešifrovat %1$d položek trezoru. Zkopírujte a sdílejte tuto zprávu o chybě s oddělením zákaznické podpory, abyste předešli další ztrátě dat.</item>
     </plurals>
     <string name="select_a_card_for_x">Vyberte kartu pro %s</string>
     <string name="choose_an_identity">Zvolte identitu</string>
@@ -1175,8 +1175,8 @@ při opakování problémů.</string>
     <string name="keep_your_credential_secure">Uchovávejte Vaše přihlašovací údaje v bezpečí</string>
     <string name="learn_more_about_how_to_keep_credentirals_secure">Zjistěte více o tom, jak udržet přihlašovací údaje při používání \"%1$s\" v bezpečí.</string>
     <string name="are_you_sure_you_want_to_use">Opravdu chcete použít \"%1$s\"?</string>
-    <string name="default_uri_match_detection_description_advanced_options_incorrectly">Detekce shody URI ovládá způsob, jakým Bitwarden identifikuje návrhy automatického vyplňování.\n<annotation emphasis="bold">Varování:</annotation> \"Regulární výraz\" je pokročilá volba se zvýšeným rizikem odhalení přihlašovacích údajů, pokud je použita nesprávně.</string>
-    <string name="default_uri_match_detection_description_advanced_options">Detekce shody URI ovládá způsob, jakým Bitwarden identifikuje návrhy automatického vyplňování.\n<annotation emphasis="bold">Varování:</annotation> \"Začíná na\" je pokročilá volba se zvýšeným rizikem odhalení přihlašovacích údajů, pokud je použita nesprávně.</string>
+    <string name="default_uri_match_detection_description_advanced_options_incorrectly">Detekce shody URI ovládá způsob, jakým YoloVault identifikuje návrhy automatického vyplňování.\n<annotation emphasis="bold">Varování:</annotation> \"Regulární výraz\" je pokročilá volba se zvýšeným rizikem odhalení přihlašovacích údajů, pokud je použita nesprávně.</string>
+    <string name="default_uri_match_detection_description_advanced_options">Detekce shody URI ovládá způsob, jakým YoloVault identifikuje návrhy automatického vyplňování.\n<annotation emphasis="bold">Varování:</annotation> \"Začíná na\" je pokročilá volba se zvýšeným rizikem odhalení přihlašovacích údajů, pokud je použita nesprávně.</string>
     <string name="advanced_option_with_increased_risk_of_exposing_credentials">\"Začíná na\" je pokročilá volba se zvýšeným rizikem odhalení přihlašovacích údajů.</string>
     <string name="advanced_option_increased_risk_exposing_credentials_used_incorrectly">\"Regulární výraz\" je pokročilá volba se zvýšeným rizikem odhalení přihlašovacích údajů.</string>
     <string name="later">Později</string>
@@ -1213,7 +1213,7 @@ při opakování problémů.</string>
     <string name="verify_your_master_password">Ověřte své hlavní heslo</string>
     <string name="having_trouble_with_autofill">Máte problémy s automatickým vyplňováním?</string>
     <string name="access_help_and_troubleshooting_documentation_here">Zde můžete přistupovat k nápovědě a dokumentaci k řešení problémů</string>
-    <string name="import_passwords_passkeys_and_other_item_types_from_your_vault">Import hesel, přístupových hesel a dalších typů položek z Vašeho trezoru Bitwarden.</string>
+    <string name="import_passwords_passkeys_and_other_item_types_from_your_vault">Import hesel, přístupových hesel a dalších typů položek z Vašeho trezoru YoloVault.</string>
     <string name="items_to_import">Položky k importu</string>
     <string name="exporting_items">Exportování položek…</string>
     <string name="passwords">Hesla</string>
@@ -1302,7 +1302,7 @@ při opakování problémů.</string>
     <string name="trusted">Důvěryhodný</string>
     <string name="preview_not_available_for_files">Náhled není %1$s souborů k dispozici. Stále si je můžete stáhnout pro zobrazení na Vašem zařízení.</string>
     <string name="this_file_is_too_large_to_preview">Tento soubor je pro náhled příliš velký. Stále si jej můžete stáhnout pro zobrazení na Vašem zařízení.</string>
-    <string name="bitwarden_could_not_decrypt_this_file_so_the_preview_cannot_be_displayed">Bitwarden nemohl dešifrovat tento soubor, takže náhled nelze zobrazit.</string>
+    <string name="bitwarden_could_not_decrypt_this_file_so_the_preview_cannot_be_displayed">YoloVault nemohl dešifrovat tento soubor, takže náhled nelze zobrazit.</string>
     <string name="preview_unavailable_for_this_file">Náhled není pro tento soubor k dispozici. Stále si jej můžete stáhnout pro zobrazení na Vašem zařízení.</string>
     <string name="preview_unavailable">Náhled je nedostupný</string>
     <string name="download_attachment">Stáhnout přílohu</string>
@@ -1462,10 +1462,10 @@ při opakování problémů.</string>
     <string name="turn_off_biometric_question">Vypnout biometriku?</string>
     <string name="unlocking_will_require_your_master_password">Odemknutí bude vyžadovat hlavní heslo. V nastavení můžete znovu zapnout biometriku.</string>
     <string name="set_up_autofill">Nastavit automatické vyplňování</string>
-    <string name="bitwarden_can_suggest_your_passwords_and_other_credentials">Bitwarden může při přihlášení k aplikacím a webovým stránkám navrhnout Vaše hesla a další přihlašovací údaje.</string>
+    <string name="bitwarden_can_suggest_your_passwords_and_other_credentials">YoloVault může při přihlášení k aplikacím a webovým stránkám navrhnout Vaše hesla a další přihlašovací údaje.</string>
     <string name="dont_remind_me_again">Znovu nepřipomínat</string>
     <string name="turn_on_autofill_in_x">Zapnout automatické vyplňování v %1$s</string>
-    <string name="x_needs_one_more_setting_before_bitwarden_can_fill_your_passwords">%1$s potřebuje ještě jedno nastavení, než Bitwarden bude moci vyplňovat Vaše hesla.</string>
+    <string name="x_needs_one_more_setting_before_bitwarden_can_fill_your_passwords">%1$s potřebuje ještě jedno nastavení, než YoloVault bude moci vyplňovat Vaše hesla.</string>
     <string name="turn_on_in_x">Zapnout v %1$s</string>
     <string name="having_trouble_get_help">Máte potíže? Získejte pomoc</string>
     <string name="text_to_share_required">Text ke sdílení (povinný)</string>

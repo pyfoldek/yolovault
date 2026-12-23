@@ -46,7 +46,7 @@ val ciProperties = Properties().apply {
 base {
     // Set the base archive name for publishing purposes. This is used to derive the
     // APK and AAB artifact names when uploading to Firebase and Play Store.
-    archivesName.set("com.x8bit.bitwarden")
+    archivesName.set("yolovault")
 }
 
 room3 {
@@ -62,7 +62,7 @@ configure<ApplicationExtension> {
     }
 
     defaultConfig {
-        applicationId = "com.x8bit.bitwarden"
+        applicationId = "org.pyfold.yolovault"
         minSdk {
             version = release(libs.versions.minSdk.get().toInt())
         }
@@ -129,6 +129,7 @@ configure<ApplicationExtension> {
             buildConfigField(type = "boolean", name = "HAS_LOGS_ENABLED", value = "false")
         }
         release {
+            // CI leaves this build unsigned: the release key never leaves the maintainer's computer.
             isDebuggable = false
             isMinifyEnabled = true
             isShrinkResources = true

@@ -77,7 +77,7 @@
     <string name="account_created_success">계정 생성이 완료되었습니다!</string>
     <string name="set_bitwarden_as_passkey_manager_description">기기 설정에서 Bitwarden을 패스키 공급자로 설정하세요.</string>
     <string name="avoid_ambiguous_characters">모호한 문자 사용 안 함</string>
-    <string name="bitwarden_autofill_service">Bitwarden 자동 완성 서비스</string>
+    <string name="bitwarden_autofill_service">YoloVault 자동 완성 서비스</string>
     <string name="change_master_password">마스터 비밀번호 변경</string>
     <string name="close">닫기</string>
     <string name="close_app">앱 닫기</string>
@@ -175,7 +175,7 @@
     <string name="no_items_for_vault">보관함에 \'%1$s\'와(과) 일치하는 항목이 없습니다.</string>
     <string name="search_for_a_login_or_add_a_new_login">로그인을 검색하거나 새 로그인 추가</string>
     <string name="disabled">꺼짐</string>
-    <string name="bitwarden_autofill_service_alert2">보관함에 새 로그인을 추가하는 가장 쉬운 방법은 Bitwarden 자동 완성 서비스를 사용하는 것입니다. \"설정\" 화면으로 이동하여 Bitwarden 자동 완성 서비스에 대해 더 자세히 알아보세요.</string>
+    <string name="bitwarden_autofill_service_alert2">보관함에 새 로그인을 추가하는 가장 쉬운 방법은 YoloVault 자동 완성 서비스를 사용하는 것입니다. \"설정\" 화면으로 이동하여 YoloVault 자동 완성 서비스에 대해 더 자세히 알아보세요.</string>
     <string name="autofill_noun">자동 완성</string>
     <string name="autofill_verb">자동 완성</string>
     <string name="autofill_or_view">이 항목을 보거나 자동 완성하시겠습니까?</string>
@@ -296,7 +296,7 @@
     <string name="no_items_folder">이 폴더에 항목이 없습니다.</string>
     <string name="no_items_trash">휴지통에 아무 항목도 없습니다.</string>
     <string name="autofill_accessibility_summary">다른 앱 및 웹에서 사용자 이름 및 비밀번호 필드 작성을 지원합니다.</string>
-    <string name="autofill_service_description">Bitwarden 자동 완성 서비스는 기기의 다른 앱에서 로그인, 신용 카드 및 신원 정보를 입력하기 위해 Android 자동완성 프레임워크를 사용합니다.</string>
+    <string name="autofill_service_description">YoloVault 자동 완성 서비스는 기기의 다른 앱에서 로그인, 신용 카드 및 신원 정보를 입력하기 위해 Android 자동완성 프레임워크를 사용합니다.</string>
     <string name="we_were_unable_to_automatically_open_the_autofill_settings">We were unable to automatically open the Android autofill settings menu for you. You can navigate to the autofill settings menu manually from Android Settings.</string>
     <string name="custom_field_name">사용자 지정 필드 이름</string>
     <string name="field_type_boolean">참 / 거짓</string>
@@ -370,7 +370,7 @@
     <string name="pin">PIN</string>
     <string name="unlock">잠금 해제</string>
     <string name="thirty_minutes">30분</string>
-    <string name="set_pin_description">Bitwarden 잠금해제에 사용될 PIN 코드를 설정합니다. 이 애플리케이션에서 완전히 로그아웃할 경우 PIN 설정이 초기화됩니다.</string>
+    <string name="set_pin_description">YoloVault 잠금해제에 사용될 PIN 코드를 설정합니다. 이 애플리케이션에서 완전히 로그아웃할 경우 PIN 설정이 초기화됩니다.</string>
     <string name="logged_in_as_on">%2$s에 %1$s으로 로그인되었습니다.</string>
     <string name="vault_locked_master_password">보관함이 잠겨 있습니다. 마스터 비밀번호를 입력하여 계속하세요.</string>
     <string name="vault_locked_pin">보관함이 잠겨 있습니다. PIN 코드를 입력하여 계속하세요.</string>
@@ -420,7 +420,7 @@
     <string name="password_generator_policy_in_effect">하나 이상의 단체 정책이 생성기 규칙에 영항을 미치고 있습니다.</string>
     <string name="unable_to_save_attachment">첨부 파일을 저장하던 도중 문제가 있었습니다. 문제가  계속 발생한다면 웹 보관함에서 저장할 수 있습니다.</string>
     <string name="save_attachment_success">첨부 파일을 성공적으로 저장했습니다.</string>
-    <string name="autofill_tile_accessibility_required">자동 채우기 타일을 사용하려면 Bitwarden 설정에서 \"자동 채우기 접근성 서비스\"를 활성화해주세요.</string>
+    <string name="autofill_tile_accessibility_required">자동 채우기 타일을 사용하려면 YoloVault 설정에서 \"자동 채우기 접근성 서비스\"를 활성화해주세요.</string>
     <string name="autofill_tile_uri_not_found">비밀번호 필드가 탐지되지 않음</string>
     <string name="soft_deleting">휴지통으로 보내는 중...</string>
     <string name="item_soft_deleted">항목이 휴지통으로 이동되었습니다.</string>
@@ -721,8 +721,8 @@ Do you want to switch to this account?</string>
     <string name="continue_to_help_center">도움말 센터로 이동</string>
     <string name="continue_to_privacy_policy">개인정보 처리방침으로 이동하기</string>
     <string name="continue_to_device_settings">기기 설정으로 이동하기</string>
-    <string name="two_step_login_description_long">Bitwarden 웹 앱에서 2단계 로그인을 설정하여 계정을 더욱 안전하게 보호하세요.</string>
-    <string name="change_master_password_description_long">Bitwarden 웹 앱에서 마스터 암호를 변경할 수 있습니다.</string>
+    <string name="two_step_login_description_long">YoloVault 웹 앱에서 2단계 로그인을 설정하여 계정을 더욱 안전하게 보호하세요.</string>
+    <string name="change_master_password_description_long">YoloVault 웹 앱에서 마스터 암호를 변경할 수 있습니다.</string>
     <string name="learn_more_about_how_to_use_bitwarden_on_the_help_center">도움말 센터에서 Bitwarden 사용 방법에 대해 자세히 알아보세요.</string>
     <string name="privacy_policy_description_long">bitwarden.com에서 개인정보처리방침을 확인하세요.</string>
     <string name="explore_more_features_of_your_bitwarden_account_on_the_web_app">웹 앱에서 Bitwarden 계정의 더 많은 기능을 살펴보세요.</string>
@@ -736,8 +736,8 @@ Do you want to switch to this account?</string>
     <string name="duo_two_step_login_is_required_for_your_account">귀하의 계정에는 Duo 2단계 인증이 필요합니다.</string>
     <string name="follow_the_steps_from_duo_to_finish_logging_in">Duo의 단계에 따라 로그인을 완료하세요.</string>
     <string name="launch_duo">Duo 실행</string>
-    <string name="your_passkey_will_be_saved_to_your_bitwarden_vault_for_x">패스키는 Bitwarden 보관함에 %1$s으로 저장됩니다.</string>
-    <string name="your_password_will_be_saved_to_your_bitwarden_vault_for_x">비밀번호는 Bitwarden 보관함에 %1$s으로 저장됩니다</string>
+    <string name="your_passkey_will_be_saved_to_your_bitwarden_vault_for_x">패스키는 YoloVault 보관함에 %1$s으로 저장됩니다.</string>
+    <string name="your_password_will_be_saved_to_your_bitwarden_vault_for_x">비밀번호는 YoloVault 보관함에 %1$s으로 저장됩니다</string>
     <string name="passkeys_not_supported_for_this_app">이 앱에서 패스키를 지원하지 않음</string>
     <string name="passkey_operation_failed_because_browser_is_not_privileged">브라우저에 권한이 없어 패스키 작업 실패</string>
     <string name="passkey_operation_failed_because_browser_signature_does_not_match">브라우저 서명이 일치하지 않아 패스키 작업 실패</string>
@@ -771,7 +771,7 @@ Do you want to switch to this account?</string>
     <string name="level_up_your_logins">로그인의 단계를 높이세요</string>
     <string name="welcome_message_3">생성기를 이용하여 모든 계정에 대해 강력하고 새로운 비밀번호를 만들고 저장하세요.</string>
     <string name="your_data_when_and_where_you_need_it">당신의 데이터, 필요한 때 필요한 곳에서</string>
-    <string name="welcome_message_4">Bitwarden 모바일, 브라우저와 데스크톱 앱으로 다양한 기기 사이에 비밀번호를 제한 없이 저장하세요.</string>
+    <string name="welcome_message_4">YoloVault 모바일, 브라우저와 데스크톱 앱으로 다양한 기기 사이에 비밀번호를 제한 없이 저장하세요.</string>
     <string name="remove_passkey">패스키 제거</string>
     <string name="passkey_removed">패스키 제거됨</string>
     <string name="what_makes_a_password_strong">어떤 비밀번호가 강한 비밀번호인가요?</string>
@@ -823,7 +823,7 @@ Do you want to switch to this account?</string>
     <string name="browser_requires_special_permissions_for_bitwarden_singular">Bitwarden이 비밀번호를 자동 완성하려면 특별한 권한을 부여해야 하는 브라우저를 이용하고 계십니다.</string>
     <string name="browser_requires_special_permissions_for_bitwarden_plural">Bitwarden이 비밀번호를 자동 완성하려면 특별한 권한을 부여해야 하는 브라우저를 이용하고 계십니다.</string>
     <string name="youre_using_a_browser_that_requires_special_permissions_singular">Bitwarden이 비밀번호를 자동 완성하려면 특별한 권한을 부여해야 하는 브라우저를 이용하고 계십니다. 아래에서 원하는 자동 완성 연동 기능을 켜세요.</string>
-    <string name="youre_using_browsers_that_require_special_permissions_plural">You’re using browsers that require special permissions for Bitwarden to autofill your passwords. Enable your preferred autofill integration below.</string>
+    <string name="youre_using_browsers_that_require_special_permissions_plural">You’re using browsers that require special permissions for YoloVault to autofill your passwords. Enable your preferred autofill integration below.</string>
     <string name="use_autofill_to_log_into_your_accounts">자동 채우기를 사용하여 한 번의 탭으로 계정에 로그인하세요.</string>
     <string name="turn_on_later">나중에 켜기</string>
     <string name="turn_on_autofill_later">나중에 자동 채우기를 켜시겠습니까?</string>
@@ -1041,12 +1041,12 @@ Do you want to switch to this account?</string>
     <string name="passkey_operation_failed_because_the_browser_is_not_trusted">브라우저가 신뢰되지 않아 패스키 작업 실패</string>
     <string name="trust">신뢰</string>
     <string name="trusted_by_you_learn_more">Bitwarden이 기본적으로는 신뢰하지 않지만, 사용자님이 직접 패스키 작업을 수행하도록 신뢰한 애플리케이션 또는 브라우저입니다.</string>
-    <string name="trusted_by_community_learn_more">Google Play 스토어에 등록되어 있지는 않지만, Bitwarden 커뮤니티 회원들이 사용 후 안전하다고 보고하여 패스키 작업을 수행하는 것이 신뢰되는 애플리케이션입니다.</string>
+    <string name="trusted_by_community_learn_more">Google Play 스토어에 등록되어 있지는 않지만, YoloVault 커뮤니티 회원들이 사용 후 안전하다고 보고하여 패스키 작업을 수행하는 것이 신뢰되는 애플리케이션입니다.</string>
     <string name="trusted_by_google_learn_more">Google에서 안전하다고 간주하며 Google Play 스토어에서 사용할 수 있는 애플리케이션입니다.</string>
     <string name="trusted_by_you">사용자님이 신뢰하는 앱</string>
     <string name="trusted_by_the_community">커뮤니티에서 신뢰하는 앱</string>
     <string name="trusted_by_google">Google에서 신뢰하는 앱</string>
-    <string name="privileged_apps_description">사용자를 피싱 시도로부터 보호하기 위해, Bitwarden은 기본적으로 Google 또는 Bitwarden 커뮤니티에서 신뢰하는 애플리케이션이나 웹 브라우저를 통해서만 패스키 작업을 완료합니다.</string>
+    <string name="privileged_apps_description">사용자를 피싱 시도로부터 보호하기 위해, Bitwarden은 기본적으로 Google 또는 YoloVault 커뮤니티에서 신뢰하는 애플리케이션이나 웹 브라우저를 통해서만 패스키 작업을 완료합니다.</string>
     <string name="about_privileged_applications">권한이 있는 애플리케이션에 대하여</string>
     <string name="learn_more_about_privileged_apps">권한이 있는 앱에 대해 더 알아보기</string>
     <string name="privileged_apps">권한이 있는 앱</string>
@@ -1109,7 +1109,7 @@ Do you want to switch to this account?</string>
     <string name="data_backup_title">데이터 백업</string>
     <string name="data_backup_message">Bitwarden Authenticator 데이터는 백업되며 정기적인 기기 백업으로 복원할 수 있습니다.</string>
     <string name="import_2fas_password_protected_not_supported">2FAS 암호로 보호된 파일에서 가져오기는 지원되지 않습니다. 암호로 보호되지 않은 내보낸 파일로 다시 시도하세요.</string>
-    <string name="import_bitwarden_unsupported_format">Bitwarden CSV 파일 가져오기는 지원되지 않습니다. 내보낸 JSON 파일로 다시 시도하세요.</string>
+    <string name="import_bitwarden_unsupported_format">YoloVault CSV 파일 가져오기는 지원되지 않습니다. 내보낸 JSON 파일로 다시 시도하세요.</string>
     <string name="download_bitwarden_card_title">Bitwarden 앱 다운로드</string>
     <string name="download_bitwarden_card_message">모든 로그인을 저장하고 인증 코드를 Authenticator 앱과 직접 동기화하세요.</string>
     <string name="download_now">지금 다운로드</string>
@@ -1175,7 +1175,7 @@ Do you want to switch to this account?</string>
         <item quantity="other">항목 %1$d개를 보관함으로 가져왔습니다.</item>
     </plurals>
     <string name="enable_browser_autofill_to_keep_filling_passwords">비밀번호 계속 채우기를 위해 브라우저 자동 채우기 활성화</string>
-    <string name="your_browser_recently_updated_how_autofill_works_singular">브라우저가 최근 업데이트되어 Bitwarden 자동 채우기가 비활성화되었습니다. Bitwarden으로 비밀번호 채우기를 계속하려면 자동 채우기 설정에서 브라우저 자동 채우기를 활성화하세요.</string>
+    <string name="your_browser_recently_updated_how_autofill_works_singular">브라우저가 최근 업데이트되어 YoloVault 자동 채우기가 비활성화되었습니다. Bitwarden으로 비밀번호 채우기를 계속하려면 자동 채우기 설정에서 브라우저 자동 채우기를 활성화하세요.</string>
     <string name="not_now">나중에</string>
     <string name="import_from_bitwarden">Bitwarden에서 가져오기</string>
     <string name="select_account">계정 선택</string>
@@ -1185,7 +1185,7 @@ Do you want to switch to this account?</string>
     <string name="verify_your_master_password">마스터 암호 확인</string>
     <string name="having_trouble_with_autofill">자동 완성에 문제가 있으신가요?</string>
     <string name="access_help_and_troubleshooting_documentation_here">여기에서 도움말 및 문제 해결 문서를 확인하세요</string>
-    <string name="import_passwords_passkeys_and_other_item_types_from_your_vault">Bitwarden 보관함에서 비밀번호, 패스키 및 기타 항목 유형을 가져옵니다.</string>
+    <string name="import_passwords_passkeys_and_other_item_types_from_your_vault">YoloVault 보관함에서 비밀번호, 패스키 및 기타 항목 유형을 가져옵니다.</string>
     <string name="items_to_import">가져올 항목</string>
     <string name="exporting_items">항목 내보내는 중…</string>
     <string name="passwords">비밀번호</string>
@@ -1426,7 +1426,7 @@ Do you want to switch to this account?</string>
     <string name="use_this_username">Use this username</string>
     <string name="create_login">Create login</string>
     <string name="keep_unlocking_with_biometrics">Keep unlocking with biometrics</string>
-    <string name="confirm_your_biometrics_again_to_keep_using_them">Confirm your biometrics again to keep using them to unlock Bitwarden.</string>
+    <string name="confirm_your_biometrics_again_to_keep_using_them">Confirm your biometrics again to keep using them to unlock YoloVault.</string>
     <string name="turn_off">Turn off</string>
     <string name="turn_off_biometric_question">Turn off biometrics?</string>
     <string name="unlocking_will_require_your_master_password">Unlocking will require your master password. You can turn biometrics back on in Settings.</string>
@@ -1434,7 +1434,7 @@ Do you want to switch to this account?</string>
     <string name="bitwarden_can_suggest_your_passwords_and_other_credentials">Bitwarden은 앱 및 웹사이트에 로그인할 때 비밀번호 및 기타 자격 증명을 제안할 수 있습니다.</string>
     <string name="dont_remind_me_again">Don’t remind me again</string>
     <string name="turn_on_autofill_in_x">Turn on autofill in %1$s</string>
-    <string name="x_needs_one_more_setting_before_bitwarden_can_fill_your_passwords">%1$s needs one more setting before Bitwarden can fill your passwords.</string>
+    <string name="x_needs_one_more_setting_before_bitwarden_can_fill_your_passwords">%1$s needs one more setting before YoloVault can fill your passwords.</string>
     <string name="turn_on_in_x">Turn on in %1$s</string>
     <string name="having_trouble_get_help">Having trouble? Get help</string>
     <string name="text_to_share_required">Text to share (required)</string>
