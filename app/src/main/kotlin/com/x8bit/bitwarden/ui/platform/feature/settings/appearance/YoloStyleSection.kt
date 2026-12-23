@@ -338,7 +338,7 @@ private fun StyleSwitch(
 ) {
     BitwardenSwitch(
         label = label,
-        supportingText = supportingText,
+        subtext = supportingText,
         isChecked = isChecked,
         onCheckedChange = onCheckedChange,
         cardStyle = cardStyle,

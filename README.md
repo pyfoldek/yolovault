@@ -4,6 +4,8 @@
 
 Форк [bitwarden/android](https://github.com/bitwarden/android). Шифрование, синхронизация и автозаполнение взяты оттуда без изменений.
 
+<img src="docs/screens/vault-dark.png" width="19%"> <img src="docs/screens/vault-light.png" width="19%"> <img src="docs/screens/vault-green-amoled.png" width="19%"> <img src="docs/screens/settings.png" width="19%"> <img src="docs/screens/health.png" width="19%">
+
 ## Что добавлено
 
 - **Material You:** 12 цветов и свой оттенок, скругление от 30 до 160 %, три высоты строк, AMOLED-чёрный, отдельные карточки

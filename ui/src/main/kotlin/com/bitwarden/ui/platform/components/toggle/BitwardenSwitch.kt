@@ -8,7 +8,6 @@ import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.RowScope
 import androidx.compose.foundation.layout.Spacer
 import androidx.compose.foundation.layout.defaultMinSize
-import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.height
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.size
@@ -37,7 +36,6 @@ import com.bitwarden.ui.platform.base.util.toAnnotatedString
 import com.bitwarden.ui.platform.components.button.BitwardenHelpIconButton
 import com.bitwarden.ui.platform.components.button.BitwardenStandardIconButton
 import com.bitwarden.ui.platform.components.button.model.BitwardenHelpButtonData
-import com.bitwarden.ui.platform.components.divider.BitwardenHorizontalDivider
 import com.bitwarden.ui.platform.components.model.CardStyle
 import com.bitwarden.ui.platform.components.row.BitwardenRowOfActions
 import com.bitwarden.ui.platform.components.support.BitwardenSupportingContent
@@ -313,7 +311,7 @@ fun BitwardenSwitch(
                             } else {
                                 BitwardenTheme.colorScheme.filledButton.foregroundDisabled
                             },
-                            maxLines = 2,
+                            maxLines = 4,
                             overflow = TextOverflow.Ellipsis,
                             modifier = Modifier.testTag(tag = "SwitchSubtext"),
                         )
@@ -350,12 +348,6 @@ private fun ColumnScope.SupportingContent(
     paddingValues: PaddingValues,
     content: @Composable ColumnScope.() -> Unit,
 ) {
-    Spacer(modifier = Modifier.height(height = 12.dp))
-    BitwardenHorizontalDivider(
-        modifier = Modifier
-            .fillMaxWidth()
-            .padding(start = 16.dp),
-    )
     BitwardenSupportingContent(
         cardStyle = null,
         insets = paddingValues,
