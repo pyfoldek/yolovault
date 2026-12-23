@@ -68,7 +68,7 @@ internal fun BitwardenBaseButton(
                 modifier = Modifier
                     .defaultMinSize(
                         minWidth = ButtonDefaults.MinWidth,
-                        minHeight = ButtonDefaults.MinHeight,
+                        minHeight = 50.dp,
                     )
                     .interactiveBorder(
                         interactionSource = interactionSource,

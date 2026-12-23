@@ -126,6 +126,8 @@ fun SearchContent(
                         SelectionItemData(
                             text = option.title(),
                             contentDescription = option.contentDescription(),
+                            isQuickAction = option is
+                                ListingItemOverflowAction.VaultAction.CopyPasswordClick,
                             onClick = {
                                 when (option) {
                                     is ListingItemOverflowAction.SendAction -> {

@@ -5,6 +5,7 @@ import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.Spacer
 import androidx.compose.foundation.layout.defaultMinSize
+import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.size
 import androidx.compose.foundation.layout.width
 import androidx.compose.material3.Text
@@ -31,11 +32,13 @@ import com.bitwarden.ui.platform.components.button.BitwardenStandardIconButton
 import com.bitwarden.ui.platform.components.dialog.BitwardenSelectionDialog
 import com.bitwarden.ui.platform.components.dialog.row.BitwardenBasicDialogRow
 import com.bitwarden.ui.platform.components.icon.BitwardenIcon
+import com.bitwarden.ui.platform.components.icon.YoloItemAvatar
 import com.bitwarden.ui.platform.components.icon.model.IconData
 import com.bitwarden.ui.platform.components.model.CardStyle
 import com.bitwarden.ui.platform.resource.BitwardenDrawable
 import com.bitwarden.ui.platform.resource.BitwardenString
 import com.bitwarden.ui.platform.theme.BitwardenTheme
+import com.bitwarden.ui.platform.theme.yolo.LocalYoloStyle
 import kotlinx.collections.immutable.ImmutableList
 import kotlinx.collections.immutable.persistentListOf
 
@@ -79,25 +82,33 @@ fun BitwardenListItem(
     trailingLabelIcons: ImmutableList<IconData> = persistentListOf(),
 ) {
     var shouldShowDialog by rememberSaveable { mutableStateOf(false) }
+    val yoloStyle = LocalYoloStyle.current
+    val quickAction = selectionDataList
+        .firstOrNull { it.isQuickAction }
+        ?.takeIf { yoloStyle.isQuickCopy }
+    val verticalPadding = 6.dp + (yoloStyle.density.extraHeightDp / 2).dp
     Row(
         modifier = modifier
-            .defaultMinSize(minHeight = 60.dp)
+            .padding(vertical = if (yoloStyle.isSeparateCards) 3.dp else 0.dp)
+            .defaultMinSize(minHeight = 60.dp + yoloStyle.density.extraHeightDp.dp)
             .cardStyle(
-                cardStyle = cardStyle,
+                cardStyle = if (yoloStyle.isSeparateCards) CardStyle.Full else cardStyle,
                 onClick = onClick,
                 role = Role.Button,
-                paddingStart = 16.dp,
-                paddingEnd = 4.dp,
+                paddingStart = 12.dp,
+                paddingEnd = 6.dp,
+                paddingTop = verticalPadding,
+                paddingBottom = verticalPadding,
+                onLongClick = quickAction?.onClick,
+                onLongClickLabel = quickAction?.text,
             ),
         verticalAlignment = Alignment.CenterVertically,
-        horizontalArrangement = Arrangement.spacedBy(16.dp),
+        horizontalArrangement = Arrangement.spacedBy(14.dp),
     ) {
-        BitwardenIcon(
+        YoloItemAvatar(
+            name = label,
             iconData = startIcon,
-            tint = BitwardenTheme.colorScheme.icon.primary,
-            modifier = Modifier
-                .nullableTestTag(tag = startIconTestTag)
-                .size(size = 24.dp),
+            modifier = Modifier.nullableTestTag(tag = startIconTestTag),
         )
 
         Column(modifier = Modifier.weight(1f)) {
@@ -177,13 +188,15 @@ fun BitwardenListItem(
 }
 
 /**
- * Wrapper for an individual selection item's data.
+ * Wrapper for an individual selection item's data. The first item marked with [isQuickAction] also
+ * runs on a long press.
  */
 data class SelectionItemData(
     val text: String,
     val onClick: () -> Unit,
     val contentDescription: String = text,
     val testTag: String? = null,
+    val isQuickAction: Boolean = false,
 )
 
 @Preview

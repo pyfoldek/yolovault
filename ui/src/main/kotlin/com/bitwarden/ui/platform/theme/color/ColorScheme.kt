@@ -218,7 +218,7 @@ internal fun dynamicBitwardenColorScheme(
         isDynamicTheme = true,
         text = BitwardenColorScheme.TextColors(
             primary = materialColorScheme.onBackground,
-            secondary = materialColorScheme.onSurface,
+            secondary = materialColorScheme.onSurfaceVariant,
             interaction = materialColorScheme.primary,
             reversed = materialColorScheme.onTertiary,
             codePink = defaultTheme.text.codePink,
@@ -238,7 +238,7 @@ internal fun dynamicBitwardenColorScheme(
             segmentedNav = materialColorScheme.outline,
         ),
         icon = BitwardenColorScheme.IconColors(
-            primary = materialColorScheme.onBackground,
+            primary = materialColorScheme.onSurfaceVariant,
             secondary = materialColorScheme.primary,
             reversed = materialColorScheme.inversePrimary,
             badgeBackground = materialColorScheme.error,
@@ -273,7 +273,7 @@ internal fun dynamicBitwardenColorScheme(
         ),
         status = BitwardenColorScheme.StatusColors(
             strong = defaultTheme.status.strong,
-            good = defaultTheme.status.good,
+            good = materialColorScheme.primary,
             weak1 = defaultTheme.status.weak1,
             weak2 = defaultTheme.status.weak2,
             error = defaultTheme.status.error,

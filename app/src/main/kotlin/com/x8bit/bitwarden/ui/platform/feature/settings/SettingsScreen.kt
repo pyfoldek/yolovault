@@ -28,6 +28,7 @@ import com.bitwarden.ui.platform.components.appbar.NavigationIcon
 import com.bitwarden.ui.platform.components.button.model.BitwardenButtonData
 import com.bitwarden.ui.platform.components.card.BitwardenActionCard
 import com.bitwarden.ui.platform.components.icon.model.IconData
+import com.bitwarden.ui.platform.components.model.CardStyle
 import com.bitwarden.ui.platform.components.row.BitwardenPushRow
 import com.bitwarden.ui.platform.components.scaffold.BitwardenScaffold
 import com.bitwarden.ui.platform.components.util.rememberVectorPainter
@@ -53,6 +54,7 @@ fun SettingsScreen(
     onNavigateToVault: () -> Unit,
     onNavigateToPlan: () -> Unit,
     viewModel: SettingsViewModel,
+    onNavigateToVaultHealth: () -> Unit = {},
     intentManager: IntentManager = LocalIntentManager.current,
 ) {
     val state by viewModel.stateFlow.collectAsStateWithLifecycle()
@@ -126,6 +128,33 @@ fun SettingsScreen(
                     modifier = Modifier
                         .fillMaxWidth()
                         .standardHorizontalMargin(),
+                )
+                Spacer(modifier = Modifier.height(height = 12.dp))
+            }
+            if (!state.shouldShowCloseButton) {
+                BitwardenPushRow(
+                    text = stringResource(id = BitwardenString.yolo_health_title),
+                    description = stringResource(id = BitwardenString.yolo_health_subtitle),
+                    onClick = onNavigateToVaultHealth,
+                    cardStyle = CardStyle.Top(),
+                    leadingIcon = IconData.Local(iconRes = BitwardenDrawable.ic_shield),
+                    modifier = Modifier
+                        .testTag(tag = "VaultHealthButton")
+                        .standardHorizontalMargin()
+                        .fillMaxWidth(),
+                )
+                BitwardenPushRow(
+                    text = stringResource(id = BitwardenString.yolo_lock_everything),
+                    description = stringResource(
+                        id = BitwardenString.yolo_lock_everything_subtitle,
+                    ),
+                    onClick = { viewModel.trySendAction(SettingsAction.LockEverythingClick) },
+                    cardStyle = CardStyle.Bottom,
+                    leadingIcon = IconData.Local(iconRes = BitwardenDrawable.ic_locked),
+                    modifier = Modifier
+                        .testTag(tag = "LockEverythingButton")
+                        .standardHorizontalMargin()
+                        .fillMaxWidth(),
                 )
                 Spacer(modifier = Modifier.height(height = 12.dp))
             }

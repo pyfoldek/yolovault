@@ -70,6 +70,12 @@ sealed class SettingsGraph : NavKey {
     data object AboutRoute : SettingsGraph()
 
     /**
+     * The type-safe route for the password check screen.
+     */
+    @Serializable
+    data object VaultHealthRoute : SettingsGraph()
+
+    /**
      * The type-safe route for the plan screen, with the navigation bar visible.
      */
     @Serializable

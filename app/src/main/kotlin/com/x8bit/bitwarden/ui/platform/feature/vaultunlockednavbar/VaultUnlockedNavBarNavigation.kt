@@ -49,6 +49,7 @@ import com.x8bit.bitwarden.ui.vault.feature.importlogins.navigateToImportLoginsS
 import com.x8bit.bitwarden.ui.vault.feature.item.navigateToVaultItem
 import com.x8bit.bitwarden.ui.vault.feature.vault.VaultGraph
 import com.x8bit.bitwarden.ui.vault.feature.vault.vaultDestinations
+import com.x8bit.bitwarden.ui.vault.model.VaultItemCipherType
 
 /**
  * Add the vault unlocked navigation bar to the vault unlocked navigation entries. The
@@ -242,6 +243,14 @@ private fun VaultUnlockedNavBarNavigationControllers.settingsEntryProvider(
         onNavigateToUpgradedToPremium = {
             vaultUnlockedNavigationController.navigateToUpgradedToPremium(
                 planMode = PlanMode.Standard,
+            )
+        },
+        onNavigateToLogin = {
+            vaultUnlockedNavigationController.navigateToVaultItem(
+                route = VaultUnlockedGraph.VaultItemRoute(
+                    vaultItemId = it,
+                    cipherType = VaultItemCipherType.LOGIN,
+                ),
             )
         },
     )

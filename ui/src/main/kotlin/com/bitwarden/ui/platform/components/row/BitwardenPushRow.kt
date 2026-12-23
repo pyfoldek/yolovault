@@ -19,12 +19,13 @@ import androidx.compose.ui.unit.dp
 import com.bitwarden.ui.platform.base.util.cardStyle
 import com.bitwarden.ui.platform.base.util.mirrorIfRtl
 import com.bitwarden.ui.platform.components.badge.NotificationBadge
-import com.bitwarden.ui.platform.components.icon.BitwardenIcon
+import com.bitwarden.ui.platform.components.icon.YoloIconTile
 import com.bitwarden.ui.platform.components.icon.model.IconData
 import com.bitwarden.ui.platform.components.model.CardStyle
 import com.bitwarden.ui.platform.components.util.rememberVectorPainter
 import com.bitwarden.ui.platform.resource.BitwardenDrawable
 import com.bitwarden.ui.platform.theme.BitwardenTheme
+import com.bitwarden.ui.platform.theme.yolo.LocalYoloStyle
 
 /**
  * Reusable row with push icon built in.
@@ -50,12 +51,12 @@ fun BitwardenPushRow(
     Row(
         modifier = modifier
             .fillMaxWidth()
-            .defaultMinSize(minHeight = 60.dp)
+            .defaultMinSize(minHeight = 60.dp + LocalYoloStyle.current.density.extraHeightDp.dp)
             .cardStyle(
                 cardStyle = cardStyle,
                 onClick = onClick,
                 role = Role.Button,
-                paddingStart = leadingIcon?.let { 12.dp } ?: 16.dp,
+                paddingStart = leadingIcon?.let { 14.dp } ?: 18.dp,
                 paddingEnd = 20.dp,
                 paddingTop = 6.dp,
                 paddingBottom = 6.dp,
@@ -70,12 +71,8 @@ fun BitwardenPushRow(
                 .weight(weight = 1f),
         ) {
             leadingIcon?.let {
-                BitwardenIcon(
-                    iconData = it,
-                    tint = BitwardenTheme.colorScheme.icon.primary,
-                    modifier = Modifier.size(size = 24.dp),
-                )
-                Spacer(modifier = Modifier.width(width = 12.dp))
+                YoloIconTile(iconData = it)
+                Spacer(modifier = Modifier.width(width = 16.dp))
             }
             Column {
                 Text(

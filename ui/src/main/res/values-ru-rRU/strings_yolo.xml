@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="yolo_health_title">Проверка паролей</string>
+    <string name="yolo_health_subtitle">Слабые, повторяющиеся и утёкшие пароли</string>
+    <string name="yolo_health_checking">Проверяем пароли на этом устройстве…</string>
+    <string name="yolo_health_no_issues">Проблем не найдено</string>
+    <string name="yolo_health_leaks_description">Проверка выше прошла на этом устройстве. Можно ещё поискать пароли в базе известных утечек Have I Been Pwned: туда уходят только первые 5 символов хеша каждого пароля.</string>
+    <string name="yolo_health_leaks_button">Искать утечки</string>
+    <string name="yolo_health_leaks_running">Ищем утечки…</string>
+    <string name="yolo_health_leaks_done">Поиск утечек завершён. Логины с утёкшим паролем стоят первыми в списке.</string>
+    <string name="yolo_health_leaks_incomplete">Часть паролей проверить не удалось. Проверь подключение и попробуй ещё раз.</string>
+    <plurals name="yolo_health_checked">
+        <item quantity="one">Проверен %1$d пароль</item>
+        <item quantity="few">Проверено %1$d пароля</item>
+        <item quantity="many">Проверено %1$d паролей</item>
+        <item quantity="other">Проверено %1$d пароля</item>
+    </plurals>
+    <string name="yolo_issue_leaked">Утёк</string>
+    <string name="yolo_issue_reused">Повторяется</string>
+    <string name="yolo_issue_weak">Слабый</string>
+    <string name="yolo_issue_insecure_url">Сайт без HTTPS</string>
+    <string name="yolo_issue_old">Старше года</string>
+    <string name="yolo_lock_everything">Заблокировать всё</string>
+    <string name="yolo_lock_everything_subtitle">Блокирует все аккаунты и очищает буфер обмена</string>
+    <string name="yolo_color">Цвет</string>
+    <string name="yolo_color_number">Цвет %1$d</string>
+    <string name="yolo_custom_color">Свой оттенок</string>
+    <string name="yolo_roundness">Скругление</string>
+    <string name="yolo_density">Высота строк</string>
+    <string name="yolo_density_compact">Плотно</string>
+    <string name="yolo_density_comfortable">Средне</string>
+    <string name="yolo_density_large">Крупно</string>
+    <string name="yolo_amoled">AMOLED-чёрный</string>
+    <string name="yolo_amoled_description">Чисто чёрный фон в тёмной теме</string>
+    <string name="yolo_separate_cards">Отдельные карточки</string>
+    <string name="yolo_separate_cards_description">Каждая запись на своей карточке</string>
+    <string name="yolo_letter_avatars">Буквенные аватары</string>
+    <string name="yolo_letter_avatars_description">Цветные буквы рисуются на устройстве, и ни один сервер не узнаёт, какими сайтами ты пользуешься</string>
+    <string name="yolo_quick_copy">Копирование долгим нажатием</string>
+    <string name="yolo_quick_copy_description">Удерживай логин в списке, чтобы скопировать пароль</string>
+    <string name="yolo_face_down_lock">Блокировка экраном вниз</string>
+    <string name="yolo_face_down_lock_description">Положи телефон экраном вниз при открытом приложении: все аккаунты заблокируются, буфер обмена очистится</string>
+</resources>

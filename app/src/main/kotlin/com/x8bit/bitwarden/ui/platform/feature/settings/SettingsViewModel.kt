@@ -15,6 +15,7 @@ import com.x8bit.bitwarden.data.billing.repository.util.isPremiumViewEligible
 import com.x8bit.bitwarden.data.platform.manager.FirstTimeActionManager
 import com.x8bit.bitwarden.data.platform.manager.SpecialCircumstanceManager
 import com.x8bit.bitwarden.data.platform.manager.model.SpecialCircumstance
+import com.x8bit.bitwarden.data.platform.manager.panic.PanicLockManager
 import dagger.assisted.Assisted
 import dagger.assisted.AssistedFactory
 import dagger.assisted.AssistedInject
@@ -37,6 +38,7 @@ class SettingsViewModel @AssistedInject constructor(
     firstTimeActionManager: FirstTimeActionManager,
     private val authRepository: AuthRepository,
     private val premiumStateManager: PremiumStateManager,
+    private val panicLockManager: PanicLockManager,
 ) : BaseViewModel<SettingsState, SettingsEvent, SettingsAction>(
     initialState = SettingsState(
         isPreAuth = isPreAuth,
@@ -111,6 +113,7 @@ class SettingsViewModel @AssistedInject constructor(
 
     override fun handleAction(action: SettingsAction): Unit = when (action) {
         is SettingsAction.CloseClick -> handleCloseClick()
+        SettingsAction.LockEverythingClick -> panicLockManager.lockEverything()
         is SettingsAction.SettingsClick -> handleSettingsClick(action)
         SettingsAction.UpgradedToPremiumCardClick -> handleUpgradedToPremiumCardClick()
         SettingsAction.UpgradedToPremiumCardDismiss -> handleUpgradedToPremiumCardDismiss()
@@ -349,6 +352,11 @@ sealed class SettingsAction {
      * The user has clicked the close button.
      */
     data object CloseClick : SettingsAction()
+
+    /**
+     * User clicked the row that locks all accounts.
+     */
+    data object LockEverythingClick : SettingsAction()
 
     /**
      * User clicked a settings row.

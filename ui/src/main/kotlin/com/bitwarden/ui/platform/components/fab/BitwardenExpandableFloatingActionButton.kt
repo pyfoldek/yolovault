@@ -8,6 +8,7 @@ import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.PaddingValues
 import androidx.compose.foundation.layout.Row
+import androidx.compose.foundation.layout.defaultMinSize
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.sizeIn
@@ -158,12 +159,14 @@ fun BitwardenExpandableFloatingActionButton(
                             .nullableTestTag(tag = expandableFabIcon.icon.testTag),
                     )
                 },
-                modifier = Modifier.interactiveBorder(
-                    interactionSource = interactionSource,
-                    shape = BitwardenTheme.shapes.fab,
-                    color = contentColor,
-                    inset = 2.dp,
-                ),
+                modifier = Modifier
+                    .defaultMinSize(minWidth = 64.dp, minHeight = 64.dp)
+                    .interactiveBorder(
+                        interactionSource = interactionSource,
+                        shape = BitwardenTheme.shapes.fab,
+                        color = contentColor,
+                        inset = 2.dp,
+                    ),
             )
         }
     }

@@ -358,6 +358,17 @@
             </intent-filter>
         </service>
 
+        <service
+            android:name=".data.tiles.YoloLockTileService"
+            android:exported="true"
+            android:icon="@drawable/ic_locked"
+            android:label="@string/yolo_lock_everything"
+            android:permission="android.permission.BIND_QUICK_SETTINGS_TILE">
+            <intent-filter>
+                <action android:name="android.service.quicksettings.action.QS_TILE" />
+            </intent-filter>
+        </service>
+
         <meta-data
             android:name="android.content.APP_RESTRICTIONS"
             android:resource="@xml/app_restrictions" />

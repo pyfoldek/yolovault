@@ -8,6 +8,7 @@ import androidx.compose.foundation.BorderStroke
 import androidx.compose.foundation.ScrollState
 import androidx.compose.foundation.background
 import androidx.compose.foundation.clickable
+import androidx.compose.foundation.combinedClickable
 import androidx.compose.foundation.interaction.MutableInteractionSource
 import androidx.compose.foundation.interaction.collectIsHoveredAsState
 import androidx.compose.foundation.layout.PaddingValues
@@ -151,8 +152,20 @@ fun Modifier.nullableClickable(
     indicationColor: Color = BitwardenTheme.colorScheme.background.pressed,
     enabled: Boolean = true,
     role: Role? = null,
+    onLongClick: (() -> Unit)? = null,
+    onLongClickLabel: String? = null,
 ): Modifier =
-    if (onClick != null) {
+    if (onClick != null && onLongClick != null) {
+        this.combinedClickable(
+            interactionSource = interactionSource,
+            indication = ripple(color = indicationColor),
+            onClick = onClick,
+            onLongClick = onLongClick,
+            onLongClickLabel = onLongClickLabel,
+            enabled = enabled,
+            role = role,
+        )
+    } else if (onClick != null) {
         this.clickable(
             interactionSource = interactionSource,
             indication = ripple(color = indicationColor),
@@ -486,6 +499,8 @@ fun Modifier.cardStyle(
     containerColor: Color = BitwardenTheme.colorScheme.background.secondary,
     indicationColor: Color = BitwardenTheme.colorScheme.background.pressed,
     interactionSource: MutableInteractionSource = remember { MutableInteractionSource() },
+    onLongClick: (() -> Unit)? = null,
+    onLongClickLabel: String? = null,
 ): Modifier =
     this.cardStyle(
         cardStyle = cardStyle,
@@ -501,6 +516,8 @@ fun Modifier.cardStyle(
         containerColor = containerColor,
         indicationColor = indicationColor,
         interactionSource = interactionSource,
+        onLongClick = onLongClick,
+        onLongClickLabel = onLongClickLabel,
     )
 
 /**
@@ -518,6 +535,8 @@ fun Modifier.cardStyle(
     containerColor: Color = BitwardenTheme.colorScheme.background.secondary,
     indicationColor: Color = BitwardenTheme.colorScheme.background.pressed,
     interactionSource: MutableInteractionSource = remember { MutableInteractionSource() },
+    onLongClick: (() -> Unit)? = null,
+    onLongClickLabel: String? = null,
 ): Modifier =
     this
         .cardBackground(
@@ -531,6 +550,8 @@ fun Modifier.cardStyle(
             interactionSource = interactionSource,
             indicationColor = indicationColor,
             role = role,
+            onLongClick = onLongClick,
+            onLongClickLabel = onLongClickLabel,
         )
         .cardPadding(
             cardStyle = cardStyle,
@@ -566,10 +587,6 @@ fun Modifier.cardBackground(
         .clip(shape = shape)
         .background(color = color, shape = shape)
         .interactiveBorder(interactionSource = interactionSource, shape = shape)
-        .bottomDivider(
-            paddingStart = cardStyle.dividerPadding,
-            enabled = cardStyle.hasDivider,
-        )
 }
 
 /**

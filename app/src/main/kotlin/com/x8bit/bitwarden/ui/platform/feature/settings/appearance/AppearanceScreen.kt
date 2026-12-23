@@ -125,6 +125,8 @@ fun AppearanceScreen(
                 )
                 Spacer(modifier = Modifier.height(height = 8.dp))
             }
+            YoloStyleSection(isSeedEnabled = !state.isDynamicColorsEnabled)
+            Spacer(modifier = Modifier.height(height = 8.dp))
             BitwardenSwitch(
                 label = stringResource(id = BitwardenString.show_website_icons),
                 supportingText = stringResource(

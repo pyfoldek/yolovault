@@ -5,15 +5,17 @@ import android.os.Build
 import androidx.compose.foundation.isSystemInDarkTheme
 import androidx.compose.material3.LocalRippleConfiguration
 import androidx.compose.material3.MaterialTheme
-import androidx.compose.material3.darkColorScheme
 import androidx.compose.material3.dynamicDarkColorScheme
 import androidx.compose.material3.dynamicLightColorScheme
-import androidx.compose.material3.lightColorScheme
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.CompositionLocalProvider
 import androidx.compose.runtime.ProvidableCompositionLocal
 import androidx.compose.runtime.ReadOnlyComposable
+import androidx.compose.runtime.collectAsState
 import androidx.compose.runtime.compositionLocalOf
+import androidx.compose.runtime.getValue
+import androidx.compose.runtime.remember
+import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.platform.LocalContext
 import com.bitwarden.core.util.isBuildVersionAtLeast
 import com.bitwarden.ui.platform.components.field.interceptor.IncognitoInput
@@ -29,6 +31,9 @@ import com.bitwarden.ui.platform.theme.shape.bitwardenShapes
 import com.bitwarden.ui.platform.theme.type.BitwardenTypography
 import com.bitwarden.ui.platform.theme.type.bitwardenTypography
 import com.bitwarden.ui.platform.theme.type.toMaterialTypography
+import com.bitwarden.ui.platform.theme.yolo.LocalYoloStyle
+import com.bitwarden.ui.platform.theme.yolo.YoloStyleStore
+import com.bitwarden.ui.platform.theme.yolo.yoloColorScheme
 import com.bitwarden.ui.platform.util.isDarkMode
 
 /**
@@ -72,38 +77,59 @@ fun BitwardenTheme(
 ) {
     val isDarkTheme = theme.isDarkMode(isSystemDarkMode = isSystemInDarkTheme())
     val isDynamicEnabled = dynamicColor && isBuildVersionAtLeast(version = Build.VERSION_CODES.S)
-    // Get the material color schemes from the OS.
-    val darkMaterialColorScheme = if (isDynamicEnabled) {
-        dynamicDarkColorScheme(context = context)
-    } else {
-        darkColorScheme()
+    val yoloStyle by remember(context) { YoloStyleStore.styleFlow(context = context) }
+        .collectAsState()
+    // Building a palette is not free, so it is only redone when the colors actually change.
+    val lightMaterialColorScheme = remember(isDynamicEnabled, yoloStyle.seed, context) {
+        if (isDynamicEnabled) {
+            dynamicLightColorScheme(context = context)
+        } else {
+            yoloColorScheme(seed = yoloStyle.seed, isDark = false, isAmoled = false)
+        }
     }
-    val lightMaterialColorScheme = if (isDynamicEnabled) {
-        dynamicLightColorScheme(context = context)
-    } else {
-        lightColorScheme()
+    val darkMaterialColorScheme = remember(
+        isDynamicEnabled,
+        yoloStyle.seed,
+        yoloStyle.isAmoled,
+        context,
+    ) {
+        if (isDynamicEnabled) {
+            dynamicDarkColorScheme(context = context).let {
+                if (yoloStyle.isAmoled) {
+                    it.copy(background = Color.Black, surface = Color.Black)
+                } else {
+                    it
+                }
+            }
+        } else {
+            yoloColorScheme(seed = yoloStyle.seed, isDark = true, isAmoled = yoloStyle.isAmoled)
+        }
     }
     val materialColorScheme = if (isDarkTheme) darkMaterialColorScheme else lightMaterialColorScheme
     // Convert the material color schemes to Bitwarden color schemes.
-    val lightDynamicColorScheme = dynamicBitwardenColorScheme(
-        materialColorScheme = lightMaterialColorScheme,
-        isDarkTheme = false,
-    )
-    val darkDynamicColorScheme = dynamicBitwardenColorScheme(
-        materialColorScheme = darkMaterialColorScheme,
-        isDarkTheme = true,
-    )
-    val bitwardenColorScheme = when {
-        isDynamicEnabled -> if (isDarkTheme) darkDynamicColorScheme else lightDynamicColorScheme
-        isDarkTheme -> darkBitwardenColorScheme
-        else -> lightBitwardenColorScheme
+    val lightDynamicColorScheme = remember(lightMaterialColorScheme) {
+        dynamicBitwardenColorScheme(
+            materialColorScheme = lightMaterialColorScheme,
+            isDarkTheme = false,
+        )
+    }
+    val darkDynamicColorScheme = remember(darkMaterialColorScheme) {
+        dynamicBitwardenColorScheme(
+            materialColorScheme = darkMaterialColorScheme,
+            isDarkTheme = true,
+        )
+    }
+    val bitwardenColorScheme = if (isDarkTheme) darkDynamicColorScheme else lightDynamicColorScheme
+    val shapes = remember(yoloStyle.cornerScale) {
+        bitwardenShapes(cornerScale = yoloStyle.cornerScale)
     }
     // Provide the selected color scheme as well as the dynamic ones for override support.
     CompositionLocalProvider(
         LocalBitwardenColorScheme provides bitwardenColorScheme,
         LocalBitwardenDynamicLightColorScheme provides lightDynamicColorScheme,
         LocalBitwardenDynamicDarkColorScheme provides darkDynamicColorScheme,
-        LocalBitwardenShapes provides bitwardenShapes,
+        LocalBitwardenShapes provides shapes,
+        LocalYoloStyle provides yoloStyle,
         LocalBitwardenTypography provides bitwardenTypography,
         LocalRippleConfiguration provides bitwardenColorScheme.toRippleConfig(),
     ) {

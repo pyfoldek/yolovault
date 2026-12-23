@@ -46,6 +46,12 @@ import java.security.GeneralSecurityException
 import java.time.Instant
 import javax.crypto.Cipher
 
+/**
+ * Website icons are off by default: loading them tells the icon server which sites are in the vault.
+ */
+private const val DEFAULT_IS_ICON_LOADING_DISABLED: Boolean = true
+private const val CLEAR_CLIPBOARD_NEVER: Int = -1
+private val DEFAULT_CLEAR_CLIPBOARD_FREQUENCY = ClearClipboardFrequency.THIRTY_SECONDS
 private val DEFAULT_IS_SCREEN_CAPTURE_ALLOWED = BuildConfig.DEBUG
 
 /**
@@ -172,20 +178,20 @@ class SettingsRepositoryImpl(
         }
 
     override var isIconLoadingDisabled: Boolean
-        get() = settingsDiskSource.isIconLoadingDisabled ?: false
+        get() = settingsDiskSource.isIconLoadingDisabled ?: DEFAULT_IS_ICON_LOADING_DISABLED
         set(value) {
             settingsDiskSource.isIconLoadingDisabled = value
         }
 
     override val isIconLoadingDisabledFlow: StateFlow<Boolean> = settingsDiskSource
         .isIconLoadingDisabledFlow
-        .map { it ?: false }
+        .map { it ?: DEFAULT_IS_ICON_LOADING_DISABLED }
         .stateIn(
             scope = unconfinedScope,
             started = SharingStarted.Eagerly,
             initialValue = settingsDiskSource
                 .isIconLoadingDisabled
-                ?: false,
+                ?: DEFAULT_IS_ICON_LOADING_DISABLED,
         )
     override var clearClipboardFrequency: ClearClipboardFrequency
         get() = activeUserId
@@ -194,10 +200,14 @@ class SettingsRepositoryImpl(
                     .getClearClipboardFrequencySeconds(userId)
                     .toClearClipboardFrequency()
             }
-            ?: ClearClipboardFrequency.NEVER
+            ?: DEFAULT_CLEAR_CLIPBOARD_FREQUENCY
         set(value) {
             val userId = activeUserId ?: return
-            settingsDiskSource.storeClearClipboardFrequencySeconds(userId, value.frequencySeconds)
+            settingsDiskSource.storeClearClipboardFrequencySeconds(
+                userId = userId,
+                // "Never" is stored explicitly, since nothing stored means the default.
+                frequency = value.frequencySeconds ?: CLEAR_CLIPBOARD_NEVER,
+            )
         }
 
     override var isCrashLoggingEnabled: Boolean
@@ -833,9 +843,13 @@ private fun Int?.toVaultTimeout(): VaultTimeout =
 /**
  * Converts the given Int into a [ClearClipboardFrequency] item.
  */
-private fun Int?.toClearClipboardFrequency(): ClearClipboardFrequency =
-    ClearClipboardFrequency.entries.firstOrNull { it.frequencySeconds == this }
-        ?: ClearClipboardFrequency.NEVER
+private fun Int?.toClearClipboardFrequency(): ClearClipboardFrequency = when (this) {
+    null -> DEFAULT_CLEAR_CLIPBOARD_FREQUENCY
+    else -> {
+        ClearClipboardFrequency.entries.firstOrNull { it.frequencySeconds == this }
+            ?: ClearClipboardFrequency.NEVER
+    }
+}
 
 /**
  * Returns the given [VaultTimeoutAction] or a default value if `null`.

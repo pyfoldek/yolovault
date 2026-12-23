@@ -54,6 +54,8 @@ fun VaultEntryListItem(
                 SelectionItemData(
                     text = option.title(),
                     contentDescription = option.contentDescription(),
+                    isQuickAction = option is
+                        ListingItemOverflowAction.VaultAction.CopyPasswordClick,
                     onClick = { onOverflowOptionClick(option) },
                 )
             }

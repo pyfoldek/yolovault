@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="yolo_health_title">Password check</string>
+    <string name="yolo_health_subtitle">Weak, repeated and leaked passwords</string>
+    <string name="yolo_health_checking">Checking your passwords on this device…</string>
+    <string name="yolo_health_no_issues">No problems found</string>
+    <string name="yolo_health_leaks_description">The check above ran on this device. You can also look your passwords up in the Have I Been Pwned database of known leaks: only the first 5 characters of each password’s hash are sent.</string>
+    <string name="yolo_health_leaks_button">Look for leaks</string>
+    <string name="yolo_health_leaks_running">Looking for leaks…</string>
+    <string name="yolo_health_leaks_done">Leak lookup finished. Logins with a leaked password are first in the list.</string>
+    <string name="yolo_health_leaks_incomplete">Some passwords could not be looked up. Check your connection and try again.</string>
+    <plurals name="yolo_health_checked">
+        <item quantity="one">%1$d password checked</item>
+        <item quantity="other">%1$d passwords checked</item>
+    </plurals>
+    <string name="yolo_issue_leaked">Leaked</string>
+    <string name="yolo_issue_reused">Repeated</string>
+    <string name="yolo_issue_weak">Weak</string>
+    <string name="yolo_issue_insecure_url">Site without HTTPS</string>
+    <string name="yolo_issue_old">Older than a year</string>
+    <string name="yolo_lock_everything">Lock everything</string>
+    <string name="yolo_lock_everything_subtitle">Locks all accounts and clears the clipboard</string>
+    <string name="yolo_color">Color</string>
+    <string name="yolo_color_number">Color %1$d</string>
+    <string name="yolo_custom_color">Your own shade</string>
+    <string name="yolo_roundness">Roundness</string>
+    <string name="yolo_density">Row height</string>
+    <string name="yolo_density_compact">Compact</string>
+    <string name="yolo_density_comfortable">Medium</string>
+    <string name="yolo_density_large">Large</string>
+    <string name="yolo_amoled">AMOLED black</string>
+    <string name="yolo_amoled_description">Pure black background in the dark theme</string>
+    <string name="yolo_separate_cards">Separate cards</string>
+    <string name="yolo_separate_cards_description">Every item sits on its own card</string>
+    <string name="yolo_letter_avatars">Letter avatars</string>
+    <string name="yolo_letter_avatars_description">Colored letters are drawn on the device, no server learns which sites you use</string>
+    <string name="yolo_quick_copy">Copy with a long press</string>
+    <string name="yolo_quick_copy_description">Hold a login in the list to copy its password</string>
+    <string name="yolo_face_down_lock">Lock when face down</string>
+    <string name="yolo_face_down_lock_description">Lay the phone on its screen while the app is open to lock all accounts and clear the clipboard</string>
+</resources>

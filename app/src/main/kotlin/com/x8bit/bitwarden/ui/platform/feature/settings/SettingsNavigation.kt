@@ -35,6 +35,8 @@ import com.x8bit.bitwarden.ui.platform.feature.settings.flightrecorder.navigateT
 import com.x8bit.bitwarden.ui.platform.feature.settings.flightrecorder.preAuthFlightRecorderDestination
 import com.x8bit.bitwarden.ui.platform.feature.settings.flightrecorder.recordedLogs.navigateToPreAuthRecordedLogs
 import com.x8bit.bitwarden.ui.platform.feature.settings.flightrecorder.recordedLogs.preAuthRecordedLogsDestination
+import com.x8bit.bitwarden.ui.platform.feature.settings.health.navigateToVaultHealth
+import com.x8bit.bitwarden.ui.platform.feature.settings.health.vaultHealthDestination
 import com.x8bit.bitwarden.ui.platform.feature.settings.other.navigateToOther
 import com.x8bit.bitwarden.ui.platform.feature.settings.other.navigateToPreAuthOther
 import com.x8bit.bitwarden.ui.platform.feature.settings.other.otherDestination
@@ -64,6 +66,7 @@ fun EntryProviderScope<SettingsGraph>.settingsDestinations(
     onNavigateToAboutPrivilegedApps: () -> Unit,
     onNavigateToManageDevices: () -> Unit,
     onNavigateToUpgradedToPremium: () -> Unit,
+    onNavigateToLogin: (id: String) -> Unit,
 ) {
     rootPushEntry<SettingsGraph.SettingsRoute> {
         SettingsScreen(
@@ -76,8 +79,13 @@ fun EntryProviderScope<SettingsGraph>.settingsDestinations(
             onNavigateToOther = { navigationController.navigateToOther() },
             onNavigateToVault = { navigationController.navigateToVaultSettings() },
             onNavigateToPlan = { navigationController.navigateToPlan() },
+            onNavigateToVaultHealth = { navigationController.navigateToVaultHealth() },
         )
     }
+    vaultHealthDestination(
+        onNavigateBack = { navigationController.navigateBack() },
+        onNavigateToLogin = onNavigateToLogin,
+    )
     aboutDestination(
         onNavigateBack = { navigationController.navigateBack() },
         onNavigateToFlightRecorder = onNavigateToFlightRecorder,

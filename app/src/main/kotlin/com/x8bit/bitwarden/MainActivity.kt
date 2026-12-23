@@ -20,6 +20,7 @@ import androidx.core.app.ActivityCompat
 import androidx.core.os.LocaleListCompat
 import androidx.core.splashscreen.SplashScreen.Companion.installSplashScreen
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
+import androidx.lifecycle.lifecycleScope
 import androidx.navigation3.runtime.entryProvider
 import com.bitwarden.annotation.OmitFromCoverage
 import com.bitwarden.ui.platform.base.util.EventsEffect
@@ -28,12 +29,15 @@ import com.bitwarden.ui.platform.navigation.NavigationController
 import com.bitwarden.ui.platform.navigation.components.BitwardenNavDisplay
 import com.bitwarden.ui.platform.navigation.util.rememberNavigationController
 import com.bitwarden.ui.platform.theme.BitwardenTheme
+import com.bitwarden.ui.platform.theme.yolo.YoloStyleStore
 import com.bitwarden.ui.platform.util.setHorizonOSAppLayout
 import com.bitwarden.ui.platform.util.setupEdgeToEdge
 import com.bitwarden.ui.platform.util.validate
 import com.x8bit.bitwarden.data.autofill.accessibility.manager.AccessibilityCompletionManager
 import com.x8bit.bitwarden.data.autofill.manager.AutofillActivityManager
 import com.x8bit.bitwarden.data.autofill.manager.AutofillCompletionManager
+import com.x8bit.bitwarden.data.platform.manager.panic.FaceDownDetector
+import com.x8bit.bitwarden.data.platform.manager.panic.PanicLockManager
 import com.x8bit.bitwarden.data.platform.manager.util.ObserveScreenDataEffect
 import com.x8bit.bitwarden.data.platform.repository.SettingsRepository
 import com.x8bit.bitwarden.ui.platform.composition.LocalManagerProvider
@@ -45,8 +49,11 @@ import com.x8bit.bitwarden.ui.platform.feature.overlaynav.overlayNavDestination
 import com.x8bit.bitwarden.ui.platform.model.AuthTabLaunchers
 import com.x8bit.bitwarden.ui.platform.util.appLanguage
 import dagger.hilt.android.AndroidEntryPoint
-import kotlinx.coroutines.flow.map
 import javax.inject.Inject
+import kotlinx.coroutines.Job
+import kotlinx.coroutines.flow.distinctUntilChanged
+import kotlinx.coroutines.flow.map
+import kotlinx.coroutines.launch
 
 /**
  * Primary entry point for the application.
@@ -72,6 +79,14 @@ class MainActivity : AppCompatActivity() {
 
     @Inject
     lateinit var debugLaunchManager: DebugMenuLaunchManager
+
+    @Inject
+    lateinit var panicLockManager: PanicLockManager
+
+    private var faceDownJob: Job? = null
+    private val faceDownDetector: FaceDownDetector by lazy {
+        FaceDownDetector(context = this) { panicLockManager.lockEverything() }
+    }
 
     private val duoLauncher = AuthTabIntent.registerActivityResultLauncher(this) {
         mainViewModel.trySendAction(MainAction.DuoResult(it))
@@ -136,6 +151,26 @@ class MainActivity : AppCompatActivity() {
                 onSplashScreenRemoved = { shouldShowSplashScreen = false },
             )
         }
+    }
+
+    override fun onResume() {
+        super.onResume()
+        // The setting can be turned on while the app is open, so follow it until the next pause.
+        faceDownJob = lifecycleScope.launch {
+            YoloStyleStore
+                .styleFlow(context = this@MainActivity)
+                .map { it.isFaceDownLock }
+                .distinctUntilChanged()
+                .collect { isEnabled ->
+                    if (isEnabled) faceDownDetector.start() else faceDownDetector.stop()
+                }
+        }
+    }
+
+    override fun onPause() {
+        faceDownJob?.cancel()
+        faceDownDetector.stop()
+        super.onPause()
     }
 
     override fun onNewIntent(intent: Intent) {

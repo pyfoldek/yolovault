@@ -10,6 +10,7 @@ import com.x8bit.bitwarden.data.billing.repository.model.SubscriptionStatusState
 import com.x8bit.bitwarden.data.platform.manager.FirstTimeActionManager
 import com.x8bit.bitwarden.data.platform.manager.SpecialCircumstanceManager
 import com.x8bit.bitwarden.data.platform.manager.model.SpecialCircumstance
+import com.x8bit.bitwarden.data.platform.manager.panic.PanicLockManager
 import io.mockk.every
 import io.mockk.just
 import io.mockk.mockk
@@ -490,12 +491,22 @@ class SettingsViewModelTest : BaseViewModelTest() {
         }
     }
 
+    @Test
+    fun `on LockEverythingClick should lock everything`() {
+        val viewModel = createViewModel()
+        viewModel.trySendAction(SettingsAction.LockEverythingClick)
+        verify(exactly = 1) { panicLockManager.lockEverything() }
+    }
+
+    private val panicLockManager: PanicLockManager = mockk(relaxUnitFun = true)
+
     private fun createViewModel(isPreAuth: Boolean = false) = SettingsViewModel(
         isPreAuth = isPreAuth,
         firstTimeActionManager = firstTimeManager,
         specialCircumstanceManager = specialCircumstanceManager,
         authRepository = authRepository,
         premiumStateManager = premiumStateManager,
+        panicLockManager = panicLockManager,
     )
 }
 

@@ -17,10 +17,12 @@ import androidx.compose.ui.tooling.preview.Preview
 import androidx.compose.ui.unit.dp
 import com.bitwarden.ui.platform.base.util.cardStyle
 import com.bitwarden.ui.platform.components.icon.BitwardenIcon
+import com.bitwarden.ui.platform.components.icon.YoloIconTile
 import com.bitwarden.ui.platform.components.icon.model.IconData
 import com.bitwarden.ui.platform.components.model.CardStyle
 import com.bitwarden.ui.platform.resource.BitwardenDrawable
 import com.bitwarden.ui.platform.theme.BitwardenTheme
+import com.bitwarden.ui.platform.theme.yolo.LocalYoloStyle
 
 /**
  * A reusable composable function that displays a group item.
@@ -48,23 +50,20 @@ fun BitwardenGroupItem(
 ) {
     Row(
         modifier = modifier
-            .defaultMinSize(minHeight = 60.dp)
+            .defaultMinSize(minHeight = 58.dp + LocalYoloStyle.current.density.extraHeightDp.dp)
             .cardStyle(
                 cardStyle = cardStyle,
                 onClick = onClick,
                 role = Role.Button,
-                paddingHorizontal = 16.dp,
+                paddingStart = 14.dp,
+                paddingEnd = 18.dp,
+                paddingTop = 6.dp,
+                paddingBottom = 6.dp,
             ),
         verticalAlignment = Alignment.CenterVertically,
         horizontalArrangement = Arrangement.spacedBy(16.dp),
     ) {
-        BitwardenIcon(
-            iconData = startIcon,
-            tint = BitwardenTheme.colorScheme.icon.primary,
-            modifier = Modifier
-                .defaultMinSize(minHeight = 36.dp)
-                .size(size = 24.dp),
-        )
+        YoloIconTile(iconData = startIcon)
 
         Column(modifier = Modifier.weight(weight = 1f)) {
             Text(
@@ -86,8 +85,8 @@ fun BitwardenGroupItem(
 
         Text(
             text = supportingLabel,
-            style = BitwardenTheme.typography.labelSmall,
-            color = BitwardenTheme.colorScheme.text.primary,
+            style = BitwardenTheme.typography.labelLarge,
+            color = BitwardenTheme.colorScheme.text.secondary,
         )
         endIcon?.let {
             BitwardenIcon(

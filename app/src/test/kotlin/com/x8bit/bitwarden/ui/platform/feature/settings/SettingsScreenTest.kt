@@ -27,6 +27,7 @@ class SettingsScreenTest : BitwardenComposeTest() {
     private var haveCalledNavigateToVault = false
     private var haveCalledNavigateBack = false
     private var haveCalledNavigateToPlan = false
+    private var haveCalledNavigateToVaultHealth = false
 
     private val mutableStateFlow = MutableStateFlow(DEFAULT_STATE)
     private val mutableEventFlow = bufferedMutableSharedFlow<SettingsEvent>()
@@ -47,11 +48,25 @@ class SettingsScreenTest : BitwardenComposeTest() {
                 onNavigateToOther = { haveCalledNavigateToOther = true },
                 onNavigateToVault = { haveCalledNavigateToVault = true },
                 onNavigateBack = { haveCalledNavigateBack = true },
+                onNavigateToVaultHealth = { haveCalledNavigateToVaultHealth = true },
                 onNavigateToPlan = {
                     haveCalledNavigateToPlan = true
                 },
             )
         }
+    }
+
+    @Test
+    fun `on password check row click should call onNavigateToVaultHealth`() {
+        composeTestRule.onNodeWithText("Password check").performClick()
+        assertTrue(haveCalledNavigateToVaultHealth)
+    }
+
+    @Test
+    fun `on lock everything row click should emit LockEverythingClick`() {
+        every { viewModel.trySendAction(SettingsAction.LockEverythingClick) } just runs
+        composeTestRule.onNodeWithText("Lock everything").performClick()
+        verify { viewModel.trySendAction(SettingsAction.LockEverythingClick) }
     }
 
     @Test
