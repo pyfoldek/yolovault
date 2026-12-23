@@ -410,15 +410,16 @@ class SettingsRepositoryTest {
 
     @Test
     fun `isIconLoadingDisabled should pull from and update SettingsDiskSource`() {
-        assertFalse(settingsRepository.isIconLoadingDisabled)
-
-        // Updates to the disk source change the repository value.
-        fakeSettingsDiskSource.isIconLoadingDisabled = true
+        // Website icons reveal the visited sites to the icon server, so they are off by default.
         assertTrue(settingsRepository.isIconLoadingDisabled)
 
+        // Updates to the disk source change the repository value.
+        fakeSettingsDiskSource.isIconLoadingDisabled = false
+        assertFalse(settingsRepository.isIconLoadingDisabled)
+
         // Updates to the repository change the disk source value
-        settingsRepository.isIconLoadingDisabled = false
-        assertFalse(fakeSettingsDiskSource.isIconLoadingDisabled!!)
+        settingsRepository.isIconLoadingDisabled = true
+        assertTrue(fakeSettingsDiskSource.isIconLoadingDisabled!!)
     }
 
     @Test
@@ -1374,6 +1375,22 @@ class SettingsRepositoryTest {
         settingsRepository.accessibilityDisclaimerHasBeenShown()
 
         assertTrue(fakeSettingsDiskSource.hasShownAccessibilityDisclaimer == true)
+    }
+
+    @Test
+    fun `clearClipboardFrequency should be thirty seconds until the user chooses never`() {
+        fakeAuthDiskSource.userState = MOCK_USER_STATE
+        assertEquals(
+            ClearClipboardFrequency.THIRTY_SECONDS,
+            settingsRepository.clearClipboardFrequency,
+        )
+
+        settingsRepository.clearClipboardFrequency = ClearClipboardFrequency.NEVER
+
+        assertEquals(
+            ClearClipboardFrequency.NEVER,
+            settingsRepository.clearClipboardFrequency,
+        )
     }
 
     @Test

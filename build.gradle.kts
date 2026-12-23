@@ -203,6 +203,8 @@ subprojects {
         forkEvery = 500
         maxHeapSize = "2g"
         maxParallelForks = (Runtime.getRuntime().availableProcessors() / 2).coerceAtLeast(1)
+        // Lets YoloScreenshotTest draw real screens.
+        systemProperty("robolectric.pixelCopyRenderMode", "hardware")
         @Suppress("UselessCallOnNotNull")
         jvmArgs = jvmArgs.orEmpty() + "-XX:+UseParallelGC" +
             // Explicitly setting the user Country and Language because tests assume en-US

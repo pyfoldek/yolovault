@@ -648,7 +648,7 @@ class AutoFillScreenTest : BitwardenComposeTest() {
             .assertIsDisplayed()
         composeTestRule
             .onNodeWithText(
-                text = "Bitwarden can suggest your passwords and other credentials when you " +
+                text = "YoloVault can suggest your passwords and other credentials when you " +
                     "sign in to apps and websites.",
             )
             .performScrollTo()
@@ -719,7 +719,7 @@ class AutoFillScreenTest : BitwardenComposeTest() {
             .assertIsDisplayed()
         composeTestRule
             .onNodeWithText(
-                text = "Chrome needs one more setting before Bitwarden can fill your passwords.",
+                text = "Chrome needs one more setting before YoloVault can fill your passwords.",
             )
             .performScrollTo()
             .assertIsDisplayed()

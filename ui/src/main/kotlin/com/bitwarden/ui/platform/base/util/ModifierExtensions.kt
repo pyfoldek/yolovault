@@ -73,8 +73,8 @@ import com.bitwarden.ui.platform.util.getWindowSize
 fun Modifier.scrolledContainerBackground(
     topAppBarScrollBehavior: TopAppBarScrollBehavior,
 ): Modifier {
-    val expandedColor = BitwardenTheme.colorScheme.background.secondary
-    val collapsedColor = BitwardenTheme.colorScheme.background.secondary
+    val expandedColor = BitwardenTheme.colorScheme.background.primary
+    val collapsedColor = BitwardenTheme.colorScheme.background.primary
     return CombinedModifier(
         outer = this,
         inner = drawBehind {

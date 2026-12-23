@@ -153,20 +153,6 @@ class MainActivity : AppCompatActivity() {
         }
     }
 
-    override fun onResume() {
-        super.onResume()
-        // The setting can be turned on while the app is open, so follow it until the next pause.
-        faceDownJob = lifecycleScope.launch {
-            YoloStyleStore
-                .styleFlow(context = this@MainActivity)
-                .map { it.isFaceDownLock }
-                .distinctUntilChanged()
-                .collect { isEnabled ->
-                    if (isEnabled) faceDownDetector.start() else faceDownDetector.stop()
-                }
-        }
-    }
-
     override fun onPause() {
         faceDownJob?.cancel()
         faceDownDetector.stop()
@@ -187,6 +173,17 @@ class MainActivity : AppCompatActivity() {
 
     override fun onResume() {
         super.onResume()
+        // The setting can be turned on while the app is open, so follow it until the next pause.
+        faceDownJob = lifecycleScope.launch {
+            YoloStyleStore
+                .styleFlow(context = this@MainActivity)
+                .map { it.isFaceDownLock }
+                .distinctUntilChanged()
+                .collect { isEnabled ->
+                    if (isEnabled) faceDownDetector.start() else faceDownDetector.stop()
+                }
+        }
+
         // When the app resumes check for any app specific language which may have been
         // set via the device settings. Similar to the theme setting in onCreate this
         // ensures we properly set the values when upgrading from older versions
