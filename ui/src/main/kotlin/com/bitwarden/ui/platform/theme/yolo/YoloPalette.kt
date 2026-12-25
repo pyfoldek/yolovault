@@ -2,10 +2,9 @@
 
 package com.bitwarden.ui.platform.theme.yolo
 
+import com.bitwarden.ui.platform.theme.neo.scheme
 import androidx.annotation.ColorInt
 import androidx.compose.material3.ColorScheme
-import androidx.compose.material3.darkColorScheme
-import androidx.compose.material3.lightColorScheme
 import androidx.compose.ui.graphics.Color
 import kotlin.math.PI
 import kotlin.math.atan2
@@ -20,91 +19,11 @@ import kotlin.math.sin
  * Builds a Material 3 [ColorScheme] from one [seed] color, in the same way Yologram does: every
  * role is a tone of the seed hue in the OKLCH color space.
  */
-@Suppress("LongMethod")
 fun yoloColorScheme(
     @ColorInt seed: Int,
     isDark: Boolean,
     isAmoled: Boolean,
-): ColorScheme {
-    val (seedChroma, hue) = seed.toChromaAndHue()
-    val primary = Tones(chroma = seedChroma.coerceIn(0.12, 0.20), hue = hue)
-    val secondary = Tones(chroma = 0.05, hue = hue)
-    val tertiary = Tones(chroma = 0.09, hue = hue + 60.0)
-    val neutral = Tones(chroma = 0.022, hue = hue)
-    val variant = Tones(chroma = 0.035, hue = hue)
-    val error = Tones(chroma = 0.17, hue = 29.0)
-    if (!isDark) {
-        return lightColorScheme(
-            primary = primary[40],
-            onPrimary = primary[100],
-            primaryContainer = primary[90],
-            onPrimaryContainer = primary[10],
-            inversePrimary = primary[80],
-            secondary = secondary[40],
-            onSecondary = secondary[100],
-            secondaryContainer = secondary[90],
-            onSecondaryContainer = secondary[10],
-            tertiary = tertiary[40],
-            onTertiary = tertiary[100],
-            tertiaryContainer = tertiary[90],
-            onTertiaryContainer = tertiary[10],
-            background = neutral[94],
-            onBackground = neutral[10],
-            surface = neutral[94],
-            onSurface = neutral[10],
-            surfaceVariant = variant[90],
-            onSurfaceVariant = variant[30],
-            inverseSurface = neutral[20],
-            inverseOnSurface = neutral[95],
-            outline = variant[50],
-            outlineVariant = variant[80],
-            error = error[40],
-            onError = error[100],
-            errorContainer = error[90],
-            onErrorContainer = error[10],
-            surfaceContainerLowest = neutral[100],
-            surfaceContainerLow = neutral[98],
-            surfaceContainer = neutral[99],
-            surfaceContainerHigh = neutral[92],
-            surfaceContainerHighest = neutral[89],
-        )
-    }
-    val background = if (isAmoled) Color.Black else neutral[6]
-    return darkColorScheme(
-        primary = primary[80],
-        onPrimary = primary[20],
-        primaryContainer = primary[30],
-        onPrimaryContainer = primary[90],
-        inversePrimary = primary[40],
-        secondary = secondary[80],
-        onSecondary = secondary[20],
-        secondaryContainer = secondary[30],
-        onSecondaryContainer = secondary[90],
-        tertiary = tertiary[80],
-        onTertiary = tertiary[20],
-        tertiaryContainer = tertiary[30],
-        onTertiaryContainer = tertiary[90],
-        background = background,
-        onBackground = neutral[90],
-        surface = background,
-        onSurface = neutral[90],
-        surfaceVariant = variant[30],
-        onSurfaceVariant = variant[80],
-        inverseSurface = neutral[90],
-        inverseOnSurface = neutral[20],
-        outline = variant[60],
-        outlineVariant = variant[30],
-        error = error[80],
-        onError = error[20],
-        errorContainer = error[30],
-        onErrorContainer = error[90],
-        surfaceContainerLowest = background,
-        surfaceContainerLow = neutral[if (isAmoled) 4 else 10],
-        surfaceContainer = neutral[if (isAmoled) 8 else 12],
-        surfaceContainerHigh = neutral[if (isAmoled) 12 else 17],
-        surfaceContainerHighest = neutral[if (isAmoled) 17 else 22],
-    )
-}
+): ColorScheme = scheme(seed = Color(seed), dark = isDark, amoled = isAmoled)
 
 /**
  * A stable background and letter color for the avatar of an item called [name].

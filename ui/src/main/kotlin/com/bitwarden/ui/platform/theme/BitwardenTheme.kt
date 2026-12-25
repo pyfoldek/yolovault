@@ -1,5 +1,8 @@
 package com.bitwarden.ui.platform.theme
 
+import com.bitwarden.ui.platform.theme.neo.lineOn
+import com.bitwarden.ui.platform.theme.neo.LocalLine
+import com.bitwarden.ui.platform.theme.neo.scheme
 import android.content.Context
 import android.os.Build
 import androidx.compose.foundation.isSystemInDarkTheme
@@ -15,7 +18,6 @@ import androidx.compose.runtime.collectAsState
 import androidx.compose.runtime.compositionLocalOf
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.remember
-import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.platform.LocalContext
 import com.bitwarden.core.util.isBuildVersionAtLeast
 import com.bitwarden.ui.platform.components.field.interceptor.IncognitoInput
@@ -82,7 +84,7 @@ fun BitwardenTheme(
     // Building a palette is not free, so it is only redone when the colors actually change.
     val lightMaterialColorScheme = remember(isDynamicEnabled, yoloStyle.seed, context) {
         if (isDynamicEnabled) {
-            dynamicLightColorScheme(context = context)
+            scheme(seed = dynamicLightColorScheme(context = context).primary, dark = false, amoled = false)
         } else {
             yoloColorScheme(seed = yoloStyle.seed, isDark = false, isAmoled = false)
         }
@@ -94,13 +96,11 @@ fun BitwardenTheme(
         context,
     ) {
         if (isDynamicEnabled) {
-            dynamicDarkColorScheme(context = context).let {
-                if (yoloStyle.isAmoled) {
-                    it.copy(background = Color.Black, surface = Color.Black)
-                } else {
-                    it
-                }
-            }
+            scheme(
+                seed = dynamicDarkColorScheme(context = context).primary,
+                dark = true,
+                amoled = yoloStyle.isAmoled,
+            )
         } else {
             yoloColorScheme(seed = yoloStyle.seed, isDark = true, isAmoled = yoloStyle.isAmoled)
         }
@@ -130,6 +130,7 @@ fun BitwardenTheme(
         LocalBitwardenDynamicDarkColorScheme provides darkDynamicColorScheme,
         LocalBitwardenShapes provides shapes,
         LocalYoloStyle provides yoloStyle,
+        LocalLine provides lineOn(dark = isDarkTheme),
         LocalBitwardenTypography provides bitwardenTypography,
         LocalRippleConfiguration provides bitwardenColorScheme.toRippleConfig(),
     ) {

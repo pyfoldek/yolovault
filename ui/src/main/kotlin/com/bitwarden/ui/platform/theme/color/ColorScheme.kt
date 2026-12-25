@@ -1,5 +1,6 @@
 package com.bitwarden.ui.platform.theme.color
 
+import com.bitwarden.ui.platform.theme.neo.Ink
 import androidx.compose.material3.ColorScheme
 import androidx.compose.ui.graphics.Color
 
@@ -245,25 +246,25 @@ internal fun dynamicBitwardenColorScheme(
             badgeForeground = materialColorScheme.onError,
         ),
         filledButton = BitwardenColorScheme.FilledButtonColors(
-            background = materialColorScheme.primary,
+            background = materialColorScheme.inverseSurface,
             backgroundDisabled = materialColorScheme.onSurface.copy(alpha = 0.12f),
             backgroundReversed = materialColorScheme.surfaceContainerHighest,
-            foreground = materialColorScheme.onPrimary,
+            foreground = materialColorScheme.inverseOnSurface,
             foregroundDisabled = materialColorScheme.onSurface.copy(alpha = 0.38f),
             foregroundReversed = materialColorScheme.onSurface,
         ),
         outlineButton = BitwardenColorScheme.OutlineButtonColors(
-            border = materialColorScheme.outlineVariant,
+            border = materialColorScheme.onSurface,
             borderDisabled = materialColorScheme.outlineVariant,
             borderReversed = materialColorScheme.outlineVariant,
-            foreground = materialColorScheme.primary,
-            foregroundDisabled = materialColorScheme.onSurface,
+            foreground = materialColorScheme.onSurface,
+            foregroundDisabled = materialColorScheme.onSurface.copy(alpha = 0.38f),
             foregroundReversed = materialColorScheme.inversePrimary,
         ),
         toggleButton = BitwardenColorScheme.ToggleButtonColors(
-            backgroundOn = materialColorScheme.primary,
-            backgroundOff = materialColorScheme.onSurfaceVariant,
-            switch = materialColorScheme.onPrimary,
+            backgroundOn = materialColorScheme.secondaryContainer,
+            backgroundOff = materialColorScheme.surfaceContainerHighest,
+            switch = Ink,
         ),
         sliderButton = BitwardenColorScheme.SliderButtonColors(
             knobBackground = materialColorScheme.primary,

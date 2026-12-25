@@ -1,6 +1,6 @@
 package com.bitwarden.ui.platform.components.navigation.color
 
-import androidx.compose.material3.MaterialTheme
+import com.bitwarden.ui.platform.theme.neo.DockPaint
 import androidx.compose.material3.NavigationBarItemColors
 import androidx.compose.runtime.Composable
 import com.bitwarden.ui.platform.theme.BitwardenTheme
@@ -10,11 +10,11 @@ import com.bitwarden.ui.platform.theme.BitwardenTheme
  */
 @Composable
 fun bitwardenNavigationBarItemColors(): NavigationBarItemColors = NavigationBarItemColors(
-    selectedIconColor = MaterialTheme.colorScheme.onPrimaryContainer,
-    unselectedIconColor = BitwardenTheme.colorScheme.icon.primary,
+    selectedIconColor = DockPaint.ink(on = true),
+    unselectedIconColor = DockPaint.ink(on = false),
     disabledIconColor = BitwardenTheme.colorScheme.outlineButton.foregroundDisabled,
-    selectedTextColor = BitwardenTheme.colorScheme.text.primary,
-    unselectedTextColor = BitwardenTheme.colorScheme.icon.primary,
+    selectedTextColor = DockPaint.ink(on = false),
+    unselectedTextColor = DockPaint.ink(on = false),
     disabledTextColor = BitwardenTheme.colorScheme.outlineButton.foregroundDisabled,
-    selectedIndicatorColor = MaterialTheme.colorScheme.primaryContainer,
+    selectedIndicatorColor = DockPaint.chosen,
 )

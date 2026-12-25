@@ -1,5 +1,6 @@
 package com.bitwarden.ui.platform.theme.type
 
+import com.bitwarden.ui.platform.theme.neo.Wide
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.padding
@@ -39,11 +40,11 @@ val bitwardenFontFamily: FontFamily = FontFamily(
  */
 val bitwardenTypography: BitwardenTypography = BitwardenTypography(
     displayLarge = TextStyle(
-        fontSize = 56.sp,
+        fontSize = 47.sp,
         lineHeight = 64.sp,
-        fontFamily = bitwardenFontFamily,
-        fontWeight = FontWeight.SemiBold,
-        letterSpacing = 0.sp,
+        fontFamily = Wide,
+        fontWeight = FontWeight.Bold,
+        letterSpacing = (-0.4).sp,
         lineHeightStyle = LineHeightStyle(
             alignment = LineHeightStyle.Alignment.Center,
             trim = LineHeightStyle.Trim.None,
@@ -51,11 +52,11 @@ val bitwardenTypography: BitwardenTypography = BitwardenTypography(
         platformStyle = PlatformTextStyle(includeFontPadding = false),
     ),
     displayMedium = TextStyle(
-        fontSize = 44.sp,
+        fontSize = 37.sp,
         lineHeight = 52.sp,
-        fontFamily = bitwardenFontFamily,
-        fontWeight = FontWeight.SemiBold,
-        letterSpacing = 0.sp,
+        fontFamily = Wide,
+        fontWeight = FontWeight.Bold,
+        letterSpacing = (-0.4).sp,
         lineHeightStyle = LineHeightStyle(
             alignment = LineHeightStyle.Alignment.Center,
             trim = LineHeightStyle.Trim.None,
@@ -63,11 +64,11 @@ val bitwardenTypography: BitwardenTypography = BitwardenTypography(
         platformStyle = PlatformTextStyle(includeFontPadding = false),
     ),
     displaySmall = TextStyle(
-        fontSize = 36.sp,
+        fontSize = 30.sp,
         lineHeight = 44.sp,
-        fontFamily = bitwardenFontFamily,
-        fontWeight = FontWeight.SemiBold,
-        letterSpacing = 0.sp,
+        fontFamily = Wide,
+        fontWeight = FontWeight.Bold,
+        letterSpacing = (-0.4).sp,
         lineHeightStyle = LineHeightStyle(
             alignment = LineHeightStyle.Alignment.Center,
             trim = LineHeightStyle.Trim.None,
@@ -75,11 +76,11 @@ val bitwardenTypography: BitwardenTypography = BitwardenTypography(
         platformStyle = PlatformTextStyle(includeFontPadding = false),
     ),
     headlineLarge = TextStyle(
-        fontSize = 32.sp,
+        fontSize = 27.sp,
         lineHeight = 40.sp,
-        fontFamily = bitwardenFontFamily,
-        fontWeight = FontWeight.SemiBold,
-        letterSpacing = 0.sp,
+        fontFamily = Wide,
+        fontWeight = FontWeight.Bold,
+        letterSpacing = (-0.4).sp,
         lineHeightStyle = LineHeightStyle(
             alignment = LineHeightStyle.Alignment.Center,
             trim = LineHeightStyle.Trim.None,
@@ -87,11 +88,11 @@ val bitwardenTypography: BitwardenTypography = BitwardenTypography(
         platformStyle = PlatformTextStyle(includeFontPadding = false),
     ),
     headlineMedium = TextStyle(
-        fontSize = 28.sp,
+        fontSize = 24.sp,
         lineHeight = 36.sp,
-        fontFamily = bitwardenFontFamily,
-        fontWeight = FontWeight.SemiBold,
-        letterSpacing = 0.sp,
+        fontFamily = Wide,
+        fontWeight = FontWeight.Bold,
+        letterSpacing = (-0.4).sp,
         lineHeightStyle = LineHeightStyle(
             alignment = LineHeightStyle.Alignment.Center,
             trim = LineHeightStyle.Trim.None,
@@ -99,11 +100,11 @@ val bitwardenTypography: BitwardenTypography = BitwardenTypography(
         platformStyle = PlatformTextStyle(includeFontPadding = false),
     ),
     headlineSmall = TextStyle(
-        fontSize = 20.sp,
+        fontSize = 17.sp,
         lineHeight = 26.sp,
-        fontFamily = bitwardenFontFamily,
-        fontWeight = FontWeight.SemiBold,
-        letterSpacing = 0.sp,
+        fontFamily = Wide,
+        fontWeight = FontWeight.Bold,
+        letterSpacing = (-0.4).sp,
         lineHeightStyle = LineHeightStyle(
             alignment = LineHeightStyle.Alignment.Center,
             trim = LineHeightStyle.Trim.None,
@@ -123,11 +124,11 @@ val bitwardenTypography: BitwardenTypography = BitwardenTypography(
         platformStyle = PlatformTextStyle(includeFontPadding = false),
     ),
     titleLarge = TextStyle(
-        fontSize = 22.sp,
+        fontSize = 19.sp,
         lineHeight = 28.sp,
-        fontFamily = bitwardenFontFamily,
-        fontWeight = FontWeight.SemiBold,
-        letterSpacing = 0.sp,
+        fontFamily = Wide,
+        fontWeight = FontWeight.Bold,
+        letterSpacing = (-0.4).sp,
         lineHeightStyle = LineHeightStyle(
             alignment = LineHeightStyle.Alignment.Center,
             trim = LineHeightStyle.Trim.None,

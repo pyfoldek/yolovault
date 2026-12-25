@@ -1,5 +1,6 @@
 package com.bitwarden.ui.platform.components.button
 
+import com.bitwarden.ui.platform.theme.neo.edge
 import androidx.compose.animation.core.animateDpAsState
 import androidx.compose.foundation.BorderStroke
 import androidx.compose.foundation.interaction.MutableInteractionSource
@@ -42,9 +43,9 @@ internal fun BitwardenBaseButton(
     colors: ButtonColors,
     focusColor: Color,
     modifier: Modifier = Modifier,
-    border: BorderStroke? = null,
     enabled: Boolean = true,
     shape: Shape = BitwardenTheme.shapes.button,
+    border: BorderStroke? = if (enabled) edge(shape = shape, color = colors.containerColor) else null,
     contentPadding: PaddingValues = PaddingValues(vertical = 10.dp, horizontal = 24.dp),
     interactionSource: MutableInteractionSource = remember { MutableInteractionSource() },
     content: @Composable RowScope.() -> Unit,

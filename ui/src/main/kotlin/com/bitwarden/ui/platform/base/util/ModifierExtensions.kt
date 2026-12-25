@@ -2,6 +2,7 @@
 
 package com.bitwarden.ui.platform.base.util
 
+import com.bitwarden.ui.platform.theme.neo.outlined
 import android.os.Build
 import androidx.compose.animation.core.animateFloatAsState
 import androidx.compose.foundation.BorderStroke
@@ -586,6 +587,7 @@ fun Modifier.cardBackground(
     return this
         .clip(shape = shape)
         .background(color = color, shape = shape)
+        .outlined(shape = shape, joined = cardStyle is CardStyle.Middle || cardStyle == CardStyle.Bottom)
         .interactiveBorder(interactionSource = interactionSource, shape = shape)
 }
 

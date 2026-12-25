@@ -1,5 +1,6 @@
 package com.bitwarden.ui.platform.components.navigation
 
+import com.bitwarden.ui.platform.theme.neo.DockPaint
 import androidx.compose.foundation.background
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
@@ -44,7 +45,7 @@ fun BitwardenBottomAppBar(
             modifier = Modifier
                 .fillMaxWidth()
                 .clip(shape = BitwardenTheme.shapes.dialog)
-                .background(color = BitwardenTheme.colorScheme.background.secondary)
+                .background(color = DockPaint.back)
                 .height(height = 76.dp)
                 .padding(horizontal = 6.dp)
                 .selectableGroup(),
