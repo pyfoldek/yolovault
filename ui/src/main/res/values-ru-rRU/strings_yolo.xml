@@ -26,6 +26,8 @@
     <string name="yolo_color_number">Цвет %1$d</string>
     <string name="yolo_custom_color">Свой оттенок</string>
     <string name="yolo_roundness">Скругление</string>
+    <string name="yolo_design">Дизайн</string>
+    <string name="yolo_design_new">Новый</string>
     <string name="yolo_density">Высота строк</string>
     <string name="yolo_density_compact">Плотно</string>
     <string name="yolo_density_comfortable">Средне</string>

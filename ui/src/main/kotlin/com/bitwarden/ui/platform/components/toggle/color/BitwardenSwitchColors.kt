@@ -1,5 +1,6 @@
 package com.bitwarden.ui.platform.components.toggle.color
 
+import com.bitwarden.ui.platform.theme.neo.Design
 import com.bitwarden.ui.platform.theme.neo.LocalLine
 import androidx.compose.material3.SwitchColors
 import androidx.compose.runtime.Composable
@@ -13,11 +14,15 @@ import com.bitwarden.ui.platform.theme.BitwardenTheme
 fun bitwardenSwitchColors(): SwitchColors = SwitchColors(
     checkedThumbColor = BitwardenTheme.colorScheme.toggleButton.switch,
     checkedTrackColor = BitwardenTheme.colorScheme.toggleButton.backgroundOn,
-    checkedBorderColor = LocalLine.current,
+    checkedBorderColor = Design.pick(LocalLine.current) { Color.Transparent },
     checkedIconColor = BitwardenTheme.colorScheme.toggleButton.backgroundOn,
-    uncheckedThumbColor = BitwardenTheme.colorScheme.icon.primary,
+    uncheckedThumbColor = if (Design.material) {
+        BitwardenTheme.colorScheme.toggleButton.switch
+    } else {
+        BitwardenTheme.colorScheme.icon.primary
+    },
     uncheckedTrackColor = BitwardenTheme.colorScheme.toggleButton.backgroundOff,
-    uncheckedBorderColor = LocalLine.current,
+    uncheckedBorderColor = Design.pick(LocalLine.current) { Color.Transparent },
     uncheckedIconColor = BitwardenTheme.colorScheme.toggleButton.backgroundOn,
     disabledCheckedThumbColor = BitwardenTheme.colorScheme.filledButton.foregroundDisabled,
     disabledCheckedTrackColor = BitwardenTheme.colorScheme.filledButton.backgroundDisabled,

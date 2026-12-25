@@ -1,5 +1,6 @@
 package com.bitwarden.ui.platform.theme
 
+import com.bitwarden.ui.platform.theme.neo.Design
 import com.bitwarden.ui.platform.theme.neo.lineOn
 import com.bitwarden.ui.platform.theme.neo.LocalLine
 import com.bitwarden.ui.platform.theme.neo.scheme
@@ -77,12 +78,14 @@ fun BitwardenTheme(
     dynamicColor: Boolean = false,
     content: @Composable () -> Unit,
 ) {
+    Design.load(context = context)
+    val isMaterial = Design.material
     val isDarkTheme = theme.isDarkMode(isSystemDarkMode = isSystemInDarkTheme())
     val isDynamicEnabled = dynamicColor && isBuildVersionAtLeast(version = Build.VERSION_CODES.S)
     val yoloStyle by remember(context) { YoloStyleStore.styleFlow(context = context) }
         .collectAsState()
     // Building a palette is not free, so it is only redone when the colors actually change.
-    val lightMaterialColorScheme = remember(isDynamicEnabled, yoloStyle.seed, context) {
+    val lightMaterialColorScheme = remember(isDynamicEnabled, yoloStyle.seed, context, isMaterial) {
         if (isDynamicEnabled) {
             scheme(seed = dynamicLightColorScheme(context = context).primary, dark = false, amoled = false)
         } else {
@@ -94,6 +97,7 @@ fun BitwardenTheme(
         yoloStyle.seed,
         yoloStyle.isAmoled,
         context,
+        isMaterial,
     ) {
         if (isDynamicEnabled) {
             scheme(
@@ -107,13 +111,13 @@ fun BitwardenTheme(
     }
     val materialColorScheme = if (isDarkTheme) darkMaterialColorScheme else lightMaterialColorScheme
     // Convert the material color schemes to Bitwarden color schemes.
-    val lightDynamicColorScheme = remember(lightMaterialColorScheme) {
+    val lightDynamicColorScheme = remember(lightMaterialColorScheme, isMaterial) {
         dynamicBitwardenColorScheme(
             materialColorScheme = lightMaterialColorScheme,
             isDarkTheme = false,
         )
     }
-    val darkDynamicColorScheme = remember(darkMaterialColorScheme) {
+    val darkDynamicColorScheme = remember(darkMaterialColorScheme, isMaterial) {
         dynamicBitwardenColorScheme(
             materialColorScheme = darkMaterialColorScheme,
             isDarkTheme = true,

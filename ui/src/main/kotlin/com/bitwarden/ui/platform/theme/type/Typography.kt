@@ -1,6 +1,7 @@
 package com.bitwarden.ui.platform.theme.type
 
-import com.bitwarden.ui.platform.theme.neo.Wide
+import com.bitwarden.ui.platform.theme.neo.Design
+import com.bitwarden.ui.platform.theme.neo.WideNew
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.padding
@@ -38,11 +39,35 @@ val bitwardenFontFamily: FontFamily = FontFamily(
 /**
  * The default [BitwardenTypography] for the app.
  */
-val bitwardenTypography: BitwardenTypography = BitwardenTypography(
+val bitwardenTypography: BitwardenTypography
+    get() = if (Design.material) materialTypography else wideTypography
+
+private val materialTypography: BitwardenTypography by lazy {
+    fun TextStyle.calm(size: Int): TextStyle = copy(
+        fontSize = size.sp,
+        fontFamily = bitwardenFontFamily,
+        fontWeight = FontWeight.SemiBold,
+        letterSpacing = 0.sp,
+    )
+    wideTypography.copy(
+        displayLarge = wideTypography.displayLarge.calm(size = 56),
+        displayMedium = wideTypography.displayMedium.calm(size = 44),
+        displaySmall = wideTypography.displaySmall.calm(size = 36),
+        headlineLarge = wideTypography.headlineLarge.calm(size = 32),
+        headlineMedium = wideTypography.headlineMedium.calm(size = 28),
+        headlineSmall = wideTypography.headlineSmall.calm(size = 20),
+        titleLarge = wideTypography.titleLarge.calm(size = 22),
+    )
+}
+
+/**
+ * The typography of the new look, titles are set in wide letters.
+ */
+private val wideTypography: BitwardenTypography = BitwardenTypography(
     displayLarge = TextStyle(
         fontSize = 47.sp,
         lineHeight = 64.sp,
-        fontFamily = Wide,
+        fontFamily = WideNew,
         fontWeight = FontWeight.Bold,
         letterSpacing = (-0.4).sp,
         lineHeightStyle = LineHeightStyle(
@@ -54,7 +79,7 @@ val bitwardenTypography: BitwardenTypography = BitwardenTypography(
     displayMedium = TextStyle(
         fontSize = 37.sp,
         lineHeight = 52.sp,
-        fontFamily = Wide,
+        fontFamily = WideNew,
         fontWeight = FontWeight.Bold,
         letterSpacing = (-0.4).sp,
         lineHeightStyle = LineHeightStyle(
@@ -66,7 +91,7 @@ val bitwardenTypography: BitwardenTypography = BitwardenTypography(
     displaySmall = TextStyle(
         fontSize = 30.sp,
         lineHeight = 44.sp,
-        fontFamily = Wide,
+        fontFamily = WideNew,
         fontWeight = FontWeight.Bold,
         letterSpacing = (-0.4).sp,
         lineHeightStyle = LineHeightStyle(
@@ -78,7 +103,7 @@ val bitwardenTypography: BitwardenTypography = BitwardenTypography(
     headlineLarge = TextStyle(
         fontSize = 27.sp,
         lineHeight = 40.sp,
-        fontFamily = Wide,
+        fontFamily = WideNew,
         fontWeight = FontWeight.Bold,
         letterSpacing = (-0.4).sp,
         lineHeightStyle = LineHeightStyle(
@@ -90,7 +115,7 @@ val bitwardenTypography: BitwardenTypography = BitwardenTypography(
     headlineMedium = TextStyle(
         fontSize = 24.sp,
         lineHeight = 36.sp,
-        fontFamily = Wide,
+        fontFamily = WideNew,
         fontWeight = FontWeight.Bold,
         letterSpacing = (-0.4).sp,
         lineHeightStyle = LineHeightStyle(
@@ -102,7 +127,7 @@ val bitwardenTypography: BitwardenTypography = BitwardenTypography(
     headlineSmall = TextStyle(
         fontSize = 17.sp,
         lineHeight = 26.sp,
-        fontFamily = Wide,
+        fontFamily = WideNew,
         fontWeight = FontWeight.Bold,
         letterSpacing = (-0.4).sp,
         lineHeightStyle = LineHeightStyle(
@@ -126,7 +151,7 @@ val bitwardenTypography: BitwardenTypography = BitwardenTypography(
     titleLarge = TextStyle(
         fontSize = 19.sp,
         lineHeight = 28.sp,
-        fontFamily = Wide,
+        fontFamily = WideNew,
         fontWeight = FontWeight.Bold,
         letterSpacing = (-0.4).sp,
         lineHeightStyle = LineHeightStyle(

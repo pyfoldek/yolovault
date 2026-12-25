@@ -1,5 +1,7 @@
 package com.x8bit.bitwarden.ui.platform.feature.settings.appearance
 
+import com.bitwarden.ui.platform.theme.neo.Design
+import androidx.compose.foundation.layout.RowScope
 import androidx.compose.foundation.background
 import androidx.compose.foundation.border
 import androidx.compose.foundation.clickable
@@ -75,6 +77,8 @@ fun YoloStyleSection(
     Column(modifier = modifier) {
         StylePreview()
         Spacer(modifier = Modifier.height(height = 5.dp))
+        DesignCard()
+        Spacer(modifier = Modifier.height(height = 8.dp))
         if (isSeedEnabled) {
             SeedCard(seed = style.seed, onSeedChange = { seed -> update { it.copy(seed = seed) } })
             Spacer(modifier = Modifier.height(height = 8.dp))
@@ -264,42 +268,77 @@ private fun DensityCard(
         ) {
             YoloDensity.entries.forEach { option ->
                 val isSelected = option == density
-                Text(
-                    text = stringResource(
+                StyleOption(
+                    label = stringResource(
                         id = when (option) {
                             YoloDensity.COMPACT -> BitwardenString.yolo_density_compact
                             YoloDensity.COMFORTABLE -> BitwardenString.yolo_density_comfortable
                             YoloDensity.LARGE -> BitwardenString.yolo_density_large
                         },
                     ),
-                    style = BitwardenTheme.typography.labelLarge,
-                    textAlign = TextAlign.Center,
-                    maxLines = 1,
-                    color = if (isSelected) {
-                        MaterialTheme.colorScheme.onPrimaryContainer
-                    } else {
-                        BitwardenTheme.colorScheme.text.secondary
-                    },
-                    modifier = Modifier
-                        .weight(weight = 1f)
-                        .clip(shape = BitwardenTheme.shapes.favicon)
-                        .background(
-                            color = if (isSelected) {
-                                MaterialTheme.colorScheme.primaryContainer
-                            } else {
-                                BitwardenTheme.colorScheme.background.tertiary
-                            },
-                        )
-                        .clickable(
-                            onClick = { onDensityChange(option) },
-                            role = Role.RadioButton,
-                        )
-                        .semantics { selected = isSelected }
-                        .padding(horizontal = 6.dp, vertical = 14.dp),
+                    isSelected = isSelected,
+                    onClick = { onDensityChange(option) },
                 )
             }
         }
     }
+}
+
+@Composable
+private fun DesignCard() {
+    val context = LocalContext.current
+    SettingCard(title = stringResource(id = BitwardenString.yolo_design)) {
+        Row(
+            horizontalArrangement = Arrangement.spacedBy(space = 8.dp),
+            modifier = Modifier.fillMaxWidth(),
+        ) {
+            StyleOption(
+                label = stringResource(id = BitwardenString.yolo_design_new),
+                isSelected = !Design.material,
+                onClick = { Design.choose(context = context, on = false) },
+            )
+            StyleOption(
+                label = stringResource(id = BitwardenString.yolo_design_material),
+                isSelected = Design.material,
+                onClick = { Design.choose(context = context, on = true) },
+            )
+        }
+    }
+}
+
+@Composable
+private fun RowScope.StyleOption(
+    label: String,
+    isSelected: Boolean,
+    onClick: () -> Unit,
+) {
+    Text(
+        text = label,
+        style = BitwardenTheme.typography.labelLarge,
+        textAlign = TextAlign.Center,
+        maxLines = 1,
+        color = if (isSelected) {
+            MaterialTheme.colorScheme.onPrimaryContainer
+        } else {
+            BitwardenTheme.colorScheme.text.secondary
+        },
+        modifier = Modifier
+            .weight(weight = 1f)
+            .clip(shape = BitwardenTheme.shapes.favicon)
+            .background(
+                color = if (isSelected) {
+                    MaterialTheme.colorScheme.primaryContainer
+                } else {
+                    BitwardenTheme.colorScheme.background.tertiary
+                },
+            )
+            .clickable(
+                onClick = onClick,
+                role = Role.RadioButton,
+            )
+            .semantics { selected = isSelected }
+            .padding(horizontal = 6.dp, vertical = 14.dp),
+    )
 }
 
 @Composable

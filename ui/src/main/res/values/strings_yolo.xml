@@ -24,6 +24,9 @@
     <string name="yolo_color_number">Color %1$d</string>
     <string name="yolo_custom_color">Your own shade</string>
     <string name="yolo_roundness">Roundness</string>
+    <string name="yolo_design">Design</string>
+    <string name="yolo_design_new">New</string>
+    <string name="yolo_design_material" translatable="false">Material</string>
     <string name="yolo_density">Row height</string>
     <string name="yolo_density_compact">Compact</string>
     <string name="yolo_density_comfortable">Medium</string>

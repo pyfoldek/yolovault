@@ -1,5 +1,6 @@
 package com.bitwarden.ui.platform.theme.color
 
+import com.bitwarden.ui.platform.theme.neo.Design
 import com.bitwarden.ui.platform.theme.neo.Ink
 import androidx.compose.material3.ColorScheme
 import androidx.compose.ui.graphics.Color
@@ -246,25 +247,25 @@ internal fun dynamicBitwardenColorScheme(
             badgeForeground = materialColorScheme.onError,
         ),
         filledButton = BitwardenColorScheme.FilledButtonColors(
-            background = materialColorScheme.inverseSurface,
+            background = if (Design.material) materialColorScheme.primary else materialColorScheme.inverseSurface,
             backgroundDisabled = materialColorScheme.onSurface.copy(alpha = 0.12f),
             backgroundReversed = materialColorScheme.surfaceContainerHighest,
-            foreground = materialColorScheme.inverseOnSurface,
+            foreground = if (Design.material) materialColorScheme.onPrimary else materialColorScheme.inverseOnSurface,
             foregroundDisabled = materialColorScheme.onSurface.copy(alpha = 0.38f),
             foregroundReversed = materialColorScheme.onSurface,
         ),
         outlineButton = BitwardenColorScheme.OutlineButtonColors(
-            border = materialColorScheme.onSurface,
+            border = if (Design.material) materialColorScheme.outlineVariant else materialColorScheme.onSurface,
             borderDisabled = materialColorScheme.outlineVariant,
             borderReversed = materialColorScheme.outlineVariant,
-            foreground = materialColorScheme.onSurface,
+            foreground = if (Design.material) materialColorScheme.primary else materialColorScheme.onSurface,
             foregroundDisabled = materialColorScheme.onSurface.copy(alpha = 0.38f),
             foregroundReversed = materialColorScheme.inversePrimary,
         ),
         toggleButton = BitwardenColorScheme.ToggleButtonColors(
-            backgroundOn = materialColorScheme.secondaryContainer,
-            backgroundOff = materialColorScheme.surfaceContainerHighest,
-            switch = Ink,
+            backgroundOn = if (Design.material) materialColorScheme.primary else materialColorScheme.secondaryContainer,
+            backgroundOff = if (Design.material) materialColorScheme.onSurfaceVariant else materialColorScheme.surfaceContainerHighest,
+            switch = if (Design.material) materialColorScheme.onPrimary else Ink,
         ),
         sliderButton = BitwardenColorScheme.SliderButtonColors(
             knobBackground = materialColorScheme.primary,
